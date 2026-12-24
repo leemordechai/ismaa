@@ -1,110 +1,81 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
-	import { base } from '$app/paths';
-	import type { MatchPair } from '$lib/types';
-	import { permutation } from '$lib/shuffle';
-	import { progress } from '$lib/progress.svelte';
+	import { untrack } from 'svelte';
+	import type { MatchPair } from '../types.ts';
+	import { playable, player } from '../audio.svelte.ts';
+	import { permutation } from '../shuffle.ts';
 
 	let { pairs }: { pairs: MatchPair[] } = $props();
 
-	// Both columns shuffle independently; indices refer to the original pairs array.
-	let arOrder = $state<number[]>([]);
-	let enOrder = $state<number[]>([]);
+	// Both columns shuffle separately; every index refers to the original pairs.
+	const arOrder = untrack(() => permutation(pairs.length));
+	const enOrder = untrack(() => permutation(pairs.length));
 	let selAr = $state<number | null>(null);
 	let selEn = $state<number | null>(null);
 	let matched = $state<Record<number, true>>({});
-	let wrongFlash = $state<{ ar: number; en: number } | null>(null);
-
-	onMount(() => {
-		arOrder = permutation(pairs.length);
-		enOrder = permutation(pairs.length);
-	});
-
-	const doneCount = $derived(Object.keys(matched).length);
-
-	function playAr(i: number) {
-		const src = pairs[i].audio;
-		if (!src) return;
-		if (progress.audioVerdict === 'text-only' && src.startsWith('audio/tts/')) return;
-		const audio = new Audio(`${base}/${src}`);
-		audio.playbackRate = progress.slowAudio ? 0.8 : 1;
-		audio.preservesPitch = true;
-		audio.play().catch(() => {});
-	}
+	let wrong = $state<{ ar: number; en: number } | null>(null);
+	const done = $derived(Object.keys(matched).length);
 
 	function pickAr(i: number) {
-		if (matched[i]) return;
-		playAr(i);
+		if (playable(pairs[i].audio)) void player.play(pairs[i].audio!);
 		selAr = selAr === i ? null : i;
 		check();
 	}
-
 	function pickEn(i: number) {
-		if (matched[i]) return;
 		selEn = selEn === i ? null : i;
 		check();
 	}
-
 	function check() {
 		if (selAr === null || selEn === null) return;
-		if (selAr === selEn) {
+		// Two words can share a meaning, so compare the text, not the position.
+		if (selAr === selEn || pairs[selAr].en === pairs[selEn].en) {
 			matched[selAr] = true;
 		} else {
-			wrongFlash = { ar: selAr, en: selEn };
-			setTimeout(() => (wrongFlash = null), 450);
+			wrong = { ar: selAr, en: selEn };
+			setTimeout(() => (wrong = null), 500);
 		}
-		selAr = null;
-		selEn = null;
+		selAr = selEn = null;
 	}
+	const look = (isDone: boolean, isWrong: boolean, isSel: boolean) =>
+		isDone
+			? 'border-transparent bg-olive-wash text-olive-deep'
+			: isWrong
+				? 'border-clay bg-clay-wash'
+				: isSel
+					? 'border-ink bg-paper-deep'
+					: 'border-line';
 </script>
 
-<p class="text-ink-soft mb-4 text-sm">
-	Tap a word, tap its meaning. Arabic plays when tapped — match by ear first, eyes second.
-	<span class="text-olive-deep ms-2 font-medium tabular-nums">{doneCount}/{pairs.length}</span>
+<p class="text-ink-soft mb-4">
+	Tap a word, then its meaning. <span class="tabular-nums">{done} of {pairs.length}</span> matched.
 </p>
-
-<div class="grid grid-cols-2 gap-x-4 gap-y-2 sm:gap-x-8">
+<div class="grid grid-cols-2 gap-2 sm:gap-x-6">
 	<div class="space-y-2">
-		{#each enOrder.length ? enOrder : pairs.map((_, i) => i) as i (i)}
+		{#each enOrder as i (i)}
 			<button
 				type="button"
-				disabled={!!matched[i]}
+				disabled={matched[i]}
+				aria-pressed={selEn === i}
 				onclick={() => pickEn(i)}
-				class="w-full rounded-lg border px-3 py-2.5 text-start text-sm transition-all duration-200
-				{matched[i]
-					? 'border-olive/40 bg-olive-wash/60 text-olive-deep opacity-70'
-					: wrongFlash?.en === i
-						? 'border-clay bg-clay-wash'
-						: selEn === i
-							? 'border-ink bg-paper-deep'
-							: 'border-line hover:border-ink-soft cursor-pointer active:scale-[0.98]'}"
+				class="min-h-14 w-full rounded-[10px] border px-3 py-2 text-start text-[15px] leading-snug {look(!!matched[i], wrong?.en === i, selEn === i)}"
+				>{pairs[i].en}</button
 			>
-				{pairs[i].en}
-			</button>
 		{/each}
 	</div>
 	<div class="space-y-2">
-		{#each arOrder.length ? arOrder : pairs.map((_, i) => i) as i (i)}
+		{#each arOrder as i (i)}
 			<button
 				type="button"
-				disabled={!!matched[i]}
+				disabled={matched[i]}
+				aria-pressed={selAr === i}
 				onclick={() => pickAr(i)}
 				dir="rtl"
-				class="font-ar w-full rounded-lg border px-3 py-2 text-start text-xl transition-all duration-200
-				{matched[i]
-					? 'border-olive/40 bg-olive-wash/60 text-olive-deep opacity-70'
-					: wrongFlash?.ar === i
-						? 'border-clay bg-clay-wash'
-						: selAr === i
-							? 'border-ink bg-paper-deep'
-							: 'border-line hover:border-olive cursor-pointer active:scale-[0.98]'}"
+				lang="ar"
+				class="font-ar min-h-14 w-full rounded-[10px] border px-3 text-start text-xl {look(!!matched[i], wrong?.ar === i, selAr === i)}"
+				>{pairs[i].ar}</button
 			>
-				{pairs[i].ar}
-			</button>
 		{/each}
 	</div>
 </div>
-
-{#if doneCount === pairs.length && pairs.length > 0}
-	<p class="text-olive-deep mt-4 text-sm font-medium">كله مزبوط — all matched.</p>
+{#if done === pairs.length}
+	<p class="text-olive-deep mt-4 font-medium" role="status">كله مزبوط. All matched.</p>
 {/if}

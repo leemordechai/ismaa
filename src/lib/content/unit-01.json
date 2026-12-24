@@ -189,7 +189,7 @@
 				{
 					"type": "dialogue",
 					"title": "Did you hear?",
-					"titleAr": "سمعتي شو صار؟",
+					"titleAr": "سمعت شو صار؟",
 					"situation": "Samer runs into Layla on the street. Something happened downtown this morning.",
 					"audio": "audio/tts/u1/d1.wav",
 					"ttsVoices": {
@@ -244,7 +244,7 @@
 					"title": "The past, fast",
 					"points": [
 						{
-							"ar": "سِمِع — سْمِعِت — سَمَعتي — سِمْعوا",
+							"ar": "سِمِع — سْمِعِت — سْمِعْتي — سِمْعوا",
 							"explanation": "Past-tense endings are your ear's anchors: -it (I/you m.), -ti (you f.), -u (they). They fly by in speech — train on them now and half of every story unlocks.",
 							"examples": [
 								{ "ar": "سمعتي شو صار؟", "en": "Did you (f.) hear what happened?", "audio": "audio/tts/u1/g1-1-1.wav" },
@@ -267,7 +267,7 @@
 					"title": "Fill the gap",
 					"items": [
 						{ "ar": "____ صار في وسط البلد؟", "en": "What happened downtown?", "options": ["شو", "وين", "مين"], "answer": 0, "audio": "audio/tts/u1/c1-1.wav" },
-						{ "ar": "ما سمعت ____ عن المظاهرة.", "en": "I didn't hear anything about the demonstration.", "options": ["إشي", "هيك", "خبر"], "answer": 0, "audio": "audio/tts/u1/c1-2.wav" },
+						{ "ar": "ما سمعت ____ عن المظاهرة.", "en": "I didn't hear anything about the demonstration.", "options": ["إشي", "هيك", "مين"], "answer": 0, "audio": "audio/tts/u1/c1-2.wav" },
 						{ "ar": "كل إشي صار ____.", "en": "Everything got expensive.", "options": ["غالي", "كبير", "قديم"], "answer": 0, "audio": "audio/tts/u1/c1-3.wav" },
 						{ "ar": "____ ما سمعت الخبر؟ عنجد؟", "en": "You seriously didn't hear the news? Really?", "options": ["والله", "هيك", "حرام"], "answer": 0, "audio": "audio/tts/u1/c1-4.wav" }
 					]
@@ -378,7 +378,7 @@
 							"example": { "ar": "مراسل الجزيرة حكى من غزة.", "en": "Al Jazeera's correspondent reported from Gaza." },
 							"audio": "audio/tts/u1/u1-murasil.wav",
 							"audioEx": "audio/tts/u1/u1-murasil-ex.wav",
-							"note": "Root ر-س-ل 'send' — the one who is sent. Compare رسالة, a message."
+							"note": "Root ر-س-ل 'send' — an active form: the one who keeps sending messages back and forth, who corresponds. Compare رسالة, a message."
 						},
 						{
 							"id": "u1-isha3a",
@@ -501,7 +501,7 @@
 						},
 						{
 							"prompt": "Why does she follow specific journalists?",
-							"options": ["عشان في إشاعات كتير", "عشان بحبهم", "عشان أرخص", "عشان بنتها قالت"],
+							"options": ["عشان في إشاعات كتير", "عشان بتحبهم", "عشان أرخص", "عشان جوزها بعرفهم"],
 							"answer": 0
 						}
 					]
@@ -757,13 +757,7 @@
 							"ar": "والله / معلش / إن شاء الله / أهلين",
 							"he": "וואלה / מעליש / אינשאללה / אהלן",
 							"kind": "loan",
-							"story": "Israeli Hebrew borrowed its entire casual-reaction layer from Palestinian Arabic. You've been speaking fragments of this dialect for years — the app just turns the direction around."
-						},
-						{
-							"ar": "الله يستر / الحمدلله",
-							"he": "השם ישמור / ברוך השם",
-							"kind": "shifted",
-							"story": "Not loans but parallel engineering: two religious cultures built the same emotional valves — the worry-formula and the gratitude-shrug — from the same Semitic toolbox."
+							"story": "Israeli Hebrew borrowed much of its casual-reaction layer from Arabic, largely from Palestinian speakers. You've been speaking fragments of this dialect for years — the app just turns the direction around."
 						}
 					]
 				}
@@ -808,7 +802,7 @@
 							"example": { "ar": "ساكنين بنفس الحارة من زمان.", "en": "They've lived in the same neighborhood for ages." },
 							"audio": "audio/tts/u1/u1-hara.wav",
 							"audioEx": "audio/tts/u1/u1-hara-ex.wav",
-							"note": "You met it in قطعوا الكهربا عالحارة. Also the quarters of the Old City — حارة النصارى، حارة المغاربة."
+							"note": "You met it in قطعوا الكهربا عالحارة. Also the quarters of the Old City — حارة النصارى, or حارة المغاربة, which Israel demolished in June 1967."
 						},
 						{
 							"id": "u1-balad",
@@ -871,7 +865,7 @@
 							"example": { "ar": "البيت جنب الصيدلية.", "en": "The house is next to the pharmacy." },
 							"audio": "audio/tts/u1/u1-jamb.wav",
 							"audioEx": "audio/tts/u1/u1-jamb-ex.wav",
-							"note": "From جانب 'side.' The everyday glue word of every address you'll ever hear."
+							"note": "Literally 'side' — the noun جَنْب. The everyday glue word of every address you'll ever hear."
 						},
 						{
 							"id": "u1-shwai",
@@ -897,7 +891,7 @@
 							"example": { "ar": "هلّق رجعت من الشغل.", "en": "I just got back from work." },
 							"audio": "audio/tts/u1/u1-hallaq.wav",
 							"audioEx": "audio/tts/u1/u1-hallaq-ex.wav",
-							"note": "From هالوقت 'this time.' Jerusalemites often say هلّأ; villages and the Galilee say إسا. All mean now."
+							"note": "From هالوقت 'this time.' City speakers pronounce the ق as a glottal stop, so you'll also see it spelled هلّأ; villages and the Galilee say إسا. All mean now."
 						},
 						{
 							"id": "u1-bakkir",

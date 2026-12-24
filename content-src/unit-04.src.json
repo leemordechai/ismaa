@@ -12,7 +12,7 @@
 			"canDo": "I can buy produce at the souq — price it, doubt it, haggle it down a shekel, and walk off with the right change.",
 			"intro": "The souq is a listening gym disguised as shopping: prices fly, quantities double, and the haggle has fixed moves you can learn like chess openings. First move: never accept the first price. Second move: invoke the neighbor.",
 			"vocab": [
-				{ "id": "suq", "ar": "سوق", "en": "market, souq", "he": "שוק", "pos": "noun", "reg": "street", "root": "س و ق", "ex": ["رايحة عالسوق، بدك إشي؟", "I'm going to the market — need anything?"], "note": "Also the economy itself: السوق واقف — business is dead. Unit 2's herd-driving root, arrived at its destination.", "cog": ["shifted", "שׁוּק", "s-w-q, to drive herds — to where? To market. Your שוק and the Palestinian سوق are the same destination of the same cattle drive."] },
+				{ "id": "suq", "ar": "سوق", "en": "market, souq", "he": "שוק", "pos": "noun", "reg": "street", "root": "س و ق", "ex": ["رايحة عالسوق، بدك إشي؟", "I'm going to the market — need anything?"], "note": "Also the economy itself: السوق واقف — business is dead. It looks like the سواق root, but the word came through Aramaic from Akkadian sūqu, 'street.'", "cog": ["true", "שׁוּק", "Both come through Aramaic שוקא from Akkadian sūqu, 'street' — which is still what שוק means in the Bible. From street to market in both languages."] },
 				{ "id": "khudra", "ar": "خُضْرة", "en": "vegetables, greens", "he": "ירקות", "pos": "noun", "reg": "street", "root": "خ ض ر", "ex": ["بياع الخضرة بفتح بكير.", "The vegetable seller opens early."], "note": "Collective: the green stuff. The vegetable man is the خضرجي — that ـجي is the Ottoman job-suffix, like كهربجي the electrician." },
 				{ "id": "fawakeh", "ar": "فَواكِه", "en": "fruit", "he": "פירות", "pos": "noun", "reg": "street", "ex": ["الفواكه غالية هالموسم.", "Fruit is expensive this season."], "note": "The singular فاكهة is rarely heard — the fruit stand thinks in plurals." },
 				{ "id": "kilo", "ar": "كيلو", "en": "kilo", "he": "קילו", "pos": "noun", "reg": "street", "ex": ["بكم كيلو البندورة؟", "How much is a kilo of tomatoes?"], "note": "كيلو ونص، كيلو وربع — Unit 2's fraction system now sells produce. بندورة, by the way, is pomodoro — Italian tomatoes that learned Arabic." },
@@ -50,7 +50,7 @@
 			],
 			"match": ["suq", "khudra", "fawakeh", "taza", "ghali", "rkhis", "bayya3", "zbun"],
 			"cloze": [
-				["بكم ____ البندورة؟", "How much is a kilo of tomatoes?", ["كيلو", "حبة", "كيس"], 0],
+				["بكم ____ البندورة؟", "How much is a kilo of tomatoes?", ["كيلو", "ضيافة", "كيس"], 0],
 				["هاي بضاعة ____، من الصبح.", "These are fresh goods — from this morning.", ["طازة", "غالية", "مالحة"], 0],
 				["ستة شيكل؟ ____ يا زلمة!", "Six shekels? Expensive, man!", ["غالي", "رخيص", "زاكي"], 0],
 				["عند جارك ب____.", "At your neighbor's it's four.", ["أربعة", "أربعين", "ربع"], 0],
@@ -59,7 +59,7 @@
 			"grammar": [
 				{
 					"ar": "كيلوين، حبتين، ساعتين",
-					"exp": "Arabic counts 'two' with a suffix, not a word: كيلوين two kilos, حبتين two pieces, يومين two days. Hear ـين on a noun and delete the word 'two' from your search — it's already in there. (You've been hearing it since سنتين in Unit 2.)",
+					"exp": "Arabic counts 'two' with a suffix, not a word: كيلوين two kilos, حبتين two pieces, يومين two days. Hear ـين on a noun and delete the word 'two' from your search — it's already in there. (The 'two' ending rhymes with 'rain'; the plural ـين of معلمين, 'teachers,' rhymes with 'seen'.) (You've been hearing it since سنتين in Unit 2.)",
 					"ex": [
 						["حط كيلوين بندورة وحبتين خيار.", "Two kilos of tomatoes and two cucumbers."],
 						["استنينا ساعتين عالحاجز مبارح.", "We waited two hours at the checkpoint yesterday."]
@@ -75,7 +75,7 @@
 				}
 			],
 			"cognates": [
-				["سوق", "שׁוּק", "shifted", "s-w-q: drive the herd (ساق، سواق) and you arrive at the market. The Israeli שוק and the Nablus سوق are the same word at the end of the same cattle path — and both still shout."],
+				["سوق", "שׁוּק", "true", "Akkadian sūqu meant 'street'; Aramaic שוקא carried it into both Hebrew and Arabic. In the Bible a שוק is still a street; later it became the place where the street sells. The Israeli שוק and the Nablus سوق are the same word — and both still shout."],
 				["طازة", "טָאזָה", "loan", "Ottoman Turkish taze, 'fresh,' was left behind in both languages when the empire packed up: طازة on the Palestinian stall, טאזה in Israeli slang. One empire, two souvenirs, same tomatoes."]
 			]
 		},
@@ -169,7 +169,7 @@
 				{ "id": "ahla-wsahla", "ar": "أهلا وسَهْلا", "en": "welcome", "he": "ברוך הבא", "pos": "phrase", "reg": "street", "ex": ["أهلا وسهلا، نورتوا البيت.", "Welcome — you've lit up the house."], "note": "The full formula: أهلاً (you've come to family) وسهلاً (onto easy ground). The reply to the reply: نورتوا — 'you brought the light.'", "cog": ["loan", "אַהֲלָן", "The אהלן Israelis text each other is the first half of this formula, clipped and borrowed. Here it comes with its other half — and with the obligation to actually feed you."], "matchEn": "welcome" },
 				{ "id": "sahten", "ar": "صَحْتين", "en": "bon appétit", "he": "בתיאבון", "pos": "phrase", "reg": "street", "root": "ص ح ح", "ex": ["صحتين وعافية!", "Health and wellness on you!"], "note": "Literally 'two healths' — the dual from Lesson 1, blessing your plate. The reply: على قلبك — 'and on your heart.'", "matchEn": "bon appétit" },
 				{ "id": "shay", "ar": "شاي", "en": "tea", "he": "תה", "pos": "noun", "reg": "street", "ex": ["شاي بالنعنع ولا بالمرمية؟", "Tea with mint or with sage?"], "note": "Winter runs on شاي ومرمية (sage tea). The host's opening gambit is always the binary: قهوة ولا شاي؟" },
-				{ "id": "sukkar", "ar": "سُكَّر", "en": "sugar", "he": "סוכר", "pos": "noun", "reg": "street", "ex": ["بدون سكر، الله يخليك.", "No sugar, please."], "cog": ["loan", "סוּכָּר", "Sanskrit śarkarā rode through Persian and Arabic سكر into every European tongue and Hebrew's סוכר. Sweetness is humanity's oldest supply chain — and your tea is its terminus."] },
+				{ "id": "sukkar", "ar": "سُكَّر", "en": "sugar", "he": "סוכר", "pos": "noun", "reg": "street", "ex": ["بدون سكر، الله يخليك.", "No sugar, please."], "cog": ["loan", "סוּכָּר", "Sanskrit śarkarā rode through Persian and Arabic سكر into most European tongues and Hebrew's סוכר. Sweetness is humanity's oldest supply chain — and your tea is its terminus."] },
 				{ "id": "sada", "ar": "سادة", "en": "unsweetened (coffee), plain", "he": "בלי סוכר, מר", "pos": "adj", "reg": "street", "ex": ["قهوة سادة، زي ما بحبها سيدو.", "Bitter coffee, the way grandpa likes it."], "note": "The coffee scale: سادة bitter → وسط/مظبوطة middle → حلوة sweet. Ordering سادة earns silent respect from every Abu anything.", "matchEn": "unsweetened, bitter (coffee)" },
 				{ "id": "3azam", "ar": "عَزَم", "en": "invited", "he": "הזמין (אורח)", "pos": "verb", "reg": "street", "root": "ع ز م", "ex": ["عزمونا على الغدا الجمعة.", "They invited us for Friday lunch."], "note": "Unit 2's عزومة is this verb's child. عزمني على قهوة — minimal invitation, maximal obligation." },
 				{ "id": "yislamu", "ar": "يِسْلَمو إيديكي", "en": "bless your hands (thanks to the cook)", "he": "תבורכנה ידייך", "pos": "phrase", "reg": "street", "root": "س ل م", "ex": ["يسلمو إيديكي، شو هالأكل!", "Bless your hands — what food!"], "note": "THE compliment to whoever cooked: may your hands stay safe. To a man: يسلمو إيديك. The reply: وإيديك — and yours.", "matchEn": "bless your hands" }
@@ -189,7 +189,7 @@
 					["أم سمير", "يا زلمة حطيتها قدامك. صحتين!", "Man, I've already put it in front of you. Sahtein!"],
 					["ضيف", "طيب… حبة صغيرة. يسلمو إيديكي.", "Fine… a small piece. Bless your hands."],
 					["أم سمير", "صحة وعافية. وخد معك لمرتك كمان.", "To your health. And take some home for your wife too."],
-					["ضيف", "خلص، استسلمت. أهلك كرماء يا أم سمير.", "That's it — I surrender. Your family wins, Umm Samir."]
+					["ضيف", "خلص، استسلمت. أهلك كرماء يا أم سمير.", "That's it — I surrender. You're generous people, Umm Samir."]
 				]
 			},
 			"quiz": [
@@ -227,14 +227,14 @@
 			],
 			"cognates": [
 				["قَهْوة", "קָפֶה", "loan", "The rare loan that boomeranged: قهوة left Yemen, conquered Istanbul (kahve), Venice (caffè), and the world (coffee) — then arrived in modern Hebrew as קפה, a tourist returning to its home region with a foreign accent."],
-				["سُكَّر", "סוּכָּר", "loan", "śarkarā (Sanskrit) → شكر/سكر (Arabic) → sugar, Zucker, סוכר. Arabic was the middleman of medieval sweetness — every European sugar word paid customs in Arabic first."]
+				["سُكَّر", "סוּכָּר", "loan", "śarkarā (Sanskrit) → shakar (Persian) → سكر (Arabic) → sugar, Zucker, סוכר. Arabic was the middleman of medieval sweetness — almost every European sugar word paid customs in Arabic first."]
 			]
 		},
 		{
 			"title": "The food itself",
 			"titleAr": "الأكل البلدي",
 			"canDo": "I can name the staples — oil, za'atar, the cheese that belongs in knafeh — and follow تيتا's musakhan masterclass.",
-			"intro": "Food words are the oldest words: the olive, the cheese, and the egg have been cognates since before Hebrew and Arabic were separate languages. This lesson eats its way through the pantry — and ends with تيتا teaching the national dish.",
+			"intro": "Food words are the oldest words: the olive, the cheese, and the egg are shared by Hebrew and Arabic, whether inherited (cheese, egg) or passed along by neighbors (Arabic took its olive from Aramaic). This lesson eats its way through the pantry — and ends with تيتا teaching the national dish.",
 			"vocab": [
 				{ "id": "khubez", "ar": "خُبِز", "en": "bread", "he": "לחם", "pos": "noun", "reg": "street", "ex": ["جيب خبز طازة من الفرن.", "Get fresh bread from the bakery."], "note": "خبز طابون — from the clay oven — is the musakhan foundation and the smell of every village morning." },
 				{ "id": "zet", "ar": "زيت", "en": "oil (olive, by default)", "he": "שמן (זית)", "pos": "noun", "reg": "street", "root": "ز ي ت", "ex": ["زيت السنة الجديدة نزل.", "The new year's oil has arrived."], "note": "Unmarked زيت in Palestine means olive oil, full stop — everything else needs an adjective. Families measure the year in tanak (tins) of it." },
@@ -360,7 +360,7 @@
 				["شو هال____ الزاكية! شو طابخين؟", "What's that delicious smell! What are you cooking?", ["ريحة", "طعمة", "لقمة"], 0],
 				["الأكل ____ كتير، يسلمو إيديكي.", "The food is delicious — bless your hands.", ["زاكي", "مالح", "حامض"], 0],
 				["الشوربة ____ شوي، زيدي مي.", "The soup is a bit salty — add some water.", ["مالحة", "حلوة", "باردة"], 0],
-				["خد ____ صغيرة، جرب بس.", "Take a small bite — just try.", ["لقمة", "حبة", "كاسة"], 0],
+				["خد ____ صغيرة، جرب بس.", "Take a small bite — just try.", ["لقمة", "ضيافة", "كاسة"], 0],
 				["أكلت كتير، أنا ____.", "I've eaten a lot — I'm full.", ["شبعان", "جوعان", "تعبان"], 0],
 				["الليمون ____ والعسل حلو.", "Lemon is sour and honey is sweet.", ["حامض", "مالح", "زاكي"], 0]
 			],
@@ -385,8 +385,8 @@
 			"cognates": [
 				["طَعْم", "טַעַם", "true", "ṭ-ʕ-m: the taste root, and Hebrew's bonus meaning — מה הטעם, 'what's the point.' Arabic keeps طعم on the tongue; Hebrew lets it wander into reasons. Both started at the same table."],
 				["ريحة", "רֵיחַ", "true", "r-w-ḥ: smell, wind, spirit — ريحة، ريح، روح and ריח، רוח. The same root breathes through noses, weather, and souls in both languages. The musakhan's ريحة is, etymologically, its soul traveling."],
-				["شَبْعان", "שָׂבֵעַ", "true", "ś-b-ʕ: sated. From שובע ימים to شبعان لأسبوع — fullness, of food or of years, is one shared root. At a Palestinian table you'll discover its outer limits empirically."],
-				["مالِح", "מָלוּחַ", "true", "m-l-ḥ: salt and its adjective, identical twice over. Bread-and-salt (عيش وملح / ברית מלח) seals loyalty in both traditions — sharing this root's referent has meant peace for a very long time."]
+				["شَبْعان", "שָׂבֵעַ", "true", "ś-b-ʕ: sated. From שְׂבַע יָמִים to شبعان لأسبوع — fullness, of food or of years, is one shared root. At a Palestinian table you'll discover its outer limits empirically."],
+				["مالِح", "מָלוּחַ", "true", "m-l-ḥ: salt and its adjective, identical twice over. Bread-and-salt (خبز وملح / ברית מלח) seals loyalty in both traditions — sharing this root's referent has meant peace for a very long time."]
 			]
 		},
 		{

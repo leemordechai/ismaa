@@ -15,7 +15,7 @@ This is not a Duolingo clone. There are no gems, no owls, no "the apple is red."
 | Audio | **Real human recordings first; Gemini TTS second (gated); text-only acceptable fallback** | TTS ships only if it passes the user's own naturalness judgment in the built-in Audio Lab. |
 | UI language | **English UI + Hebrew glosses** | Hebrew appears as a gloss layer and in a deliberate cognate system (חרב/حرب, שמע/سمع...). |
 | Scope this session | Plan + vertical slice (Unit 1 working end-to-end) | |
-| Deployment | **Static web app on GitHub Pages**, phone-usable | No backend, no accounts. Progress in localStorage with export/import. |
+| Deployment | **Private Artifact on claude.ai, and a static phone app on GitHub Pages** (changed 2026-12) | One build. The Artifact syncs progress and has Claude; the phone app works offline and keeps progress on the device, with backup and restore. |
 | Pace | **15–20 min/day** | ~2 weeks per unit → A2→B1 trajectory ≈ 9–10 months. |
 | Content threads | Everyday backbone + **contemporary politics & news discourse** + **Gaza: war, testimony, reportage** | Oral-history and pop-culture threads explicitly deferred (can be added as arcs later). |
 
@@ -33,7 +33,7 @@ This is not a Duolingo clone. There are no gems, no owls, no "the apple is red."
 1. **Comprehensible input, slightly above level (i+1).** Every lesson centers on a text/audio piece you can *almost* understand. Scaffolds (pre-taught vocab, chunked replays, transcript reveal) close the gap.
 2. **Listening-first.** New language enters through the ear. Reading (script-only) supports and confirms; speaking prompts exist to force retrieval, not to drill production.
 3. **Register honesty.** Palestinian reality is diglossic: anchors read MSA, people answer in dialect, and political nouns (احتلال، مستوطنة، وقف إطلاق النار) are shared. The app teaches **dialect as the matrix** and explicitly tags MSA-borrowed material instead of pretending the line doesn't exist.
-4. **Spaced repetition without tedium.** An SM-2–derived queue (FSRS-style intervals) feeds 3 minutes of review at the start of each session. Review items are *sentences and audio snippets*, not bare words, wherever possible.
+4. **Spaced repetition without tedium.** An FSRS-7 queue (ts-fsrs; replaced the SM-2 scheduler in 2026-12) feeds 3 minutes of review at the start of each session. Review items are *sentences and audio snippets*, not bare words, wherever possible.
 5. **Harakat fade.** Arc 1: fully vowelized. Arc 2: vowelized on first appearance only. Arc 3+: unvowelized except genuinely ambiguous forms — mirroring real-world text (news sites, subtitles, social media).
 6. **Cognate engine, used honestly.** Hebrew bridges are flagged as *true* (שמע→سمع), *shifted* (חרב "sword"→حرب "war"), or *false friend* (לחם/لحم). Shifted cognates get a one-line story — these stick best.
 7. **Heavy content, paced.** Gaza testimony is emotionally costly material. The trajectory interleaves it with everyday and procedural news content; it never ambushes, and lessons state what kind of material is coming.
@@ -71,13 +71,17 @@ Each unit ends with **استماع حر** (free listening): one real, unsimplifi
 - Progress export/import (JSON file) for backup across devices.
 - Shadowing mode on dialogues (listen → pause → repeat, self-scored).
 
+> 2026-12: the Audio Lab is gone; Options has one switch for the generated voices.
+
 ### v2 (later)
 - Arcs 3–5 content; harakat-fade automation; dictation exercises (type what you hear).
 - Frequency-aware "word autopsy" pages (root, family, register, corpus examples from Curras/MADAR).
 - Optional: oral-history arc (Nakba testimony) and pop-culture arc (DAM, stand-up) — the two threads deferred at kickoff.
 
 ### Explicit non-goals
-No accounts, no server, no social features, no streaks-as-guilt (a quiet "last studied" note instead), no gamification currency, no chatbot conversation partner (TTS isn't good enough to model a dialect interlocutor honestly — revisit in v2).
+No social features, no streaks-as-guilt (a quiet "last studied" note instead), no gamification currency.
+
+Changed 2026-12: a chatbot partner was a non-goal because generated speech could not model a speaker honestly. Practice with Claude is now in the Artifact as **written** conversation and stories built from studied words. Its read-aloud button is a convenience, not a model of the accent.
 
 ## 6. Content system
 
@@ -115,17 +119,17 @@ Direction: **a serious magazine, not a toy** — fitting content about politics 
 ## 9. Architecture
 
 ```
-SvelteKit 2 + Svelte 5 + Tailwind 4 → adapter-static → GitHub Pages
-├── src/lib/content/unit-XX.json     ← curriculum as data
-├── src/lib/types.ts                 ← content schema
-├── src/lib/srs.ts                   ← SM-2-derived scheduler (pure functions)
-├── src/lib/progress.svelte.ts       ← localStorage-backed progress store (runes)
-├── src/routes/                      ← / (trajectory) · /unit/[id] · /unit/[id]/lesson/[n] · /review · /audio-lab
-├── scripts/tts.mjs                  ← Gemini TTS batch generation (build-time, key stays local)
-└── static/audio/, static/img/       ← pre-generated assets, committed
+Svelte 5 + Vite + Tailwind 4 + TypeScript → static files, plain #hash routes, relative paths
+├── src/lib/content/unit-XX.json     ← curriculum as data; audio-index.json says which clip is where
+├── src/lib/{srs,store,progress.svelte}.ts   ← FSRS-7, merging of two devices, saved state (reads the v1 format)
+├── src/lib/{claude,sync}.svelte.ts  ← only active inside an Artifact: Claude, account storage
+├── src/views/                       ← Path · UnitView · LessonView · Review · Talk · Words · Options
+├── public/                          ← deployed: lesson audio packs, covers, icons, service worker
+├── static/                          ← masters (WAV, PNG), not deployed
+└── scripts/, tests/
 ```
 
-Key property: **all generation happens at build time on this machine.** The deployed site is inert static files — no API keys exposed, works offline once cached, costs nothing to host.
+Key property: recordings, covers and lessons are made on this machine; the app itself is static files with no keys. Claude in the Artifact runs on the reader's own account.
 
 ## 10. Phases & milestones
 

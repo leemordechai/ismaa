@@ -8,3 +8,5 @@ Thumbs.db
 .DS_Store
 vite.config.ts.timestamp-*
 .gstack/
+.audio-cache/
+scripts/pending-audio.json

@@ -1,49 +1,44 @@
-import type { Unit, VocabItem } from '../types';
-import unit01raw from './unit-01.json';
-import unit02raw from './unit-02.json';
-import unit03raw from './unit-03.json';
-import unit04raw from './unit-04.json';
-import unit05raw from './unit-05.json';
-import unit06raw from './unit-06.json';
+import type { Unit, VocabItem, CognateEntry } from '../types.ts';
+import { units as unitList } from './trajectory.ts';
+import { progress } from '../progress.svelte.ts';
 
-const unit01 = unit01raw as unknown as Unit;
-const unit02 = unit02raw as unknown as Unit;
-const unit03 = unit03raw as unknown as Unit;
-const unit04 = unit04raw as unknown as Unit;
-const unit05 = unit05raw as unknown as Unit;
-const unit06 = unit06raw as unknown as Unit;
+const files = import.meta.glob<Unit>('./unit-*.json', { eager: true, import: 'default' });
 
-export const contentUnits: Record<string, Unit> = {
-	'unit-01': unit01,
-	'unit-02': unit02,
-	'unit-03': unit03,
-	'unit-04': unit04,
-	'unit-05': unit05,
-	'unit-06': unit06
-};
-
-export function getUnit(id: string): Unit | undefined {
-	return contentUnits[id];
+/** Units marked 'ready' in trajectory.ts. A new unit needs only its JSON and that flag. */
+export const contentUnits: Record<string, Unit> = {};
+for (const meta of unitList) {
+	const unit = files[`./${meta.id}.json`];
+	if (unit && meta.status === 'ready') contentUnits[meta.id] = unit;
 }
 
-// Flat vocab registry for the SRS review queue.
-export const allVocab: Record<string, VocabItem> = {};
+export interface Word extends Omit<VocabItem, 'example' | 'register' | 'pos'> {
+	example?: { ar: string; en: string };
+	register?: VocabItem['register'];
+	pos?: string;
+	unit?: Unit;
+	lesson?: number;
+}
+
+export const vocab: Record<string, Word> = {};
+export const cognates: (CognateEntry & { unit: Unit; lesson: number })[] = [];
 for (const unit of Object.values(contentUnits)) {
 	for (const lesson of unit.lessons) {
 		for (const block of lesson.blocks) {
-			if (block.type === 'vocab') {
-				for (const item of block.items) allVocab[item.id] = item;
-			}
+			if (block.type === 'vocab') for (const w of block.items) vocab[w.id] = { ...w, unit, lesson: lesson.n };
+			if (block.type === 'cognates') for (const c of block.items) cognates.push({ ...c, unit, lesson: lesson.n });
 		}
 	}
 }
 
-export function lessonVocabIds(unit: Unit, n: number): string[] {
-	const lesson = unit.lessons.find((l) => l.n === n);
-	if (!lesson) return [];
-	const ids: string[] = [];
-	for (const block of lesson.blocks) {
-		if (block.type === 'vocab') for (const item of block.items) ids.push(item.id);
-	}
-	return ids;
+/** A word by card id, whether it came from a unit or was added from practice. */
+export function allWords(id: string): Word | undefined {
+	if (vocab[id]) return vocab[id];
+	const x = progress.saved.extra[id];
+	return x && { id, ar: x.ar, arPlain: x.ar, en: x.en, he: x.he, example: x.ex };
 }
+
+export function lessonVocab(unit: Unit, n: number): VocabItem[] {
+	return unit.lessons.find((l) => l.n === n)?.blocks.flatMap((b) => (b.type === 'vocab' ? b.items : [])) ?? [];
+}
+
+export { unitList };

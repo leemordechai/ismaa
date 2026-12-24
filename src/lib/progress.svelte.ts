@@ -1,102 +1,125 @@
-import { newCard, rate, dueCards, type CardState } from './srs';
+import { due, lapses, newCard, rate, type Card, type Grade } from './srs.ts';
+import { canonical, empty, merge, parseSaved, type ExtraWord, type Prefs, type Saved } from './store.ts';
 
-export type AudioVerdict = 'pending' | 'tts-ok' | 'text-only';
+const KEY = 'ismaa-progress-v2';
+const OLD_KEY = 'ismaa-progress-v1'; // read once, never changed
+const PREFS = 'ismaa-prefs';
 
-interface Stored {
-	lessonsDone: Record<string, true>;
-	cards: Record<string, CardState>;
-	audioVerdict: AudioVerdict;
-	lastStudied: number | null;
-	slowAudio?: boolean;
-}
-
-const KEY = 'ismaa-progress-v1';
-const browser = typeof localStorage !== 'undefined';
-
-function load(): Stored {
-	if (browser) {
-		try {
-			const raw = localStorage.getItem(KEY);
-			if (raw) return JSON.parse(raw);
-		} catch {
-			// corrupted storage: start fresh rather than crash
-		}
+function read(key: string): unknown {
+	try {
+		return JSON.parse(localStorage.getItem(key) ?? 'null');
+	} catch {
+		return null;
 	}
-	return { lessonsDone: {}, cards: {}, audioVerdict: 'pending', lastStudied: null };
+}
+function write(key: string, value: unknown) {
+	try {
+		localStorage.setItem(key, JSON.stringify(value));
+	} catch {
+		// Storage blocked or full: the session still works, and sync may still save it.
+	}
 }
 
 class Progress {
-	lessonsDone = $state<Record<string, true>>({});
-	cards = $state<Record<string, CardState>>({});
-	audioVerdict = $state<AudioVerdict>('pending');
-	lastStudied = $state<number | null>(null);
-	slowAudio = $state(false);
+	saved = $state<Saved>(empty());
+	prefs = $state<Prefs>({ voices: true, rate: 1 });
+	/** Set by sync.svelte.ts; called after every local change. */
+	onchange: (() => void) | null = null;
 
 	constructor() {
-		const s = load();
-		this.lessonsDone = s.lessonsDone;
-		this.cards = s.cards;
-		this.audioVerdict = s.audioVerdict;
-		this.lastStudied = s.lastStudied;
-		this.slowAudio = s.slowAudio ?? false;
-	}
-
-	private save() {
-		if (!browser) return;
-		const s: Stored = {
-			lessonsDone: this.lessonsDone,
-			cards: this.cards,
-			audioVerdict: this.audioVerdict,
-			lastStudied: this.lastStudied,
-			slowAudio: this.slowAudio
+		const old = read(OLD_KEY);
+		this.saved = parseSaved(read(KEY)) ?? parseSaved(old) ?? empty();
+		const prefs = read(PREFS) as Partial<Prefs> | null;
+		const oldPrefs = old as { audioVerdict?: string; slowAudio?: boolean } | null;
+		this.prefs = {
+			voices: prefs?.voices ?? oldPrefs?.audioVerdict !== 'text-only',
+			rate: prefs?.rate ?? (oldPrefs?.slowAudio ? 0.8 : 1)
 		};
-		localStorage.setItem(KEY, JSON.stringify(s));
 	}
 
-	toggleSlowAudio() {
-		this.slowAudio = !this.slowAudio;
-		this.save();
+	private changed() {
+		write(KEY, this.saved);
+		this.onchange?.();
 	}
 
-	lessonKey(unitId: string, n: number) {
-		return `${unitId}/${n}`;
+	setPrefs(p: Partial<Prefs>) {
+		this.prefs = { ...this.prefs, ...p };
+		write(PREFS, this.prefs);
 	}
 
-	completeLesson(unitId: string, n: number, vocabIds: string[]) {
-		this.lessonsDone[this.lessonKey(unitId, n)] = true;
+	isDone = (unitId: string, n: number) => !!this.saved.lessonsDone[`${unitId}/${n}`];
+	score = (unitId: string, n: number) => this.saved.scores[`${unitId}/${n}`];
+	unitDone = (unitId: string) => Object.keys(this.saved.lessonsDone).filter((k) => k.startsWith(`${unitId}/`)).length;
+
+	/** Words marked as known start with a long interval instead of tomorrow's queue. */
+	finishLesson(unitId: string, n: number, vocabIds: string[], known: Record<string, boolean>, score: [number, number]) {
 		const now = Date.now();
+		const key = `${unitId}/${n}`;
+		this.saved.lessonsDone[key] ??= now;
+		if (score[1]) this.saved.scores[key] = score;
 		for (const id of vocabIds) {
-			if (!this.cards[id]) this.cards[id] = newCard(id, now);
+			this.saved.cards[id] ??= known[id] ? rate(newCard(now), 4, now) : newCard(now);
 		}
-		this.lastStudied = now;
-		this.save();
+		this.saved.lastStudied = now;
+		this.changed();
 	}
 
-	isLessonDone(unitId: string, n: number) {
-		return !!this.lessonsDone[this.lessonKey(unitId, n)];
+	addWord(w: ExtraWord): string {
+		const id = `x-${w.ar}`;
+		this.saved.extra[id] ??= w;
+		this.saved.cards[id] ??= newCard(Date.now());
+		this.changed();
+		return id;
 	}
 
-	rateCard(id: string, grade: 0 | 1 | 2) {
-		const c = this.cards[id];
+	rateCard(id: string, grade: Grade) {
+		const c = this.saved.cards[id];
 		if (!c) return;
-		this.cards[id] = rate(c, grade, Date.now());
-		this.lastStudied = Date.now();
-		this.save();
+		const now = Date.now();
+		this.saved.cards[id] = rate($state.snapshot(c) as Card, grade, now);
+		this.saved.lastStudied = now;
+		this.changed();
 	}
 
-	due(): CardState[] {
-		return dueCards(this.cards, Date.now());
+	dueIds(now = Date.now()): string[] {
+		return Object.entries(this.saved.cards)
+			.filter(([, c]) => due(c) <= now)
+			.sort(([, a], [, b]) => due(a) - due(b))
+			.map(([id]) => id);
 	}
 
-	setAudioVerdict(v: AudioVerdict) {
-		this.audioVerdict = v;
-		this.save();
+	/** Words that keep slipping, worst first. */
+	weakIds(): string[] {
+		return Object.entries(this.saved.cards)
+			.filter(([, c]) => lapses(c) > 0)
+			.sort(([, a], [, b]) => lapses(b) - lapses(a))
+			.map(([id]) => id);
 	}
 
-	unitProgress(unitId: string, lessonCount: number): number {
-		let done = 0;
-		for (let i = 1; i <= lessonCount; i++) if (this.isLessonDone(unitId, i)) done++;
-		return done;
+	snapshot(): Saved {
+		return $state.snapshot(this.saved) as Saved;
+	}
+
+	/** Folds in another copy (another device, or a pasted backup). True if anything here changed. */
+	absorb(other: Saved): boolean {
+		const mine = this.snapshot();
+		const next = merge(mine, other);
+		if (canonical(next) === canonical(mine)) return false;
+		this.saved = next;
+		write(KEY, next);
+		return true;
+	}
+
+	importText(text: string): boolean {
+		let parsed: Saved | null = null;
+		try {
+			parsed = parseSaved(JSON.parse(text));
+		} catch {
+			return false;
+		}
+		if (!parsed) return false;
+		if (this.absorb(parsed)) this.onchange?.();
+		return true;
 	}
 }
 

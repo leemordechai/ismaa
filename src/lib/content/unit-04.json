@@ -46,11 +46,11 @@
 							"audio": "audio/tts/u4/u4-suq.wav",
 							"audioEx": "audio/tts/u4/u4-suq-ex.wav",
 							"root": "س و ق",
-							"note": "Also the economy itself: السوق واقف — business is dead. Unit 2's herd-driving root, arrived at its destination.",
+							"note": "Also the economy itself: السوق واقف — business is dead. It looks like the سواق root, but the word came through Aramaic from Akkadian sūqu, 'street.'",
 							"cognate": {
-								"kind": "shifted",
+								"kind": "true",
 								"he": "שׁוּק",
-								"note": "s-w-q, to drive herds — to where? To market. Your שוק and the Palestinian سوق are the same destination of the same cattle drive."
+								"note": "Both come through Aramaic שוקא from Akkadian sūqu, 'street' — which is still what שוק means in the Bible. From street to market in both languages."
 							}
 						},
 						{
@@ -399,7 +399,7 @@
 							"en": "How much is a kilo of tomatoes?",
 							"options": [
 								"كيلو",
-								"حبة",
+								"ضيافة",
 								"كيس"
 							],
 							"answer": 0,
@@ -457,7 +457,7 @@
 					"points": [
 						{
 							"ar": "كيلوين، حبتين، ساعتين",
-							"explanation": "Arabic counts 'two' with a suffix, not a word: كيلوين two kilos, حبتين two pieces, يومين two days. Hear ـين on a noun and delete the word 'two' from your search — it's already in there. (You've been hearing it since سنتين in Unit 2.)",
+							"explanation": "Arabic counts 'two' with a suffix, not a word: كيلوين two kilos, حبتين two pieces, يومين two days. Hear ـين on a noun and delete the word 'two' from your search — it's already in there. (The 'two' ending rhymes with 'rain'; the plural ـين of معلمين, 'teachers,' rhymes with 'seen'.) (You've been hearing it since سنتين in Unit 2.)",
 							"examples": [
 								{
 									"ar": "حط كيلوين بندورة وحبتين خيار.",
@@ -496,8 +496,8 @@
 						{
 							"ar": "سوق",
 							"he": "שׁוּק",
-							"kind": "shifted",
-							"story": "s-w-q: drive the herd (ساق، سواق) and you arrive at the market. The Israeli שוק and the Nablus سوق are the same word at the end of the same cattle path — and both still shout."
+							"kind": "true",
+							"story": "Akkadian sūqu meant 'street'; Aramaic שוקא carried it into both Hebrew and Arabic. In the Bible a שוק is still a street; later it became the place where the street sells. The Israeli שוק and the Nablus سوق are the same word — and both still shout."
 						},
 						{
 							"ar": "طازة",
@@ -1129,7 +1129,7 @@
 							"cognate": {
 								"kind": "loan",
 								"he": "סוּכָּר",
-								"note": "Sanskrit śarkarā rode through Persian and Arabic سكر into every European tongue and Hebrew's סוכר. Sweetness is humanity's oldest supply chain — and your tea is its terminus."
+								"note": "Sanskrit śarkarā rode through Persian and Arabic سكر into most European tongues and Hebrew's סוכר. Sweetness is humanity's oldest supply chain — and your tea is its terminus."
 							}
 						},
 						{
@@ -1258,7 +1258,7 @@
 						{
 							"speaker": "ضيف",
 							"ar": "خلص، استسلمت. أهلك كرماء يا أم سمير.",
-							"en": "That's it — I surrender. Your family wins, Umm Samir.",
+							"en": "That's it — I surrender. You're generous people, Umm Samir.",
 							"audio": "audio/tts/u4/d3-l10.wav"
 						}
 					]
@@ -1481,7 +1481,7 @@
 							"ar": "سُكَّر",
 							"he": "סוּכָּר",
 							"kind": "loan",
-							"story": "śarkarā (Sanskrit) → شكر/سكر (Arabic) → sugar, Zucker, סוכר. Arabic was the middleman of medieval sweetness — every European sugar word paid customs in Arabic first."
+							"story": "śarkarā (Sanskrit) → shakar (Persian) → سكر (Arabic) → sugar, Zucker, סוכר. Arabic was the middleman of medieval sweetness — almost every European sugar word paid customs in Arabic first."
 						}
 					]
 				}
@@ -1496,7 +1496,7 @@
 			"blocks": [
 				{
 					"type": "intro",
-					"body": "Food words are the oldest words: the olive, the cheese, and the egg have been cognates since before Hebrew and Arabic were separate languages. This lesson eats its way through the pantry — and ends with تيتا teaching the national dish."
+					"body": "Food words are the oldest words: the olive, the cheese, and the egg are shared by Hebrew and Arabic, whether inherited (cheese, egg) or passed along by neighbors (Arabic took its olive from Aramaic). This lesson eats its way through the pantry — and ends with تيتا teaching the national dish."
 				},
 				{
 					"type": "vocab",
@@ -2380,7 +2380,7 @@
 							"en": "Take a small bite — just try.",
 							"options": [
 								"لقمة",
-								"حبة",
+								"ضيافة",
 								"كاسة"
 							],
 							"answer": 0,
@@ -2468,13 +2468,13 @@
 							"ar": "شَبْعان",
 							"he": "שָׂבֵעַ",
 							"kind": "true",
-							"story": "ś-b-ʕ: sated. From שובע ימים to شبعان لأسبوع — fullness, of food or of years, is one shared root. At a Palestinian table you'll discover its outer limits empirically."
+							"story": "ś-b-ʕ: sated. From שְׂבַע יָמִים to شبعان لأسبوع — fullness, of food or of years, is one shared root. At a Palestinian table you'll discover its outer limits empirically."
 						},
 						{
 							"ar": "مالِح",
 							"he": "מָלוּחַ",
 							"kind": "true",
-							"story": "m-l-ḥ: salt and its adjective, identical twice over. Bread-and-salt (عيش وملح / ברית מלח) seals loyalty in both traditions — sharing this root's referent has meant peace for a very long time."
+							"story": "m-l-ḥ: salt and its adjective, identical twice over. Bread-and-salt (خبز وملح / ברית מלח) seals loyalty in both traditions — sharing this root's referent has meant peace for a very long time."
 						}
 					]
 				}

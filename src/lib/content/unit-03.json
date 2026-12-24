@@ -38,7 +38,7 @@
 							"example": { "ar": "بستنى السرفيس عالمحطة.", "en": "I'm waiting for the serveece at the station." },
 							"audio": "audio/tts/u3/u3-servees.wav",
 							"audioEx": "audio/tts/u3/u3-servees-ex.wav",
-							"note": "From English 'service' — the yellow shared taxi on a fixed route. Same institution as the Israeli שירות, same borrowed word."
+							"note": "From English 'service' — the yellow shared taxi on a fixed route. Same institution as the Israeli מונית שירות — but שירות is a native Hebrew word that translates 'service', not the same loan."
 						},
 						{
 							"id": "u3-mahatta",
@@ -372,7 +372,7 @@
 							"cognate": {
 								"kind": "true",
 								"he": "שְׂמֹאל",
-								"note": "ś-m-ʔ-l — same left. Bonus quirk: Arabic شمال is ALSO 'north' (face east like the ancients — north is on your left). Hebrew kept שמאל for left only and built צפון for north."
+								"note": "ś-m-ʔ-l — same left. Bonus quirk: Arabic شمال is ALSO 'north' (face east like the ancients — north is on your left). Modern Hebrew uses שמאל for left only and צפון for north, but Genesis 14:15 still has מִשְּׂמֹאל לְדַמָּשֶׂק, 'north of Damascus.'"
 							},
 							"example": { "ar": "البيت تالت شارع عالشمال.", "en": "The house is the third street on the left." },
 							"audio": "audio/tts/u3/u3-shmal.wav",
@@ -563,7 +563,7 @@
 						{ "ar": "خود ____ عند الصيدلية.", "en": "Take a right at the pharmacy.", "options": ["يمين", "شمال", "دغري"], "answer": 0, "audio": "audio/tts/u3/c2-2.wav" },
 						{ "ar": "الخان ____ سوق العطارين.", "en": "The khan is opposite the spice market.", "options": ["قبال", "تحت", "فوق"], "answer": 0, "audio": "audio/tts/u3/c2-3.wav" },
 						{ "ar": "أنا ____ — وين البلدة القديمة؟", "en": "I'm lost — where's the old town?", "options": ["ضايع", "فاضي", "مستعجل"], "answer": 0, "audio": "audio/tts/u3/c2-4.wav" },
-						{ "ar": "ممكن ____ عالمحطة؟", "en": "Can you take me to the station?", "options": ["توصلني", "تنزلني", "تخبرني"], "answer": 0, "audio": "audio/tts/u3/c2-5.wav" }
+						{ "ar": "ممكن ____ عالمحطة؟", "en": "Can you take me to the station?", "options": ["توصلني", "تستناني", "تخبرني"], "answer": 0, "audio": "audio/tts/u3/c2-5.wav" }
 					]
 				},
 				{
@@ -597,13 +597,13 @@
 							"ar": "يَمين",
 							"he": "יָמִין",
 							"kind": "true",
-							"story": "y-m-n, the right hand — identical in sound, sense, and politics. Even בנימין, son of the right hand, has his Arabic cousins (ابن اليمين). Directions don't get more bilingual than this."
+							"story": "y-m-n, the right hand — identical in sound, sense, and politics. Even בנימין, 'son of the right hand,' has an Arabic form: بنيامين. Directions don't get more bilingual than this."
 						},
 						{
 							"ar": "شْمال",
 							"he": "שְׂמֹאל",
 							"kind": "true",
-							"story": "Same left — with an Arabic bonus: face the sunrise like the ancients and your left hand points north, so شمال does double duty as 'north.' Hebrew split the jobs: שמאל left, צפון north. When a Palestinian says بلاد الشام's شمال, the compass is in the etymology."
+							"story": "Same left — with a bonus: face the sunrise like the ancients and your left hand points north, so شمال does double duty as 'north.' Modern Hebrew split the jobs (שמאל left, צפון north), though Genesis 14:15 still uses שמאל for north: מִשְּׂמֹאל לְדַמָּשֶׂק, 'north of Damascus.' When a Palestinian says بلاد الشام's شمال, the compass is in the etymology."
 						},
 						{
 							"ar": "قُدّام",
@@ -693,11 +693,6 @@
 							"root": "ف ت ش",
 							"pos": "noun",
 							"register": "shared",
-							"cognate": {
-								"kind": "shifted",
-								"he": "לְפַשְׁפֵּשׁ",
-								"note": "f-t-š travelled through Aramaic פשפש — to rummage. Hebrew kept the rummaging (לפשפש בחפצים); Arabic made it the official noun on the roadside sign."
-							},
 							"example": { "ar": "في تفتيش اليوم، الطابور ماشي عَ مهل.", "en": "There's an inspection today — the line is moving slowly." },
 							"audio": "audio/tts/u3/u3-taftish.wav",
 							"audioEx": "audio/tts/u3/u3-taftish-ex.wav"
@@ -827,7 +822,7 @@
 							"prompt": "The driver's advice:",
 							"options": ["الهوية بإيدك وخليك هادي", "احكي مع الجندي", "انزل وامشي", "سكر الشباك"],
 							"answer": 0,
-							"why": "خليك هادي — stay calm. The checkpoint's survival grammar in three words."
+							"why": "خليك هادي — stay calm. The checkpoint's survival grammar in two words."
 						},
 						{
 							"prompt": "What does the soldier want?",
@@ -899,7 +894,7 @@
 							"ar": "مَمْنوع",
 							"he": "מָנוּעַ",
 							"kind": "true",
-							"story": "m-n-ʕ, to withhold. Arabic stamped it on signs (ممنوع المرور); Hebrew kept it procedural (מניעה, אמצעי מניעה). Two bureaucracies, one root, the same closed gate."
+							"story": "m-n-ʕ, to withhold. Arabic stamped it on signs (ممنوع المرور); Hebrew kept it procedural (מניעה, צו מניעה). Two bureaucracies, one root, the same closed gate."
 						},
 						{
 							"ar": "مَسْموح",
@@ -960,15 +955,10 @@
 							"root": "خ ل ل",
 							"pos": "noun",
 							"register": "street",
-							"cognate": {
-								"kind": "shifted",
-								"he": "חֶבְרוֹן",
-								"note": "Two languages, one naming logic: Arabic الخليل 'the Friend' (Abraham, خليل الرحمن) and Hebrew חברון from ח-ב-ר, friend/join. Different roots, same idea — the Friend's city."
-							},
 							"example": { "ar": "الخليل أكبر مدينة بالضفة.", "en": "Hebron is the biggest city in the West Bank." },
 							"audio": "audio/tts/u3/u3-khalil.wav",
 							"audioEx": "audio/tts/u3/u3-khalil-ex.wav",
-							"note": "خليلي = Hebronite — nationally famous as sharp traders, and the butt of jokes they tell better themselves."
+							"note": "The name is 'the Friend' — Abraham, خليل الرحمن. It is not a cognate of חברון, though that name is usually linked to ח-ב-ר, so the two share an idea by a different root. خليلي = Hebronite — nationally famous as sharp traders, and the butt of jokes they tell better themselves."
 						},
 						{
 							"id": "u3-nablus",
@@ -994,7 +984,7 @@
 							"cognate": {
 								"kind": "true",
 								"he": "עַזָּה",
-								"note": "ʕazza — the same ancient name in both mouths; Hebrew עזה even hears 'strong' (עז) in it. The ع/ע is the same letter doing the same work."
+								"note": "غزة — the same ancient name. Arabic keeps the original first sound, غ (hence the G in Greek and English 'Gaza'); Hebrew merged that sound into ע, which is why עזה now looks as if it came from עז, 'strong.'"
 							},
 							"example": { "ar": "خالي في غزة — صار لنا سنين ما شفناه.", "en": "My uncle is in Gaza — we haven't seen him in years." },
 							"audio": "audio/tts/u3/u3-ghazzeh.wav",
@@ -1010,14 +1000,14 @@
 							"pos": "noun",
 							"register": "street",
 							"cognate": {
-								"kind": "false-friend",
+								"kind": "shifted",
 								"he": "בֵּית לֶחֶם",
-								"note": "The Holy Land's most famous false friend: Arabic لحم is meat, Hebrew לחם is bread — so it's House of Meat vs House of Bread (and possibly originally neither: the god Laḫmu). Same name, different dinner."
+								"note": "The Holy Land's most famous split root: Arabic لحم is meat, Hebrew לחם is bread, both from an old Semitic word for food — so the same name reads as House of Meat or House of Bread (and possibly originally neither: the god Laḫmu). Same name, different dinner."
 							},
 							"example": { "ar": "بيت لحم جنب القدس، بس بينهم جدار.", "en": "Bethlehem is right by Jerusalem — but there's a wall between them." },
 							"audio": "audio/tts/u3/u3-betlahem.wav",
 							"audioEx": "audio/tts/u3/u3-betlahem-ex.wav",
-							"note": "Locals say تلحمي for a Bethlehemite — the بيت drops off."
+							"note": "Locals say تلحمي for a Bethlehemite — the بيت shrinks to its ت."
 						},
 						{
 							"id": "u3-ariha",
@@ -1228,22 +1218,16 @@
 							"story": "q-d-š — the holy. The Arabic name of the city is simply the Hebrew root wearing a definite article: القدس / עיר הקודש. Whatever else the two languages dispute, they agree on what this city is made of."
 						},
 						{
-							"ar": "الخَليل",
-							"he": "חֶבְרוֹן",
-							"kind": "shifted",
-							"story": "Not a cognate — better: a translation. Arabic calls the city 'the Friend' after إبراهيم خليل الرحمن; Hebrew's חברון grows from ח-ב-ר, to befriend. Two roots, one nickname for one ancestor — and his tomb still anchors both names."
-						},
-						{
 							"ar": "بيت لَحِم",
 							"he": "בֵּית לֶחֶם",
-							"kind": "false-friend",
+							"kind": "shifted",
 							"story": "lḥm split ways millennia ago: bread to the Hebrews, meat to the Arabs. So Bethlehem feeds everyone differently — בית לחם serves bread, بيت لحم serves meat, and the original Laḫmu (if that's the source) was a god who needed neither."
 						},
 						{
 							"ar": "غَزّة",
 							"he": "עַזָּה",
 							"kind": "true",
-							"story": "ʕazza — one of the oldest continuously-spoken city names on earth, identical in both languages down to the pharyngeal. Hebrew folk-hears עז, strength, in it. Arc 3 of this course lives behind this word."
+							"story": "غزة — one of the oldest continuously-spoken city names on earth, but the first letters differ: Arabic keeps the old غ (Greek and English heard it as G), while Hebrew merged it into ע. That merger is what lets Hebrew folk-hear עז, strength, in it. Arc 3 of this course lives behind this word."
 						}
 					]
 				}
@@ -1289,7 +1273,7 @@
 							"example": { "ar": "بكرا إضراب عام — كل البلد مسكرة.", "en": "Tomorrow is a general strike — the whole town is closed." },
 							"audio": "audio/tts/u3/u3-idrab.wav",
 							"audioEx": "audio/tts/u3/u3-idrab-ex.wav",
-							"note": "From ضرب, to strike — same metaphor as English. The إضراب عام closes shops, schools, and roads — usually mourning or protest. Arc 2 vocabulary arriving early, because the road feels it first."
+							"note": "Same root as ضرب, to hit, but from أضرب عن, 'to turn away from, abstain' — the match with English 'strike' is a coincidence. The إضراب عام closes shops, schools, and roads — usually mourning or protest. Arc 2 vocabulary arriving early, because the road feels it first."
 						},
 						{
 							"id": "u3-banzin",
@@ -1326,11 +1310,6 @@
 							"root": "خ ط ط",
 							"pos": "noun",
 							"register": "street",
-							"cognate": {
-								"kind": "true",
-								"he": "קַו",
-								"note": "Bus route, phone line, written line — خط and קו carry the same triple load. خط رام الله–القدس is exactly קו ירושלים."
-							},
 							"example": { "ar": "خط القدس واقف اليوم بسبب الحاجز.", "en": "The Jerusalem route is suspended today because of the checkpoint." },
 							"audio": "audio/tts/u3/u3-khatt.wav",
 							"audioEx": "audio/tts/u3/u3-khatt-ex.wav",
@@ -1380,7 +1359,7 @@
 							"cognate": {
 								"kind": "shifted",
 								"he": "עֲגָלָה",
-								"note": "ʕ-g-l is the rolling root: Hebrew עגול round, עגלה the cart; Arabic عجلة the wheel and مستعجل the one rolling too fast. Hurry is circular motion in both languages."
+								"note": "ʕ-g-l is the rolling root: Hebrew עגול round, עגלה the cart; Arabic عجلة the wheel and مستعجل the one rolling too fast. Everyday Hebrew has no 'hurry' sense, but the Aramaic of the Kaddish does: בעגלא ובזמן קריב, 'speedily and soon.'"
 							},
 							"example": { "ar": "أنا مستعجل — في طريق أسرع؟", "en": "I'm in a hurry — is there a faster way?" },
 							"audio": "audio/tts/u3/u3-musta3jel.wav",
@@ -1468,7 +1447,7 @@
 								"A threat to quit"
 							],
 							"answer": 0,
-							"why": "The road's philosophy in four words — followed by عَ مهلي وعَ مهلك."
+							"why": "The road's philosophy in three words — followed by عَ مهلي وعَ مهلك."
 						}
 					]
 				},
@@ -1504,7 +1483,7 @@
 					"points": [
 						{
 							"ar": "لَحِقْت ↔ فاتني",
-							"explanation": "Two verbs split punctuality. لحقت السرفيس — I caught it (I did something). فاتني السرفيس — it passed me by (it did something, to me). That dative ني on فات flips the blame: Arabic lets the bus abandon you. Use both daily; mean them.",
+							"explanation": "Two verbs split punctuality. لحقت السرفيس — I caught it (I did something). فاتني السرفيس — it passed me by (it did something, to me). That object ending ني on فات flips the blame: Arabic lets the bus abandon you. Use both daily; mean them.",
 							"examples": [
 								{ "ar": "لحقت آخر واحد، يا ساتر شو عجقة.", "en": "Caught the last one — Lord, what a jam.", "audio": "audio/tts/u3/g5-1-1.wav" },
 								{ "ar": "فاتني سرفيس الستة — استنيت ساعة.", "en": "I missed the six o'clock serveece — waited an hour.", "audio": "audio/tts/u3/g5-1-2.wav" },
@@ -1535,13 +1514,7 @@
 							"ar": "مُسْتَعْجِل",
 							"he": "עֲגָלָה",
 							"kind": "shifted",
-							"story": "ʕ-g-l rolls: Hebrew got the circle (עגול), the cart (עגלה), even the calf (עגל — the round one). Arabic got the wheel (عجلة) and the person spinning too fast (مستعجل). Hurry, etymologically, is just going in circles."
-						},
-						{
-							"ar": "خَط",
-							"he": "קַו",
-							"kind": "true",
-							"story": "Different ancient letters, same convergence: خط and קו both mean the drawn line, the bus line, the phone line. When خط القدس واقف and קו ירושלים מושבת, the two sentences are commuting together."
+							"story": "ʕ-g-l: Hebrew has the circle (עגול) and the cart (עגלה), Arabic the wheel (عجلة), and both have the calf (עגל / عجل). The 'hurry' of مستعجل is missing from everyday Hebrew, but you know it from the Aramaic of the Kaddish: בעגלא ובזמן קריב, 'speedily and soon.' Whether haste and rolling are ultimately one root is uncertain."
 						}
 					]
 				}
@@ -1591,7 +1564,7 @@
 							"audio": "audio/tts/u3/u3-3ajqa.wav",
 							"options": ["traffic jam", "dinner party", "strike", "inspection"],
 							"answer": 0,
-							"why": "عجقة — and if you heard عزومة, the dinner/gridlock minimal pair got you again."
+							"why": "عجقة — and if you heard عزومة, the dinner/gridlock look-alike pair got you again."
 						},
 						{
 							"prompt": "Play the word. What does it mean?",
@@ -1619,7 +1592,7 @@
 					"title": "The unit in eight pairs",
 					"pairs": [
 						{ "ar": "سِرفيس", "en": "shared taxi", "audio": "audio/tts/u3/u3-servees.wav" },
-						{ "ar": "نَزِّلني", "en": "drop me off", "audio": "audio/tts/u3/u3-nazzel.wav" },
+						{ "ar": "نَزِّل", "en": "let (someone) off, drop off", "audio": "audio/tts/u3/u3-nazzel.wav" },
 						{ "ar": "شْمال", "en": "left; north", "audio": "audio/tts/u3/u3-shmal.wav" },
 						{ "ar": "ضايِع", "en": "lost", "audio": "audio/tts/u3/u3-dayi3.wav" },
 						{ "ar": "تَصْريح", "en": "permit", "audio": "audio/tts/u3/u3-tasrih.wav" },
@@ -1632,7 +1605,7 @@
 					"type": "cloze",
 					"title": "The unit in six gaps",
 					"items": [
-						{ "ar": "____ عند المفرق، الله يعطيك العافية.", "en": "Drop me at the junction — God give you strength.", "options": ["نزّلني", "وصّلني", "خبّرني"], "answer": 0, "audio": "audio/tts/u3/c6-1.wav" },
+						{ "ar": "____ عند المفرق، الله يعطيك العافية.", "en": "Drop me at the junction — God give you strength.", "options": ["نزّلني", "طلّعني", "خبّرني"], "answer": 0, "audio": "audio/tts/u3/c6-1.wav" },
 						{ "ar": "روح دغري وخود ____ عند الجامع.", "en": "Go straight and take a right at the mosque.", "options": ["يمين", "شمال", "ورا"], "answer": 0, "audio": "audio/tts/u3/c6-2.wav" },
 						{ "ar": "الهوية وال____ بإيدك عالحاجز.", "en": "ID and permit in your hand at the checkpoint.", "options": ["تصريح", "أجرة", "بنزين"], "answer": 0, "audio": "audio/tts/u3/c6-3.wav" },
 						{ "ar": "أصلي من يافا بس ____ في رام الله.", "en": "I'm originally from Jaffa but live in Ramallah.", "options": ["ساكن", "ضايع", "مستعجل"], "answer": 0, "audio": "audio/tts/u3/c6-4.wav" },

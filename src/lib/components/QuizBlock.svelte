@@ -1,79 +1,70 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
-	import type { QuizQuestion } from '$lib/types';
-	import { permutation } from '$lib/shuffle';
+	import { untrack } from 'svelte';
+	import type { QuizQuestion } from '../types.ts';
+	import { playable } from '../audio.svelte.ts';
+	import { vocab } from '../content/index.ts';
+	import { permutation } from '../shuffle.ts';
 	import AudioButton from './AudioButton.svelte';
 
-	let { questions }: { questions: QuizQuestion[] } = $props();
+	let { questions, onanswer }: { questions: QuizQuestion[]; onanswer?: (right: boolean) => void } = $props();
 
-	// picked stores the ORIGINAL option index; display order is a per-question
-	// permutation, randomized on the client after mount (prerender-safe).
+	// `picked` holds the original option index; the options are shown in a random order.
 	let picked = $state<Record<number, number>>({});
-	let order = $state<number[][]>([]);
+	const order = untrack(() => questions.map((q) => permutation(q.options.length)));
+	const isArabic = (s: string) => /[؀-ۿ]/.test(s);
 
-	onMount(() => {
-		order = questions.map((q) => permutation(q.options.length));
-	});
-
-	function displayOrder(qi: number, q: QuizQuestion): number[] {
-		return order[qi] ?? q.options.map((_, i) => i);
-	}
-
-	function isArabic(s: string) {
-		return /[؀-ۿ]/.test(s);
+	function pick(qi: number, oi: number) {
+		picked[qi] = oi;
+		onanswer?.(oi === questions[qi].answer);
 	}
 </script>
 
-<div class="space-y-7">
+<ol class="space-y-9">
 	{#each questions as q, qi}
-		<div>
+		{const answered = $derived(picked[qi] !== undefined)}
+		<li>
 			<div class="flex items-start gap-3">
-				<span class="text-ink-faint font-display mt-0.5 text-sm">{qi + 1}</span>
-				<div class="min-w-0">
+				<div class="min-w-0 flex-1">
 					<p class="font-medium">{q.prompt}</p>
-					{#if q.promptAr}
-						<p class="ar-text mt-1 text-xl" dir="rtl">{q.promptAr}</p>
+					{#if q.promptAr}<p class="ar-text text-[1.4rem]" lang="ar">{q.promptAr}</p>{/if}
+					{#if q.audio && !playable(q.audio)}
+						<!-- An ear question with nothing to hear shows the word instead. -->
+						<p class="ar-text text-3xl" lang="ar">{vocab[String(q.audio).replace(/^.*\/|\.wav$/g, '')]?.ar ?? ''}</p>
 					{/if}
 				</div>
-				{#if q.audio}
-					<AudioButton src={q.audio} size="sm" />
-				{/if}
+				<AudioButton src={q.audio} />
 			</div>
 			<div class="mt-3 grid gap-2 sm:grid-cols-2">
-				{#each displayOrder(qi, q) as oi (oi)}
-					{@const opt = q.options[oi]}
-					{@const answered = picked[qi] !== undefined}
-					{@const state = !answered
-						? 'idle'
-						: oi === q.answer
-							? 'correct'
-							: picked[qi] === oi
-								? 'wrong'
-								: 'dim'}
+				{#each order[qi] as oi (oi)}
+					{const opt = $derived(q.options[oi])}
 					<button
 						type="button"
 						disabled={answered}
-						onclick={() => (picked[qi] = oi)}
+						onclick={() => pick(qi, oi)}
 						dir={isArabic(opt) ? 'rtl' : 'ltr'}
-						class="rounded-lg border px-4 py-2.5 text-start transition-all duration-200 {isArabic(opt) ? 'font-ar text-lg' : 'text-sm'}
-						{state === 'idle'
-							? 'border-line hover:border-olive hover:bg-olive-wash/50 cursor-pointer active:scale-[0.98]'
-							: state === 'correct'
+						class="min-h-12 rounded-[10px] border px-4 py-2 text-start transition-transform duration-200 active:scale-[0.98] {isArabic(opt)
+							? 'font-ar text-xl'
+							: ''}
+						{!answered
+							? 'border-line hover:border-olive'
+							: oi === q.answer
 								? 'border-olive bg-olive-wash text-olive-deep'
-								: state === 'wrong'
+								: picked[qi] === oi
 									? 'border-clay bg-clay-wash text-clay-deep'
-									: 'border-line opacity-40'}"
+									: 'border-line opacity-50'}"
 					>
 						{opt}
 					</button>
 				{/each}
 			</div>
-			{#if picked[qi] !== undefined && q.why}
-				<p class="text-ink-soft mt-2 text-sm">
-					<span class="text-olive-deep font-medium">{picked[qi] === q.answer ? '✓' : '✗'}</span>
-					{q.why}
+			{#if answered}
+				<p class="text-ink-soft mt-2 text-[15px]" role="status">
+					<span class="font-medium {picked[qi] === q.answer ? 'text-olive-deep' : 'text-clay-deep'}"
+						>{picked[qi] === q.answer ? 'Right.' : 'Not this time.'}</span
+					>
+					{q.why ?? ''}
 				</p>
 			{/if}
-		</div>
+		</li>
 	{/each}
-</div>
+</ol>

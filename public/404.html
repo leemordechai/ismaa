@@ -1,0 +1,9 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>Ismaʿ</title>
+<script>
+	// Links from the first version looked like /ismaa/unit/unit-01/lesson/2/
+	const [, base, rest] = /^(\/[^/]+\/)(.*)$/.exec(location.pathname) ?? [null, '/', ''];
+	const m = /^unit\/(unit-\d\d)(?:\/lesson\/(\d+))?/.exec(rest);
+	location.replace(base + (m ? '#' + m[1] + (m[2] ? '-lesson-' + m[2] : '') : rest.startsWith('review') ? '#review' : ''));
+</script>

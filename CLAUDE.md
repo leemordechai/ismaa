@@ -68,17 +68,20 @@ Default to surfacing uncertainty, not hiding it.
 Listening-first learning app for one learner (A2 → B1). Read PLAN.md before non-trivial work; CURRICULUM.md for content; RESOURCES.md for sources, licensing, and the TTS recipe.
 
 ## Stack & commands
-- SvelteKit 2 + Svelte 5 (runes) + Tailwind 4, adapter-static, GitHub Pages (BASE_PATH env in workflow).
-- `npm run dev` / `npm run build`. No test suite yet (Phase 0 slice).
+- Svelte 5 (runes) + Vite + Tailwind 4 + TypeScript, no SvelteKit. One build serves both the private Artifact and GitHub Pages (README.md, "Two ways to use it").
+- `npm run dev` / `npm run build` / `npm test` / `npm run check`. Pushing to `main` deploys the public site.
+- `static/` = masters, never served; `public/` = what ships.
+- An element with `dir="rtl"` flips `ms-`/`me-`: use `ml-`/`mr-` on it. Artifact code must work with no Claude, no storage and no network.
 - **New units: read AUTHORING.md and follow it exactly** — author `content-src/unit-NN.src.json` (compact schema), compile with `node scripts/build-unit.mjs` (validates + emits unit JSON + split TTS manifests). Model split per AUTHORING.md: frontier model for authoring, cheaper model fine for the pipeline.
-- Audio: `node scripts/tts.mjs --jobs <manifest> --delay 6500` (GEMINI_API_KEY from env; recipe + voices in RESOURCES.md; quota = 100/model/day). Images: imagen skill, art direction template in AUTHORING.md.
+- Audio: `tts.mjs` then `npm run audio` (AUTHORING.md step 4). The key is prepaid and empty since 2026-12: ask before generating. Images: free backends only.
+- Correct live text only through `node scripts/apply-fixes.mjs`, never by hand in one of the two copies.
 
 ## Content rules (non-negotiable)
 1. **Arabic script only** — never add transliteration to learner-facing content. Headwords vowelized (Arc 1 fully; fade per CURRICULUM.md).
 2. Dialect = urban Palestinian koine (Jerusalem/Ramallah); spellings like شو، هيك، إشي، هلّق. Tag register: `street` / `news` / `shared`.
 3. Hebrew glosses on all vocab; cognate flags must be linguistically honest (true/shifted/false-friend/loan) — when unsure, omit rather than invent.
 4. Every lesson lists verification sources in unit JSON `sources`. MADAR corpus = consult-only (license). Embed YouTube/Spotify; never download/copy media. Madrasa = deep-links only.
-5. Authentic listening clips are always real media — TTS is banned for the `listen`-block clips that represent real voices; TTS only for vocab/dialogues, and only while the Audio Lab verdict allows it.
+5. Authentic listening clips are always real media — TTS is banned for the `listen`-block clips that represent real voices; TTS only for vocab/dialogues, and only while the voices switch in Options is on.
 6. Content lives in `src/lib/content/unit-XX.json` matching `src/lib/types.ts`. The player is generic — new units are data, not code.
 
 ## Session budget note

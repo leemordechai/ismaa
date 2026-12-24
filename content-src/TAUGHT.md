@@ -7,7 +7,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 
 ### U1 L1 — شو صار اليوم؟ · What happened today?
 - **Vocab:** صار (happened; became) · سمع (heard) · شاف (saw) · حكى (spoke, told) · خبر (a piece of news) · عنجد (really, seriously) · والله (wallah — I swear, honestly) · إشي (thing; anything) · يا حرام (what a pity, poor thing) · هيك (like this, so)
-- **Grammar:** سِمِع — سْمِعِت — سَمَعتي — سِمْعوا · صار + اسم/صفة
+- **Grammar:** سِمِع — سْمِعِت — سْمِعْتي — سِمْعوا · صار + اسم/صفة
 - **Cognates:** سمع ↔ שָׁמַע (true) · حكى ↔ חִכָּה (false-friend) · خبر ↔ חָבֵר (false-friend) · والله ↔ וואלה (loan) · يا حرام ↔ חֵרֶם (shifted)
 
 ### U1 L2 — من وين الأخبار؟ · Where the news comes from
@@ -17,7 +17,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 
 ### U1 L3 — ردّات فعل · Reacting like a native
 - **Vocab:** مش معقول (unbelievable) · طبعا (of course) · أكيد (for sure; definitely) · معلش (never mind, it's OK) · الله يستر (God protect us (worry about what's coming)) · ان شاء الله (hopefully, God willing) · يا ريت (I wish, if only) · يا سلام (wow — admiration or pure irony) · الحمدلله (thank God (all-purpose OK)) · ولا إشي (nothing at all)
-- **Cognates:** معلش ↔ מַעֲלֵיש (loan) · ان شاء الله ↔ אִינְשַׁאלְלָה (loan) · والله / معلش / إن شاء الله / أهلين ↔ וואלה / מעליש / אינשאללה / אהלן (loan) · الله يستر / الحمدلله ↔ השם ישמור / ברוך השם (shifted)
+- **Cognates:** معلش ↔ מַעֲלֵיש (loan) · ان شاء الله ↔ אִינְשַׁאלְלָה (loan) · والله / معلش / إن شاء الله / أهلين ↔ וואלה / מעליש / אינשאללה / אהלן (loan)
 
 ### U1 L4 — وين وإيمتى؟ · Where and when?
 - **Vocab:** ساحة (square, plaza) · حارة (neighborhood, quarter) · بلد (town; downtown) · مفرق (intersection, junction) · دوار (roundabout) · جنب (next to) · شوي (a little; (قبل شوي) a little while ago) · هلّق (now) · بكير (early) · مبارح (yesterday)
@@ -41,7 +41,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 ### U2 L2 — شو بتشتغل؟ · What do you do for work?
 - **Vocab:** شغل (work, job) · اشتغل (worked; works) · موظف (employee, clerk) · معلم (teacher; (street) boss) · مهندس (engineer) · سواق (driver) · دوام (work hours, shift) · معاش (salary) · بطال (bad, no good; idle) · عاطل عن الشغل (unemployed)
 - **Grammar:** بَشْتَغِل ↔ عم بَشْتَغِل · صار لـ + مدة
-- **Cognates:** مهندس ↔ מְהַנְדֵס (true) · سواق ↔ שׁוּק (shifted) · بطال ↔ בַּטְלָן (true)
+- **Cognates:** مهندس ↔ מְהַנְדֵס (loan) · بطال ↔ בַּטְלָן (true) · سوق ↔ שׁוּק (true)
 
 ### U2 L3 — يوم عادي · An ordinary day
 - **Vocab:** صحي (woke up) · بلش (started) · خلص (finished) · رجع (returned, came back) · وصل (arrived) · مشوار (errand; a quick outing) · عزومة (dinner invitation, a hosted meal) · تعبان (tired) · نام (slept; went to bed) · مشغول (busy)
@@ -51,7 +51,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 ### U2 L4 — أرقام وساعات · Numbers & hours, by ear
 - **Vocab:** احدعش (eleven) · خمسطعش (fifteen) · عشرين (twenty) · تلاتين (thirty) · خمسين (fifty) · مية (hundred) · نص (half) · ربع (quarter) · الا (minus, to (in clock time)) · عمر (age)
 - **Grammar:** ونص / وربع / وتلت / إلا ربع · قَدّيش عُمرَك؟
-- **Cognates:** عشرين ↔ עֶשְׂרִים (true) · تلاتين ↔ תְּלָת (shifted) · خمسين ↔ חֲמִשִּׁים (true) · مية ↔ מֵאָה (true) · ربع ↔ רֶבַע (true)
+- **Cognates:** عشرين ↔ עֶשְׂרִים (true) · تلاتين ↔ שְׁלוֹשִׁים (true) · خمسين ↔ חֲמִשִּׁים (true) · مية ↔ מֵאָה (true) · ربع ↔ רֶבַע (true) · تَلاتة ↔ שָׁלוֹשׁ (true)
 
 ### U2 L5 — عيلتي وشغلي · My people, my work
 - **Vocab:** تبع (of, belonging to) · عند (to have; at someone's place) · لازم (must, have to) · خبر (told, informed) · سأل (asked) · زار (visited) · اشتاق (missed (someone)) · ساعد (helped) · صرف (spent (money)) · دير بالك (take care; watch out)
@@ -75,17 +75,17 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 ### U3 L3 — عالحاجز · At the checkpoint
 - **Vocab:** حاجز (checkpoint) · هوية (ID card) · جندي (soldier) · طابور (queue, line) · تفتيش (inspection, search) · استنى (waited; wait!) · ممنوع (forbidden) · مسموح (allowed, permitted) · تصريح (permit) · مرق (passed (through))
 - **Grammar:** مَفْتوح / مْسَكَّر / واقِف / ماشي · في / ما في
-- **Cognates:** تفتيش ↔ לְפַשְׁפֵּשׁ (shifted) · ممنوع ↔ מָנַע (true) · مسموح ↔ שָׂמֵחַ (false-friend) · مَمْنوع ↔ מָנוּעַ (true) · فَتَح ↔ פָּתַח (true)
+- **Cognates:** ممنوع ↔ מָנַע (true) · مسموح ↔ שָׂמֵחַ (false-friend) · مَمْنوع ↔ מָנוּעַ (true) · فَتَح ↔ פָּתַח (true)
 
 ### U3 L4 — مدن فلسطين · The cities
 - **Vocab:** القدس (Jerusalem) · الخليل (Hebron) · نابلس (Nablus) · غزة (Gaza) · بيت لحم (Bethlehem) · اريحا (Jericho) · يافا (Jaffa) · حيفا (Haifa) · الضفة (the West Bank) · الداخل ('the Inside' — '48 areas / Israel proper)
 - **Grammar:** مَقْدِسي، خَليلي، نابُلسي، غَزّاوي · ساكِن في… بس أصلي من…
-- **Cognates:** القدس ↔ הַקֹּדֶשׁ (true) · الخليل ↔ חֶבְרוֹן (shifted) · غزة ↔ עַזָּה (true) · بيت لحم ↔ בֵּית לֶחֶם (false-friend)
+- **Cognates:** القدس ↔ הַקֹּדֶשׁ (true) · غزة ↔ עַזָּה (true) · بيت لحم ↔ בֵּית לֶחֶם (shifted)
 
 ### U3 L5 — مشاكل الطريق · Road trouble
 - **Vocab:** عجقة (traffic jam, crush) · اضراب (strike (general strike)) · بنزين (petrol, gas) · كراج (garage; depot) · خط (line, route) · التفافي (bypass (road)) · تأخير (delay) · مستعجل (in a hurry) · ع مهلك (take it slow, easy does it) · لحق (caught, made it in time)
 - **Grammar:** لَحِقْت ↔ فاتني · عَ مَهْل + ضمير
-- **Cognates:** خط ↔ קַו (true) · تأخير ↔ אִחוּר (true) · مستعجل ↔ עֲגָלָה (shifted)
+- **Cognates:** تأخير ↔ אִחוּר (true) · مستعجل ↔ עֲגָלָה (shifted)
 
 ### U3 L6 — مراجعة واستماع حر · Review & free listening
 
@@ -94,7 +94,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 ### U4 L1 — في السوق · At the market
 - **Vocab:** سوق (market, souq) · خضرة (vegetables, greens) · فواكه (fruit) · كيلو (kilo) · حبة (a piece, one (of produce)) · طازة (fresh) · غالي (expensive) · رخيص (cheap) · بياع (vendor, seller) · زبون (customer)
 - **Grammar:** كيلوين، حبتين، ساعتين · بكم الكيلو؟ — قديش حقه؟
-- **Cognates:** سوق ↔ שׁוּק (shifted) · طازة ↔ טָאזָה (loan)
+- **Cognates:** سوق ↔ שׁוּק (true) · طازة ↔ טָאזָה (loan)
 
 ### U4 L2 — قَدّيش حَقُّه؟ · How much is it really?
 - **Vocab:** حق (price; right, due) · مصاري (money) · فراطة (small change) · دين (debt; credit) · حساب (bill; account, tab) · ميزان (scale) · كيس (bag) · بضاعة (goods, stock) · بكفي ((it's) enough) · نقي (pick, choose (for yourself))
@@ -143,7 +143,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 ### U5 L5 — من العنوان للتفاصيل · Headline vs. details
 - **Vocab:** عنوان (headline; address) · تفاصيل (details) · ملخص (summary) · حدث (event) · تطورات (developments) · وضع (situation) · طلع (turned out; came out, went up) · ضخم (exaggerated, blew up) · غطى (covered (a story)) · صحح (corrected)
 - **Grammar:** لغة العناوين: اندلاع، ارتفاع، إغلاق · طِلِع إنّه... — the reveal verb
-- **Cognates:** حدث ↔ חֲדָשׁוֹת (true) · صحح ↔ צַח (shifted)
+- **Cognates:** حدث ↔ חֲדָשׁוֹת (true)
 
 ### U5 L6 — مراجعة واستماع حر · Review & free listening
 

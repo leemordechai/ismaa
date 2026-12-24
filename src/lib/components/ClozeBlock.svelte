@@ -1,68 +1,63 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
-	import type { ClozeItem } from '$lib/types';
-	import { permutation } from '$lib/shuffle';
+	import { untrack } from 'svelte';
+	import type { ClozeItem } from '../types.ts';
+	import { playable, player } from '../audio.svelte.ts';
+	import { permutation } from '../shuffle.ts';
 	import AudioButton from './AudioButton.svelte';
 
-	let { items }: { items: ClozeItem[] } = $props();
+	let { items, onanswer }: { items: ClozeItem[]; onanswer?: (right: boolean) => void } = $props();
 
-	// picked stores the ORIGINAL option index; options render in a random order.
 	let picked = $state<Record<number, number>>({});
-	let order = $state<number[][]>([]);
+	const order = untrack(() => items.map((item) => permutation(item.options.length)));
 
-	onMount(() => {
-		order = items.map((item) => permutation(item.options.length));
-	});
-
-	function displayOrder(i: number, item: ClozeItem): number[] {
-		return order[i] ?? item.options.map((_, k) => k);
+	function pick(i: number, oi: number) {
+		const item = items[i];
+		picked[i] = oi;
+		onanswer?.(oi === item.answer);
+		if (playable(item.audio)) void player.play(item.audio); // hear the finished sentence
 	}
 </script>
 
-<div class="space-y-6">
+<ol class="divide-line divide-y">
 	{#each items as item, i}
-		{@const answered = picked[i] !== undefined}
-		{@const correct = answered && picked[i] === item.answer}
-		{@const parts = item.ar.split('____')}
-		<div class="border-line rounded-lg border p-4">
-			<p class="ar-text text-2xl" dir="rtl">
+		{const answered = $derived(picked[i] !== undefined)}
+		{const right = $derived(picked[i] === item.answer)}
+		{const parts = $derived(item.ar.split('____'))}
+		<li class="py-6 first:pt-0">
+			<p class="ar-text text-2xl" lang="ar">
 				{parts[0]}<span
-					class="mx-1 inline-block min-w-16 border-b-2 text-center {answered
-						? correct
+					class="mx-1 inline-block min-w-16 border-b-2 text-center {!answered
+						? 'border-ink-faint text-transparent'
+						: right
 							? 'border-olive text-olive-deep'
-							: 'border-clay text-clay-deep'
-						: 'border-ink-faint text-transparent'}"
-					>{answered ? item.options[item.answer] : '——'}</span
+							: 'border-clay text-clay-deep'}">{answered ? item.options[item.answer] : '——'}</span
 				>{parts[1] ?? ''}
 			</p>
 			{#if answered}
-				<div class="mt-1.5 flex items-center gap-2.5">
-					{#if item.audio}
-						<AudioButton src={item.audio} size="sm" label="Hear the full sentence" />
-					{/if}
-					<p class="text-ink-soft text-sm">{item.en}</p>
+				<div class="mt-2 flex items-center gap-3" role="status">
+					<AudioButton src={item.audio} label="Hear the full sentence" />
+					<p class="text-ink-soft text-[15px]">{item.en}</p>
 				</div>
 			{/if}
 			<div class="mt-3 flex flex-wrap gap-2" dir="rtl">
-				{#each displayOrder(i, item) as oi (oi)}
-					{@const opt = item.options[oi]}
+				{#each order[i] as oi (oi)}
 					<button
 						type="button"
 						disabled={answered}
-						onclick={() => (picked[i] = oi)}
-						class="font-ar rounded-full border px-4 py-1.5 text-lg transition-all duration-200
+						onclick={() => pick(i, oi)}
+						class="font-ar min-h-11 rounded-[10px] border px-5 text-xl transition-transform duration-200 active:scale-[0.97]
 						{!answered
-							? 'border-line hover:border-olive hover:bg-olive-wash cursor-pointer active:scale-[0.96]'
+							? 'border-line hover:border-olive'
 							: oi === item.answer
 								? 'border-olive bg-olive-wash text-olive-deep'
 								: picked[i] === oi
 									? 'border-clay bg-clay-wash text-clay-deep line-through'
-									: 'border-line opacity-40'}"
+									: 'border-line opacity-50'}"
 					>
-						{opt}
+						{item.options[oi]}
 					</button>
 				{/each}
 			</div>
-		</div>
+		</li>
 	{/each}
-</div>
+</ol>

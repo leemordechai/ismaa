@@ -103,7 +103,7 @@
 							"cognate": {
 								"kind": "true",
 								"he": "גָּדֵר",
-								"note": "g-d-r: Arabic جدار is a wall; Hebrew גדר is a fence — one root, arguing about its own height. Israel's official name is גדר ההפרדה, 'the separation fence'; Palestinians say الجدار, the wall. Same root on both sides of itself."
+								"note": "g-d-r: Arabic جدار is a wall; Hebrew גדר is a fence — one root, arguing about its own height. Israelis commonly say גדר ההפרדה, 'the separation fence' (officially גדר הביטחון, 'the security fence'); Palestinians say الجدار, the wall. Same root on both sides of itself."
 							}
 						},
 						{
@@ -515,7 +515,7 @@
 							"ar": "أَرْض",
 							"he": "אֶרֶץ",
 							"kind": "true",
-							"story": "ʔ-r-ḍ / ʔ-r-ṣ: the same sound-law that pairs بصل with בצל pairs أرض with ארץ. One word underneath the entire conflict — 'the land' — inherited identically by both claimants. The ledger's heaviest entry, and its simplest."
+							"story": "ʔ-r-ḍ / ʔ-r-ṣ: the same sound-law that pairs بيض with ביצה pairs أرض with ארץ. One word underneath the entire conflict — 'the land' — inherited identically by both claimants. The ledger's heaviest entry, and its simplest."
 						},
 						{
 							"ar": "جِدار",
@@ -639,7 +639,7 @@
 							"cognate": {
 								"kind": "true",
 								"he": "עָמָל",
-								"note": "ʕ-m-l: Arabic built the worker, عامل, from the toil-root; Hebrew kept the toil itself — עמל. And Hebrew's own worker, פועל, is built from Arabic's other doing-root, فعل. Two languages passing labor vocabulary back and forth like neighbors passing tools over a fence."
+								"note": "ʕ-m-l: Arabic built the worker, عامل, from the toil-root; Hebrew kept the toil itself — עמל. And Hebrew's own worker, פועל, is built on the root Arabic has as فعل, to do. Both roots are inherited on both sides, not borrowed."
 							}
 						},
 						{
@@ -983,7 +983,7 @@
 							"explanation": "Officialese bans actions by their masdar: ممنوع + verbal noun. Unit 3 gave you ممنوع/مسموح for things; the sign-and-order version bans doings: ممنوع التجول (curfew), ممنوع الوقوف (no stopping), ممنوع الدخول (no entry) — and منطقة عسكرية مغلقة usually follows. Lesson 1's masdar machine, now with a ban bolted to the front.",
 							"examples": [
 								{
-									"ar": "ممنوع التجول من الساعة ست المسا.",
+									"ar": "ممنوع التجول من الساعة ستة المسا.",
 									"en": "Curfew from six p.m.",
 									"audio": "audio/tts/u6/g2-1-1.wav"
 								},
@@ -1020,7 +1020,7 @@
 							"ar": "عامِل",
 							"he": "עָמָל",
 							"kind": "true",
-							"story": "ʕ-m-l: toil. Arabic promoted the root to the person — عامل, the worker; Hebrew kept it as the burden — עמל, toil itself (and עמלה, the fee). Meanwhile Hebrew's worker פועל is Arabic's فعل wearing a kippah. The labor market of roots has always been cross-border."
+							"story": "ʕ-m-l: toil. Arabic promoted the root to the person — عامل, the worker; Hebrew kept it as the burden — עמל, toil itself (and עמלה, the fee). Meanwhile Hebrew's worker, פועל, comes from the root Arabic has as فعل, to do: cousins, with no borrowing in either direction."
 						},
 						{
 							"ar": "سَكَّر",
@@ -1134,7 +1134,7 @@
 							"audio": "audio/tts/u6/u6-amni.wav",
 							"audioEx": "audio/tts/u6/u6-amni-ex.wav",
 							"root": "أ م ن",
-							"note": "The nisba that unlocks (or locks) everything: أسباب أمنية, تنسيق أمني (security coordination — Arc 4 territory), منع أمني (a security ban on your permit — no appeal, no explanation).",
+							"note": "The nisba that unlocks (or locks) everything: أسباب أمنية, تنسيق أمني (security coordination — Arc 4 territory), منع أمني (a security ban on your permit, usually with no reason given; appeals exist but are slow and opaque).",
 							"cognate": {
 								"kind": "true",
 								"he": "אָמֵן",
@@ -1160,7 +1160,7 @@
 							"cognate": {
 								"kind": "shifted",
 								"he": "מְדִינָה",
-								"note": "m-d-n: مدينة the city, مدني the civilian; Hebrew מדינה the state. All from din — judgment (Unit 4 met دين the debt; the religion دين is the same family): a madīna was originally a jurisdiction, one judge's reach. City, state, civilian — all children of the courtroom."
+								"note": "m-d-n: مدينة the city, مدني the civilian; Hebrew מדינה the state. All from din — judgment (Unit 4 met دين the debt, from the same root): a madīna was originally a jurisdiction, one judge's reach. City, state, civilian — all children of the courtroom."
 							}
 						},
 						{
@@ -1199,7 +1199,7 @@
 							"cognate": {
 								"kind": "true",
 								"he": "קִרְיָה",
-								"note": "q-r-y: Arabic قرية, Hebrew קריה (קרית שמונה, קרית גת — town-quarters). And read the West Bank map aloud for the bonus pair: كفر قدوم, كفر نعمة — that كفر is Hebrew's כפר, the other village-word the two languages share. One map, doubly cognate."
+								"note": "q-r-y: Arabic قرية, Hebrew קריה (town, as in קרית שמונה, קרית גת). And read the West Bank map aloud for the bonus pair: كفر قدوم, كفر نعمة — that كفر is Hebrew's כפר, the other village-word the two languages share. One map, doubly cognate."
 							}
 						},
 						{
@@ -1513,7 +1513,7 @@
 							"ar": "سُلْطة",
 							"he": "שִׁלְטוֹן",
 							"kind": "true",
-							"story": "s-l-ṭ: rule. السلطة governs Area A; השלטון governs the rest; السلطان governed everybody's great-grandparents. One root, holding every gavel in this story — including the TV remote: שלט."
+							"story": "s-l-ṭ: rule. السلطة runs Area A, and civil affairs in Area B; השלטון holds Area C, and security in B; السلطان governed everybody's great-grandparents. One root, holding every gavel in this story — including the TV remote: שלט."
 						},
 						{
 							"ar": "أَمْن",
@@ -1525,7 +1525,7 @@
 							"ar": "قَرْية",
 							"he": "קִרְיָה",
 							"kind": "true",
-							"story": "q-r-y: village/town-quarter — قرية and קריה, plus the bonus twins كفر and כפר sharing the same map (كفر قدوم, כפר סבא). The Semitic settlement vocabulary was shared long before the settlement vocabulary was contested."
+							"story": "q-r-y: قرية, village, and קריה, town, plus the bonus twins كفر and כפר sharing the same map (كفر قدوم, כפר סבא). The Semitic settlement vocabulary was shared long before the settlement vocabulary was contested."
 						},
 						{
 							"ar": "مَدَني",
@@ -1562,7 +1562,7 @@
 							"register": "shared",
 							"example": {
 								"ar": "صار اقتحام بالبلد الليلة.",
-								"en": "There was a raid in town last night."
+								"en": "There was a raid in town tonight."
 							},
 							"audio": "audio/tts/u6/u6-iqtiham.wav",
 							"audioEx": "audio/tts/u6/u6-iqtiham-ex.wav",
@@ -1896,7 +1896,7 @@
 					"items": [
 						{
 							"ar": "صار ____ بالبلد الليلة.",
-							"en": "There was a raid in town last night.",
+							"en": "There was a raid in town tonight.",
 							"options": [
 								"اقتحام",
 								"إفراج",
@@ -2108,7 +2108,7 @@
 							"en": "uprooted",
 							"he": "עקר",
 							"pos": "verb",
-							"register": "street",
+							"register": "news",
 							"example": {
 								"ar": "اقتلعوا زيتون عمره مية سنة.",
 								"en": "They uprooted hundred-year-old olive trees."
@@ -2154,7 +2154,7 @@
 						},
 						{
 							"id": "u6-wihde",
-							"ar": "وِحْدة",
+							"ar": "وَحْدة",
 							"arPlain": "وحدة",
 							"en": "(housing) unit",
 							"he": "יחידת דיור",
@@ -2171,7 +2171,7 @@
 							"cognate": {
 								"kind": "true",
 								"he": "אֶחָד",
-								"note": "w-ḥ-d / ʔ-ḥ-d: واحد and אחד — 'one,' the family's most basic shared number (the w↔ʔ swap is regular). Both bureaucracies count settlement homes in its daughter: وحدات = יחידות דיור. On the news, 'ones' are what get built; dunams are what they're built on."
+								"note": "w-ḥ-d / ʔ-ḥ-d: واحد and אחד, 'one,' are one family (Arabic also has أحد). The unit-word has an even closer twin: Hebrew y at the start of a root regularly answers Arabic w (ولد/ילד), so وحدة lines up with יחידה. Both bureaucracies count settlement homes with it: وحدات = יחידות דיור. On the news, 'ones' are what get built; dunams are what they're built on."
 							}
 						},
 						{
@@ -2213,7 +2213,7 @@
 							"ar": "إخْطار",
 							"arPlain": "إخطار",
 							"en": "(military/demolition) notice",
-							"he": "צו (הריסה/פינוי)",
+							"he": "הודעה, התראה; צו (הריסה/פינוי)",
 							"pos": "noun",
 							"register": "news",
 							"example": {
@@ -2278,7 +2278,7 @@
 						{
 							"speaker": "أبو صالح",
 							"ar": "إخطار. علقوه عالشجرة متل الإعلان. بقولوا 'أراضي دولة'.",
-							"en": "A notice. They hung it on the tree like an advertisement. It says 'state lands.'",
+							"en": "A notice. They hung it on the tree like an advertisement. They say it's 'state lands.'",
 							"audio": "audio/tts/u6/d5-l06.wav"
 						},
 						{
@@ -2401,7 +2401,7 @@
 							"audio": "audio/tts/u6/u6-bu2ra.wav"
 						},
 						{
-							"ar": "وِحْدة",
+							"ar": "وَحْدة",
 							"en": "housing unit",
 							"audio": "audio/tts/u6/u6-wihde.wav"
 						},
@@ -2533,7 +2533,7 @@
 							"story": "z-r-ʕ: seed and sowing, identical in both — زرع/זרע on the same terraced hills for the same three thousand years. The most peaceful verb in this unit, and the one with the most riot police around its object."
 						},
 						{
-							"ar": "وِحْدة",
+							"ar": "وَحْدة",
 							"he": "אֶחָד",
 							"kind": "true",
 							"story": "w-ḥ-d / ʔ-ḥ-d: 'one.' واحد/אחד is the textbook Semitic cognate — and both governments count contested housing in its derivative: وحدات، יחידות. When the news says a thousand of them, remember you're hearing the number one, pluralized, doing politics."
@@ -2757,7 +2757,7 @@
 							"audio": "audio/tts/u6/c6-3.wav"
 						},
 						{
-							"ar": "____ الجيش عالبلد الفجر.",
+							"ar": "____ الجيش البلد الفجر.",
 							"en": "The army raided the town at dawn.",
 							"options": [
 								"اقتحم",

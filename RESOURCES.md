@@ -34,7 +34,9 @@ Everything below was live-verified by research agents on this date unless marked
 
 **YouTube rule (verified):** standard iframe embeds = permitted; downloading/re-serving = prohibited. Embed, never extract.
 
-## Audio generation (verified working on this machine)
+## Audio generation
+
+> **2026-12-24: the key has no free tier any more** (`HTTP 402, prepayment credits are depleted`). Everything below about free quota is history. New recordings cost money: ask the owner first. The Unit 6 backlog is counted by `node scripts/pending-audio.mjs`.
 
 - **Key:** `GEMINI_API_KEY` env var (user-level). Send as `x-goog-api-key` header. Never in URLs, never committed.
 - **Script:** `scripts/tts.mjs` (zero-dep Node, single + `--jobs` batch mode, retry on 429/5xx, writes RIFF/WAV from 24kHz 16-bit PCM). Sample definitions: `scripts/tts-samples.json`.
@@ -50,7 +52,7 @@ Everything below was live-verified by research agents on this date unless marked
 
 ## Images
 
-- **Model:** `gemini-3-pro-image-preview` via the existing imagen skill (same `GEMINI_API_KEY`).
+- **Model:** free backends only, via the imagen skill (Pollinations, Cloudflare FLUX). The Gemini image model used for the first covers bills per image and is off the table.
 - Art direction: editorial illustration, restrained geometry, olive/clay palette, **no text in images** (models garble Arabic script).
 
 ## The honest gaps (verified, so the plan doesn't pretend)

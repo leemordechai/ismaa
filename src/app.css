@@ -1,35 +1,44 @@
 @import '@fontsource-variable/fraunces';
 @import '@fontsource-variable/outfit';
-@import '@fontsource/amiri/400.css';
-@import '@fontsource/amiri/700.css';
-@import '@fontsource/ibm-plex-sans-arabic/400.css';
-@import '@fontsource/ibm-plex-sans-arabic/500.css';
-@import '@fontsource/frank-ruhl-libre/400.css';
-@import '@fontsource/frank-ruhl-libre/500.css';
+@import '@fontsource/amiri/arabic-400.css';
+@import '@fontsource/amiri/arabic-700.css';
+@import '@fontsource/ibm-plex-sans-arabic/arabic-400.css';
+@import '@fontsource/frank-ruhl-libre/hebrew.css';
 @import 'tailwindcss';
 
-@theme {
-	/* Palette — warm paper editorial, olive + clay accents (tatreez-adjacent, desaturated) */
-	--color-paper: #f8f5ee;
-	--color-paper-deep: #efe9dc;
-	--color-ink: #211d18;
-	--color-ink-soft: #5c554b;
-	--color-ink-faint: #8a8174;
-	--color-line: #ddd5c4;
-	--color-olive: #5c6b3c;
-	--color-olive-deep: #45522c;
-	--color-olive-wash: #e9ebdd;
-	--color-clay: #a8442f;
-	--color-clay-deep: #8a3424;
-	--color-clay-wash: #f3e4de;
+:root {
+	color-scheme: light dark;
+}
+:root[data-theme='light'] {
+	color-scheme: light;
+}
+:root[data-theme='dark'] {
+	color-scheme: dark;
+}
 
-	/* Type */
+@theme {
+	/* Warm paper, ink, olive and clay (PLAN.md §8), with the same idea at night. */
+	--color-paper: light-dark(#f8f5ee, #161513);
+	--color-paper-deep: light-dark(#efe9dc, #211f1b);
+	--color-ink: light-dark(#211d18, #ece6da);
+	--color-ink-soft: light-dark(#5c554b, #b8af9f);
+	--color-ink-faint: light-dark(#736a5d, #978d7d);
+	--color-line: light-dark(#ddd5c4, #35312a);
+	--color-olive: light-dark(#5c6b3c, #a3b57c);
+	--color-olive-deep: light-dark(#45522c, #bccb98);
+	--color-olive-wash: light-dark(#e9ebdd, #252a1b);
+	--color-clay: light-dark(#a8442f, #d9806a);
+	--color-clay-deep: light-dark(#8a3424, #e8a190);
+	--color-clay-wash: light-dark(#f3e4de, #35211b);
+
 	--font-display: 'Fraunces Variable', 'Frank Ruhl Libre', serif;
 	--font-ui: 'Outfit Variable', system-ui, sans-serif;
 	--font-ar: 'Amiri', serif;
 	--font-ar-ui: 'IBM Plex Sans Arabic', sans-serif;
 	--font-he: 'Frank Ruhl Libre', serif;
 
+	--radius-control: 10px;
+	--radius-card: 14px;
 	--ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -39,46 +48,110 @@
 		color: var(--color-ink);
 		background: var(--color-paper);
 		-webkit-font-smoothing: antialiased;
+		-webkit-text-size-adjust: 100%;
 	}
-
+	body {
+		margin: 0;
+		overflow-x: clip;
+	}
+	button,
+	a {
+		-webkit-tap-highlight-color: transparent;
+	}
+	button:not(:disabled) {
+		cursor: pointer;
+	}
+	:focus-visible {
+		outline: 2px solid var(--color-olive);
+		outline-offset: 2px;
+	}
 	::selection {
 		background: var(--color-olive-wash);
 		color: var(--color-olive-deep);
 	}
+	input,
+	textarea {
+		font-size: 16px; /* smaller text makes iOS zoom in on focus */
+	}
+}
 
-	[dir='rtl'] {
-		font-family: var(--font-ar);
+@layer components {
+	.btn {
+		display: inline-flex;
+		min-height: 44px;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+		padding: 8px 18px;
+		border-radius: var(--radius-control);
+		border: 1px solid var(--color-line);
+		font-size: 15px;
+		font-weight: 500;
+		text-align: center;
+		transition:
+			transform 0.2s var(--ease-out-expo),
+			border-color 0.2s;
+	}
+	.btn:hover:not(:disabled) {
+		border-color: var(--color-ink-faint);
+	}
+	.btn:active:not(:disabled) {
+		transform: scale(0.98);
+	}
+	.btn:disabled {
+		opacity: 0.45;
+	}
+	.btn-main {
+		background: var(--color-olive-deep);
+		border-color: transparent;
+		color: var(--color-paper);
+	}
+	.link {
+		display: inline-flex;
+		min-height: 44px;
+		align-items: center;
+		gap: 6px;
+		color: var(--color-ink-soft);
+		font-size: 14px;
+		text-decoration: underline;
+		text-decoration-color: var(--color-line);
+		text-underline-offset: 4px;
+	}
+	.link:hover {
+		color: var(--color-ink);
+	}
+	.tag {
+		display: inline-block;
+		border-radius: 5px;
+		padding: 1px 7px;
+		font-size: 13px;
+	}
+	.field {
+		width: 100%;
+		min-height: 44px;
+		border: 1px solid var(--color-line);
+		border-radius: var(--radius-control);
+		background: var(--color-paper);
+		padding: 9px 12px;
+	}
+	.card {
+		border: 1px solid var(--color-line);
+		border-radius: var(--radius-card);
 	}
 }
 
 @layer utilities {
-	.font-display {
-		font-family: var(--font-display);
-	}
-	.font-ar {
-		font-family: var(--font-ar);
-	}
-	.font-ar-ui {
-		font-family: var(--font-ar-ui);
-	}
-	.font-he {
-		font-family: var(--font-he);
-	}
-	/* Arabic body text: Amiri renders harakat well but needs generous line-height */
+	/* Amiri carries vowel marks well but needs room for them. */
 	.ar-text {
 		font-family: var(--font-ar);
 		direction: rtl;
-		line-height: 2;
+		line-height: 1.95;
 	}
-	.reveal {
-		opacity: 0;
-		transform: translateY(12px);
-		transition:
-			opacity 0.7s var(--ease-out-expo),
-			transform 0.7s var(--ease-out-expo);
-	}
-	.reveal.in {
-		opacity: 1;
-		transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* {
+		transition: none !important;
+		animation: none !important;
 	}
 }

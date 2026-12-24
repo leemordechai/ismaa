@@ -137,7 +137,7 @@
 							"example": { "ar": "سيدو بحكي عن البلد القديمة.", "en": "Grandpa tells stories about the old town." },
 							"audio": "audio/tts/u2/u2-sido.wav",
 							"audioEx": "audio/tts/u2/u2-sido-ex.wav",
-							"note": "Literally 'his master' — affectionate. The formal word is جدّ."
+							"note": "From سيد 'master', with the affectionate -و you also hear in عمو and خالو. The formal word is جدّ."
 						},
 						{
 							"id": "u2-teta",
@@ -238,7 +238,7 @@
 						},
 						{
 							"prompt": "Aunt Reem is whose sister?",
-							"options": ["إخت إمها", "إخت أبوها", "مرة عمها", "جارتها"],
+							"options": ["إخت إمها", "إخت أبوها", "مرت عمها", "جارتها"],
 							"answer": 0,
 							"why": "خالتي ريم، إخت إمي — خالة is the mother's side, every time."
 						},
@@ -254,13 +254,13 @@
 					"title": "The family tree",
 					"pairs": [
 						{ "ar": "جوز", "en": "husband", "audio": "audio/tts/u2/u2-joz.wav" },
-						{ "ar": "مرة", "en": "wife", "audio": "audio/tts/u2/u2-mara.wav" },
-						{ "ar": "عمّ", "en": "uncle — father's side", "audio": "audio/tts/u2/u2-3amm.wav" },
+						{ "ar": "مَرَة", "en": "wife", "audio": "audio/tts/u2/u2-mara.wav" },
+						{ "ar": "عَمّ", "en": "uncle — father's side", "audio": "audio/tts/u2/u2-3amm.wav" },
 						{ "ar": "خال", "en": "uncle — mother's side", "audio": "audio/tts/u2/u2-khal.wav" },
 						{ "ar": "سيدو", "en": "grandpa", "audio": "audio/tts/u2/u2-sido.wav" },
 						{ "ar": "تيتا", "en": "grandma", "audio": "audio/tts/u2/u2-teta.wav" },
 						{ "ar": "جار", "en": "neighbor", "audio": "audio/tts/u2/u2-jar.wav" },
-						{ "ar": "قرايب", "en": "relatives", "audio": "audio/tts/u2/u2-qarayib.wav" }
+						{ "ar": "قَرايِب", "en": "relatives", "audio": "audio/tts/u2/u2-qarayib.wav" }
 					]
 				},
 				{
@@ -289,7 +289,7 @@
 						},
 						{
 							"ar": "مرتو وجوزها",
-							"explanation": "Possessed spouses: جوزي، جوزها — and مرة grows a ت when owned: مرتي my wife, مرتو his wife. Hear the ت and you know a wife is being mentioned, not 'a time' (مرة also means 'once' — context and the ت decide).",
+							"explanation": "Possessed spouses: جوزي، جوزها — and مرة grows a ت when owned: مرتي my wife, مرتو his wife. Hear the ت and you know a wife is being mentioned. Don't mix it up with مَرّة 'once, a time', which has a doubled r; the wife is مَرَة, with a single r.",
 							"examples": [
 								{ "ar": "مرتو دكتورة في رام الله.", "en": "His wife is a doctor in Ramallah.", "audio": "audio/tts/u2/g1-2-1.wav" },
 								{ "ar": "جوزها مسافر عالخليج للشغل.", "en": "Her husband is away in the Gulf for work.", "audio": "audio/tts/u2/g1-2-2.wav" }
@@ -409,9 +409,9 @@
 							"pos": "noun",
 							"register": "shared",
 							"cognate": {
-								"kind": "true",
+								"kind": "loan",
 								"he": "מְהַנְדֵס",
-								"note": "Hebrew borrowed the Arabic مهندس whole — same word, Hebrew vowels. One of the quiet Arabic loans inside modern Hebrew."
+								"note": "A loan, not a shared inheritance: Hebrew borrowed הנדסה from Arabic هندسة in the Middle Ages, and מהנדס is its counterpart to مهندس."
 							},
 							"example": { "ar": "بنتها مهندسة في شركة كبيرة.", "en": "Her daughter is an engineer at a big company." },
 							"audio": "audio/tts/u2/u2-muhandis.wav",
@@ -426,11 +426,6 @@
 							"root": "س و ق",
 							"pos": "noun",
 							"register": "street",
-							"cognate": {
-								"kind": "shifted",
-								"he": "שׁוּק",
-								"note": "s-w-q means 'to drive (herds).' The שוק/سوق is where you drove them to sell; the سواق still drives. Market and driver, one root."
-							},
 							"example": { "ar": "سواق السرفيس بعرف كل الطرق.", "en": "The serveece driver knows every road." },
 							"audio": "audio/tts/u2/u2-sawwaq.wav",
 							"audioEx": "audio/tts/u2/u2-sawwaq-ex.wav",
@@ -512,7 +507,7 @@
 					"transcript": [
 						{ "speaker": "أبو خليل", "ar": "أنا أبو خليل، سواق تاكسي من خمسطعش سنة.", "en": "I'm Abu Khalil — a taxi driver for fifteen years." },
 						{ "speaker": "أبو خليل", "ar": "الدوام تبعي طويل: من ستة الصبح لتمانية المسا.", "en": "My shift is long: six in the morning to eight at night." },
-						{ "speaker": "أبو خليل", "ar": "الشغل تعبان والبنزين غالي، بس الحمدلله.", "en": "The work is tiring and fuel is expensive — but thank God." },
+						{ "speaker": "أبو خليل", "ar": "الشغل تعبان والبنزين غالي، بس الحمدلله.", "en": "Business is bad and fuel is expensive — but thank God." },
 						{ "speaker": "أبو خليل", "ar": "معاش ثابت ما في — كل يوم برزقه.", "en": "There's no fixed salary — each day brings its own." },
 						{ "speaker": "أبو خليل", "ar": "مرتي معلمة في مدرسة بنات.", "en": "My wife is a teacher in a girls' school." },
 						{ "speaker": "أبو خليل", "ar": "ابني الكبير مهندس — بس عاطل عن الشغل من سنة.", "en": "My eldest son is an engineer — but unemployed for a year." },
@@ -559,14 +554,14 @@
 					"type": "match",
 					"title": "Who does what",
 					"pairs": [
-						{ "ar": "شغل", "en": "work, job", "audio": "audio/tts/u2/u2-shughul.wav" },
-						{ "ar": "موظف", "en": "employee, clerk", "audio": "audio/tts/u2/u2-muwazzaf.wav" },
-						{ "ar": "معلم", "en": "teacher; boss", "audio": "audio/tts/u2/u2-m3allem.wav" },
-						{ "ar": "مهندس", "en": "engineer", "audio": "audio/tts/u2/u2-muhandis.wav" },
-						{ "ar": "سواق", "en": "driver", "audio": "audio/tts/u2/u2-sawwaq.wav" },
-						{ "ar": "دوام", "en": "work hours", "audio": "audio/tts/u2/u2-dawam.wav" },
-						{ "ar": "معاش", "en": "salary", "audio": "audio/tts/u2/u2-ma3ash.wav" },
-						{ "ar": "عاطل عن الشغل", "en": "unemployed", "audio": "audio/tts/u2/u2-3atel.wav" }
+						{ "ar": "شُغُل", "en": "work, job", "audio": "audio/tts/u2/u2-shughul.wav" },
+						{ "ar": "مُوَظَّف", "en": "employee, clerk", "audio": "audio/tts/u2/u2-muwazzaf.wav" },
+						{ "ar": "مْعَلِّم", "en": "teacher; boss", "audio": "audio/tts/u2/u2-m3allem.wav" },
+						{ "ar": "مُهَنْدِس", "en": "engineer", "audio": "audio/tts/u2/u2-muhandis.wav" },
+						{ "ar": "سَوّاق", "en": "driver", "audio": "audio/tts/u2/u2-sawwaq.wav" },
+						{ "ar": "دَوام", "en": "work hours", "audio": "audio/tts/u2/u2-dawam.wav" },
+						{ "ar": "مَعاش", "en": "salary", "audio": "audio/tts/u2/u2-ma3ash.wav" },
+						{ "ar": "عاطِل عن الشُغُل", "en": "unemployed", "audio": "audio/tts/u2/u2-3atel.wav" }
 					]
 				},
 				{
@@ -610,14 +605,14 @@
 						{
 							"ar": "مُهَنْدِس",
 							"he": "מְהַנְדֵס",
-							"kind": "true",
-							"story": "Modern Hebrew needed an engineer and simply took the Arabic مهندس (itself built on Persian andāza, 'measure'). Same word, retuned vowels — a loan hiding in plain sight in every Israeli office."
+							"kind": "loan",
+							"story": "Hebrew took הנדסה from Arabic هندسة back in the Middle Ages (the Arabic itself goes back to the Iranian word behind Persian andāza, 'measure'), and מהנדס follows مهندس. A loan hiding in plain sight in every Israeli office."
 						},
 						{
-							"ar": "سوق / سَوّاق",
+							"ar": "سوق",
 							"he": "שׁוּק",
-							"kind": "shifted",
-							"story": "The root s-w-q means to drive herds. Drive them where? To market — the سوق/שוק. The سواق kept the original job: he still drives. Your shuk runs on a driving root."
+							"kind": "true",
+							"story": "Same word, same meaning: Arabic سوق and Hebrew שוק both come from Aramaic šūqā, 'street, market', which goes back to Akkadian sūqu, 'street'. Don't add سوّاق to the family — the driver comes from ساق, 'to drive', a different word that only looks related."
 						},
 						{
 							"ar": "بَطّال",
@@ -682,7 +677,7 @@
 							"cognate": {
 								"kind": "shifted",
 								"he": "נֶחְלַץ",
-								"note": "ḥ-l-ṣ — to pull free. Arabic خلص: finished, free of it. Hebrew נחלץ: extricated. Done = out."
+								"note": "خ-ل-ص / ח-ל-צ — to pull free. Arabic خلص: finished, free of it. Hebrew נחלץ: extricated. Done = out."
 							},
 							"example": { "ar": "خلصت شغلي ورُحت عالبيت.", "en": "I finished my work and went home." },
 							"audio": "audio/tts/u2/u2-khallas.wav",
@@ -742,7 +737,7 @@
 							"example": { "ar": "عنا عزومة عند الجيران الجمعة.", "en": "We're invited to dinner at the neighbors' on Friday." },
 							"audio": "audio/tts/u2/u2-3azumeh.wav",
 							"audioEx": "audio/tts/u2/u2-3azumeh-ex.wav",
-							"note": "From عزم, to resolve/invite. Careful with the ear: عَزومة is dinner, أَزمة is a traffic jam. One vowel between feast and gridlock."
+							"note": "From عزم, to resolve/invite. Careful with the ear: عَزومة is dinner, أَزمة is a traffic jam. Listen for the ع at the start and the long ū in the middle."
 						},
 						{
 							"id": "u2-ta3ban",
@@ -770,7 +765,7 @@
 							"cognate": {
 								"kind": "true",
 								"he": "נִמְנֵם",
-								"note": "n-w-m. Hebrew kept the doze — נמנם, תנומה; Arabic made it the whole night. אל ינום שומר ישראל uses your verb."
+								"note": "n-w-m. Hebrew kept the doze — נמנם, תנומה; Arabic made it the whole night. לא ינום ולא יישן שומר ישראל uses your verb."
 							},
 							"example": { "ar": "الولاد ناموا بكير مبارح.", "en": "The kids went to sleep early yesterday." },
 							"audio": "audio/tts/u2/u2-nam.wav",
@@ -910,7 +905,7 @@
 							"ar": "خَلَّص",
 							"he": "נֶחְלַץ",
 							"kind": "shifted",
-							"story": "ḥ-l-ṣ is pulling something free. Hebrew extricates — נחלץ מהבוץ; Arabic finishes — خلصت الشغل: I pulled free of it. And bare خلص! is the universal 'enough' — the act of pulling yourself out of a conversation."
+							"story": "خ-ل-ص / ח-ל-צ is pulling something free. Hebrew extricates — נחלץ מהבוץ; Arabic finishes — خلصت الشغل: I pulled free of it. And bare خلص! is the universal 'enough' — the act of pulling yourself out of a conversation."
 						}
 					]
 				}
@@ -984,9 +979,9 @@
 							"pos": "noun",
 							"register": "street",
 							"cognate": {
-								"kind": "shifted",
-								"he": "תְּלָת",
-								"note": "Hebrew counts שלוש, but Aramaic counted תלת — and Palestinian تلاتة sits with the Aramaic. The substrate under the dialect is the same one under the Gemara."
+								"kind": "true",
+								"he": "שְׁלוֹשִׁים",
+								"note": "Same ancient number. The original th sound became שׁ in Hebrew (שלושים) and stayed ث in formal Arabic (ثلاثين); city Palestinian then turned ث into ت. Aramaic made the same change on its own — hence תלת."
 							},
 							"example": { "ar": "عمرها تلاتين سنة.", "en": "She's thirty years old." },
 							"audio": "audio/tts/u2/u2-talatin.wav",
@@ -1005,7 +1000,7 @@
 							"cognate": {
 								"kind": "true",
 								"he": "חֲמִשִּׁים",
-								"note": "ḥ-m-š — five and fifty walk together in both languages: خمسة/חמש, خمسين/חמישים."
+								"note": "خ-م-س / ח-מ-ש — five and fifty walk together in both languages: خمسة/חמש, خمسين/חמישים."
 							},
 							"example": { "ar": "المشوار بكلف خمسين شيكل.", "en": "The trip costs fifty shekels." },
 							"audio": "audio/tts/u2/u2-khamsin.wav",
@@ -1025,10 +1020,10 @@
 								"he": "מֵאָה",
 								"note": "miyyeh is מאה with Palestinian vowels — same ancient hundred."
 							},
-							"example": { "ar": "في مية واحد بالعزومة!", "en": "There are a hundred people at the dinner!" },
+							"example": { "ar": "في ميت واحد بالعزومة!", "en": "There are a hundred people at the dinner!" },
 							"audio": "audio/tts/u2/u2-miyyeh.wav",
 							"audioEx": "audio/tts/u2/u2-miyyeh-ex.wav",
-							"note": "ميتين 200, تلاتمية 300 — the hundreds stack the same way."
+							"note": "Before a counted noun it becomes ميت: ميت شيكل. ميتين 200, تلاتمية 300 — the hundreds stack the same way."
 						},
 						{
 							"id": "u2-nuss",
@@ -1191,14 +1186,14 @@
 					"type": "match",
 					"title": "Digits to words",
 					"pairs": [
-						{ "ar": "إحدعش", "en": "11", "audio": "audio/tts/u2/u2-ihda3sh.wav" },
-						{ "ar": "خمسطعش", "en": "15", "audio": "audio/tts/u2/u2-khamista3sh.wav" },
-						{ "ar": "عشرين", "en": "20", "audio": "audio/tts/u2/u2-3ishrin.wav" },
-						{ "ar": "تلاتين", "en": "30", "audio": "audio/tts/u2/u2-talatin.wav" },
-						{ "ar": "خمسين", "en": "50", "audio": "audio/tts/u2/u2-khamsin.wav" },
-						{ "ar": "مية", "en": "100", "audio": "audio/tts/u2/u2-miyyeh.wav" },
-						{ "ar": "نص", "en": "half (:30)", "audio": "audio/tts/u2/u2-nuss.wav" },
-						{ "ar": "ربع", "en": "quarter (:15)", "audio": "audio/tts/u2/u2-rub3.wav" }
+						{ "ar": "إحْدَعِش", "en": "11", "audio": "audio/tts/u2/u2-ihda3sh.wav" },
+						{ "ar": "خَمِسْطَعِش", "en": "15", "audio": "audio/tts/u2/u2-khamista3sh.wav" },
+						{ "ar": "عِشْرين", "en": "20", "audio": "audio/tts/u2/u2-3ishrin.wav" },
+						{ "ar": "تَلاتين", "en": "30", "audio": "audio/tts/u2/u2-talatin.wav" },
+						{ "ar": "خَمْسين", "en": "50", "audio": "audio/tts/u2/u2-khamsin.wav" },
+						{ "ar": "مِيّة", "en": "100", "audio": "audio/tts/u2/u2-miyyeh.wav" },
+						{ "ar": "نُص", "en": "half (:30)", "audio": "audio/tts/u2/u2-nuss.wav" },
+						{ "ar": "رُبع", "en": "quarter (:15)", "audio": "audio/tts/u2/u2-rub3.wav" }
 					]
 				},
 				{
@@ -1253,9 +1248,9 @@
 						},
 						{
 							"ar": "تَلاتة",
-							"he": "תְּלָת",
-							"kind": "shifted",
-							"story": "Hebrew says שלוש — but its sibling Aramaic said תלת (תלת־ממדי survives in modern Hebrew!). Palestinian تلاتة keeps the Aramaic consonants. The dialect's deep layer and the Talmud's language are neighbors."
+							"he": "שָׁלוֹשׁ",
+							"kind": "true",
+							"story": "One Proto-Semitic number, one lisped th, three outcomes: Hebrew made it שׁ (שלוש), Aramaic made it ת (תלת — it survives in תלת־ממדי), and Arabic kept it as ث in ثلاثة. City Palestinian later turned that ث into ت, so تلاتة ends up sounding like the Aramaic. A parallel change, not an inheritance."
 						}
 					]
 				}
@@ -1287,7 +1282,7 @@
 							"example": { "ar": "هاد الكتاب تبع سيدو.", "en": "This book is grandpa's." },
 							"audio": "audio/tts/u2/u2-taba3.wav",
 							"audioEx": "audio/tts/u2/u2-taba3-ex.wav",
-							"note": "The dialect's של. Kin fuse possessives directly (أبوي); things take تبع: الشغل تبعي، السيارة تبعتنا."
+							"note": "The dialect's של. Kin and many everyday nouns take the possessive ending directly (أبوي، بيتي، شغلي); تبع is the other way to say it, common with things: الشغل تبعي، السيارة تبعتنا."
 						},
 						{
 							"id": "u2-3ind",
@@ -1398,7 +1393,7 @@
 							"example": { "ar": "بساعد أبوي بالشغل كل صيف.", "en": "I help my father with work every summer." },
 							"audio": "audio/tts/u2/u2-sa3ad.wav",
 							"audioEx": "audio/tts/u2/u2-sa3ad-ex.wav",
-							"note": "From ساعِد, the forearm — to lend an arm. الله يساعدك — the blessing for anyone mid-task."
+							"note": "Same root as ساعِد, the forearm — to lend an arm. الله يساعدك — the blessing for anyone mid-task."
 						},
 						{
 							"id": "u2-saraf",
@@ -1475,7 +1470,7 @@
 						},
 						{
 							"prompt": "How many times a day does her mother call?",
-							"options": ["عشر مرات", "مرة وحدة", "كل يومين", "مية مرة"],
+							"options": ["عشر مرات", "مرة وحدة", "كل يومين", "ميت مرة"],
 							"answer": 0,
 							"why": "عشر مرات باليوم — and بتسأل عني is the caring 'asks after me,' your سأل عن in action."
 						}
@@ -1538,13 +1533,13 @@
 							"ar": "سَأل",
 							"he": "שָׁאַל",
 							"kind": "true",
-							"story": "š-ʔ-l, to ask. שאלה and سؤال are the same noun; and both cultures ask after people, not just about facts — לשאול בשלומו is سأل عنه exactly."
+							"story": "š-ʔ-l, to ask. שאלה and سؤال come from the same root; and both cultures ask after people, not just about facts — לשאול בשלומו is سأل عنه exactly."
 						},
 						{
 							"ar": "اشْتاق",
 							"he": "תְּשׁוּקָה",
 							"kind": "true",
-							"story": "š-w-q is longing. Hebrew gave it to desire — וְאֵלַיִךְ תְּשׁוּקָתוֹ — and Palestinian gave it to the phone call home: اشتقتلك. One root, both aches."
+							"story": "š-w-q is longing. Hebrew gave it to desire — וְעָלַי תְּשׁוּקָתוֹ — and Palestinian gave it to the phone call home: اشتقتلك. One root, both aches."
 						},
 						{
 							"ar": "زار",
@@ -1627,13 +1622,13 @@
 					"title": "The unit in eight pairs",
 					"pairs": [
 						{ "ar": "تيتا", "en": "grandma", "audio": "audio/tts/u2/u2-teta.wav" },
-						{ "ar": "معاش", "en": "salary", "audio": "audio/tts/u2/u2-ma3ash.wav" },
-						{ "ar": "تعبان", "en": "tired", "audio": "audio/tts/u2/u2-ta3ban.wav" },
-						{ "ar": "عزومة", "en": "dinner invitation", "audio": "audio/tts/u2/u2-3azumeh.wav" },
-						{ "ar": "خمسين", "en": "50", "audio": "audio/tts/u2/u2-khamsin.wav" },
+						{ "ar": "مَعاش", "en": "salary", "audio": "audio/tts/u2/u2-ma3ash.wav" },
+						{ "ar": "تَعْبان", "en": "tired", "audio": "audio/tts/u2/u2-ta3ban.wav" },
+						{ "ar": "عَزومة", "en": "dinner invitation", "audio": "audio/tts/u2/u2-3azumeh.wav" },
+						{ "ar": "خَمْسين", "en": "50", "audio": "audio/tts/u2/u2-khamsin.wav" },
 						{ "ar": "إلا ربع", "en": "quarter to (:45)" },
-						{ "ar": "ساعد", "en": "helped", "audio": "audio/tts/u2/u2-sa3ad.wav" },
-						{ "ar": "قرايب", "en": "relatives", "audio": "audio/tts/u2/u2-qarayib.wav" }
+						{ "ar": "ساعَد", "en": "helped", "audio": "audio/tts/u2/u2-sa3ad.wav" },
+						{ "ar": "قَرايِب", "en": "relatives", "audio": "audio/tts/u2/u2-qarayib.wav" }
 					]
 				},
 				{
@@ -1645,13 +1640,13 @@
 						{ "ar": "الدوام من سبعة ____ ربع لتلاتة.", "en": "The shift runs from quarter to seven until three.", "options": ["إلا", "و", "نص"], "answer": 0, "audio": "audio/tts/u2/c6-3.wav" },
 						{ "ar": "صار لي ____ سنة بهالشغل.", "en": "I've been in this job fifteen years.", "options": ["خمسطعش", "خمسة وخمسين", "مية"], "answer": 0, "audio": "audio/tts/u2/c6-4.wav" },
 						{ "ar": "____ نص المعاش على العيلة.", "en": "I spend half the salary on the family.", "options": ["بصرف", "بسأل", "بزور"], "answer": 0, "audio": "audio/tts/u2/c6-5.wav" },
-						{ "ar": "لسا ما ____ من الشغل.", "en": "He hasn't come back from work yet.", "options": ["رجعش", "رجع", "برجع"], "answer": 0, "audio": "audio/tts/u2/c6-6.wav" }
+						{ "ar": "لسا ما ____ من الشغل.", "en": "He hasn't come back from work yet.", "options": ["رجعش", "رجعوا", "برجع"], "answer": 0, "audio": "audio/tts/u2/c6-6.wav" }
 					]
 				},
 				{
 					"type": "listen",
 					"title": "Real street: how did you meet your spouse?",
-					"titleAr": "استماع حر — كيف تعرفت على جوزك؟",
+					"titleAr": "استماع حر — كيف تعرفتي على جوزك؟",
 					"brief": "The Ask Project again — Ramallah and around, one question: how did you meet your husband or wife? The answers run on exactly this unit's machinery: قرايب who introduced them, جامعة or شغل where they met, خطبنا (we got engaged), and ages and years flying by. Watch a few minutes; replay any answer that almost lands.",
 					"youtubeId": "rLfkPLEzzPo",
 					"preQuestions": [

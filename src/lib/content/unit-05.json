@@ -85,7 +85,7 @@
 							"cognate": {
 								"kind": "true",
 								"he": "נֵר",
-								"note": "n-w-r: Arabic split the root into نار the fire and نور the light; Hebrew kept נר the candle, נורה the bulb, מנורה the lamp — and منارة/מנורה are the same lighthouse. One root, lit at both ends."
+								"note": "n-w-r: Arabic split the root into نار the fire and نور the light; Hebrew kept נר the candle, נורה the bulb, מנורה the lamp — and منارة (lighthouse, minaret) and מנורה (lamp) are one word-shape on that root. One root, lit at both ends."
 							}
 						},
 						{
@@ -309,9 +309,9 @@
 						{
 							"prompt": "Abu Jamil's two sources:",
 							"options": [
-								"ابن أخته، وعينه — شاف الإطفائية بحاله",
+								"ابن أخته، وعينه — شاف الإطفائية بنفسه",
 								"التلفزيون والجريدة",
-								"أبو العبد بحاله",
+								"أبو العبد نفسه",
 								"الشرطة"
 							],
 							"answer": 0,
@@ -1617,7 +1617,7 @@
 							"cognate": {
 								"kind": "true",
 								"he": "רִשְׁמִי",
-								"note": "r-s-m / r-š-m: Arabic رسم inscribes; Hebrew רשם writes down (רשימה is a list, נרשם is registered). Both languages then agreed: רשמי/رسمي, the official, is whatever got itself written. Bureaucracy's oldest shared axiom."
+								"note": "r-s-m / r-š-m: Arabic رسم inscribes; Hebrew רשם writes down (רשימה is a list, נרשם is registered). The adjective itself is no coincidence: Ben-Yehuda coined רשמי, official, on the model of Arabic رسمي."
 							}
 						},
 						{
@@ -1664,7 +1664,7 @@
 							"register": "news",
 							"example": {
 								"ar": "فتحوا تحقيق بسبب الحريق.",
-								"en": "They opened an investigation into the fire's cause."
+								"en": "They opened an investigation because of the fire."
 							},
 							"audio": "audio/tts/u5/u5-tahqiq.wav",
 							"audioEx": "audio/tts/u5/u5-tahqiq-ex.wav",
@@ -1690,7 +1690,7 @@
 							"cognate": {
 								"kind": "shifted",
 								"he": "סִיבָּה",
-								"note": "When medieval Jewish translators — the Ibn Tibbons, rendering Arabic philosophy into Hebrew — needed 'cause' (Arabic سبب), they pressed the root of סבב, to turn, into service: סיבה. The meaning is an Arabic transplant that took so completely nobody feels the seam. Every Israeli סיבה still turns on it."
+								"note": "Hebrew already had the noun: סִבָּה in 1 Kings 12:15 is a turn of events, from סבב, to turn. When medieval Jewish translators rendered Arabic philosophy into Hebrew and needed 'cause' (Arabic سبب), they used this similar-sounding word for it. The word is Hebrew; the meaning 'cause' settled in under Arabic influence."
 							}
 						},
 						{
@@ -2015,13 +2015,13 @@
 							"ar": "رَسْمي",
 							"he": "רִשְׁמִי",
 							"kind": "true",
-							"story": "r-s-m: to inscribe. Arabic رسم draws and prescribes; Hebrew רשם lists and registers. Then both derived the same adjective the same way — رسمي/רשמי, 'written-down' = official. Two bureaucracies, one etymological rubber stamp."
+							"story": "r-s-m: to inscribe. Arabic رسم draws and prescribes; Hebrew רשם lists and registers. The adjective then crossed over: Ben-Yehuda coined רשמי, 'official,' on the model of Arabic رسمي. The roots are cousins; the rubber stamp was copied."
 						},
 						{
 							"ar": "سَبَب",
 							"he": "סִיבָּה",
 							"kind": "shifted",
-							"story": "The cause célèbre of borrowed meanings: medieval Hebrew needed Arabic's سبب (cause) to translate Arabic philosophy, so the Tibbonid translators bent סבב — to turn — into סיבה. It took so well that a thousand years later every Israeli 'because' still pivots on an Arabic idea."
+							"story": "The cause célèbre of borrowed meanings: biblical סִבָּה was a turn of events, from סבב, to turn. Medieval translators of Arabic philosophy needed a word for سبب (cause) and gave the job to סיבה. It took so well that some eight centuries later every Israeli 'reason' still carries an Arabic idea."
 						},
 						{
 							"ar": "بَيان",
@@ -2221,12 +2221,7 @@
 							"audio": "audio/tts/u5/u5-sahhah.wav",
 							"audioEx": "audio/tts/u5/u5-sahhah-ex.wav",
 							"root": "ص ح ح",
-							"note": "Unit 1's صحيح and Unit 4's صحتين, now transitive: to make-true. The تصحيح is journalism's quietest genre — Lesson 6's clip won't have one, but the habit of looking for it should be permanent.",
-							"cognate": {
-								"kind": "shifted",
-								"he": "צַח",
-								"note": "ṣ-ḥ-ḥ: Arabic صحّ is soundness — health (صحة), truth (صحيح), the table blessing (صحتين). Hebrew kept צח for the pure and the clear: צחות is crystalline speech. To correct a story — صحّح — is to restore it to clarity both languages filed under the same root."
-							}
+							"note": "Unit 1's صحيح and Unit 4's صحتين, now transitive: to make-true. The تصحيح is journalism's quietest genre — Lesson 6's clip won't have one, but the habit of looking for it should be permanent."
 						}
 					]
 				},
@@ -2506,13 +2501,7 @@
 							"ar": "حَدَث",
 							"he": "חֲדָשׁוֹת",
 							"kind": "true",
-							"story": "ḥ-d-th / ḥ-d-sh: the crown jewel of this unit's ledger. Arabic حدث (event) and حديث (new); Hebrew חדש (new), חודש (the new moon), חדשות (the news — literally 'the new things'). The two languages built their entire news vocabulary on the same root and never compared notes. Now you have."
-						},
-						{
-							"ar": "صَحّ",
-							"he": "צַח",
-							"kind": "shifted",
-							"story": "ṣ-ḥ-ḥ: soundness and clarity. Arabic صح runs health (صحة), truth (صحيح), table blessings (صحتين), and corrections (صحّح); Hebrew's צח kept the crystalline — pure, radiant, צחות for polished speech. When the agency صححت the story, it did what both languages always meant: made it clear again."
+							"story": "ḥ-d-th / ḥ-d-sh: the crown jewel of this unit's ledger. Arabic حدث (event) and حديث (new); Hebrew חדש (new), חודש (the new moon), חדשות (the news — literally 'the new things'). Hebrew named the news from this root; Arabic kept it for the event and for 'new,' and took its word for news, أخبار, from خبر."
 						}
 					]
 				}

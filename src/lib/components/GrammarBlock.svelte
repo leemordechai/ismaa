@@ -1,30 +1,26 @@
 <script lang="ts">
-	import type { GrammarPoint } from '$lib/types';
+	import type { GrammarPoint } from '../types.ts';
 	import AudioButton from './AudioButton.svelte';
 
 	let { points }: { points: GrammarPoint[] } = $props();
 </script>
 
-<div class="space-y-8">
+<div class="divide-line divide-y">
 	{#each points as point}
-		<div class="grid gap-5 md:grid-cols-[1fr_1.2fr]">
-			<div>
-				<p class="font-ar text-2xl leading-relaxed font-bold" dir="rtl">{point.ar}</p>
-				<p class="text-ink-soft mt-2 max-w-[48ch] text-sm leading-relaxed">{point.explanation}</p>
-			</div>
-			<div class="border-line space-y-3 border-s ps-5">
+		<article class="py-6 first:pt-0">
+			<h3 class="ar-text text-2xl font-bold" lang="ar">{point.ar}</h3>
+			<p class="text-ink-soft mt-2 max-w-[62ch] leading-relaxed">{point.explanation}</p>
+			<ul class="mt-4 space-y-3">
 				{#each point.examples as ex}
-					<div class="flex items-start gap-2.5">
-						{#if ex.audio}
-							<AudioButton src={ex.audio} size="sm" label="Hear the example" />
-						{/if}
-						<div class="min-w-0">
-							<p class="ar-text text-xl" dir="rtl">{ex.ar}</p>
+					<li class="flex items-start gap-3">
+						<AudioButton src={ex.audio} label="Hear the example" />
+						<div class="min-w-0 flex-1">
+							<p class="ar-text text-[1.4rem]" lang="ar">{ex.ar}</p>
 							<p class="text-ink-soft text-sm">{ex.en}</p>
 						</div>
-					</div>
+					</li>
 				{/each}
-			</div>
-		</div>
+			</ul>
+		</article>
 	{/each}
 </div>
