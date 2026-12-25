@@ -256,7 +256,7 @@
 						},
 						{
 							"speaker": "أبو جميل",
-							"ar": "ابن أختي مرق من هناك هلّق. وشفت الإطفائية بحالي.",
+							"ar": "ابن أختي مرق من هناك هلّق. وشفت الإطفائية بعيني.",
 							"en": "My nephew just passed by there. And I saw the fire truck myself.",
 							"audio": "audio/tts/u5/d1-l05.wav"
 						},
@@ -789,7 +789,7 @@
 						},
 						{
 							"speaker": "سيدو",
-							"ar": "طبيعتها، الله يعينهم. خلص، خلصت النشرة — طفي التلفزيون يا ستي.",
+							"ar": "طبيعتها، الله يعينهم. خلص، خلصت النشرة — طفي التلفزيون يا سيدي.",
 							"en": "'Normal' — God give them strength. That's it, bulletin's over — turn off the TV, sweetheart.",
 							"audio": "audio/tts/u5/d2-l10.wav"
 						}

@@ -511,7 +511,7 @@
 						{ "speaker": "أبو خليل", "ar": "معاش ثابت ما في — كل يوم برزقه.", "en": "There's no fixed salary — each day brings its own." },
 						{ "speaker": "أبو خليل", "ar": "مرتي معلمة في مدرسة بنات.", "en": "My wife is a teacher in a girls' school." },
 						{ "speaker": "أبو خليل", "ar": "ابني الكبير مهندس — بس عاطل عن الشغل من سنة.", "en": "My eldest son is an engineer — but unemployed for a year." },
-						{ "speaker": "أبو خليل", "ar": "بقوله: تعال اشتغل معي عالتاكسي. بضحك ويقول: يابا، درست خمس سنين!", "en": "I tell him: come work with me on the taxi. He laughs and says: Dad, I studied five years!" },
+						{ "speaker": "أبو خليل", "ar": "بقوله: تعال اشتغل معي عالتاكسي. بضحك وبقول: يابا، درست خمس سنين!", "en": "I tell him: come work with me on the taxi. He laughs and says: Dad, I studied five years!" },
 						{ "speaker": "أبو خليل", "ar": "هيك الشغل في بلادنا — الشهادة في إيد، والإيد التانية فاضية.", "en": "That's work in our country — the diploma in one hand, and the other hand empty." }
 					],
 					"questions": [
@@ -805,7 +805,7 @@
 						{ "speaker": "أم يوسف", "ar": "مشوار شو؟", "en": "What errand?", "audio": "audio/tts/u2/d3-l05.wav" },
 						{ "speaker": "أبو يوسف", "ar": "جبت إشي لعزومة بكرا. مش رح أقولك شو.", "en": "I got something for tomorrow's dinner. I'm not telling you what.", "audio": "audio/tts/u2/d3-l06.wav" },
 						{ "speaker": "أم يوسف", "ar": "يا زلمة احكي! شو جبت؟", "en": "Come on, man, talk! What did you get?", "audio": "audio/tts/u2/d3-l07.wav" },
-						{ "speaker": "أبو يوسف", "ar": "صبري عليّ. وين الولاد؟", "en": "Be patient with me. Where are the kids?", "audio": "audio/tts/u2/d3-l08.wav" },
+						{ "speaker": "أبو يوسف", "ar": "اصبري عليّ. وين الولاد؟", "en": "Be patient with me. Where are the kids?", "audio": "audio/tts/u2/d3-l08.wav" },
 						{ "speaker": "أم يوسف", "ar": "ناموا قبل شوي — كانوا تعبانين من المدرسة.", "en": "They fell asleep a little while ago — tired from school.", "audio": "audio/tts/u2/d3-l09.wav" },
 						{ "speaker": "أبو يوسف", "ar": "منيح. أنا كمان تعبان، بدي أنام بدري.", "en": "Good. I'm tired too — I want to sleep early.", "audio": "audio/tts/u2/d3-l10.wav" }
 					]
@@ -1105,7 +1105,7 @@
 						{ "speaker": "أم فادي", "ar": "بيتنا رقم تلاتة وعشرين، الطابق التاني.", "en": "Our building is number twenty-three, second floor." },
 						{ "speaker": "أم فادي", "ar": "بصحى الساعة خمسة ونص، وبنام إحدعش ونص.", "en": "I wake at five thirty and sleep at eleven thirty." },
 						{ "speaker": "أم فادي", "ar": "الدوام تبعي من سبعة إلا ربع لتلاتة.", "en": "My shift runs from quarter to seven until three." },
-						{ "speaker": "أم فادي", "ar": "جوزي بشتغل ستة أيام وبستريح يوم واحد.", "en": "My husband works six days and rests one." },
+						{ "speaker": "أم فادي", "ar": "جوزي بشتغل ست أيام وبستريح يوم واحد.", "en": "My husband works six days and rests one." },
 						{ "speaker": "أم فادي", "ar": "هاي حياتنا: كلها أرقام — والحمدلله على كل حال.", "en": "That's our life: all numbers — and thank God regardless." }
 					],
 					"questions": [

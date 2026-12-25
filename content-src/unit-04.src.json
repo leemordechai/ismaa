@@ -406,9 +406,9 @@
 			],
 			"match": ["suq", "masari", "qahweh", "jibneh", "maleh", "ju3an", "bayya3", "knafeh"],
 			"cloze": [
-				["البندورة ال____ أزكى من بندورة المشاتل.", "Baladi tomatoes are tastier than greenhouse ones.", ["بلدي", "غالية", "كبيرة"], 0],
+				["البندورة ال____ أزكى من بندورة البيوت البلاستيكية.", "Baladi tomatoes are tastier than greenhouse ones.", ["بلدي", "غالية", "كبيرة"], 0],
 				["ما معي فراطة — اكتبها عال____.", "No change on me — put it on the tab.", ["حساب", "ميزان", "كيس"], 0],
-				["الضيف ما بياكل إلا لما نقول ____.", "The guest won't eat until we say tafaddal.", ["تفضل", "يلا", "بكفي"], 0],
+				["الضيف ما بوكل إلا لما نقول ____.", "The guest won't eat until we say tafaddal.", ["تفضل", "يلا", "بكفي"], 0],
 				["زيت السنة الجديدة بنزل بعد ____ الزيتون.", "The new oil comes after the olive harvest.", ["قطف", "بيع", "وزن"], 0],
 				["قهوة ____ لسيدو، وحلوة للولاد.", "Bitter coffee for grandpa, sweet for the kids.", ["سادة", "مالحة", "باردة"], 0],
 				["صحتين! — على ____.", "Bon appétit! — (the reply:) on your heart.", ["قلبك", "إيدك", "راسك"], 0]

@@ -66,7 +66,7 @@
 <section class="border-line text-ink-soft border-t py-6 text-[15px] leading-relaxed">
 	<h2 class="text-ink text-lg font-medium">About</h2>
 	<p class="mt-1 max-w-[62ch]">
-		Urban Palestinian Arabic as spoken in Jerusalem and Ramallah. The lessons were written by Claude, and Claude Opus 5.6 checked them in December 2026. No native speaker has reviewed them yet. The voices of Units 6 and 7 were made with لهجتنا, built on OmniVoice (CC BY-NC), from the voices of the earlier units.
+		Urban Palestinian Arabic as spoken in Jerusalem and Ramallah. The lessons were written by Claude, and Claude Opus 5.6 checked them in December 2026. No native speaker has reviewed them yet. The voices of Units 6 and 7, and of a few corrected lines in earlier units, were made with لهجتنا, built on OmniVoice (CC BY-NC), from the voices of the earlier units.
 		{#if inClaude}Practice and questions use your own Claude account.{/if}
 	</p>
 </section>

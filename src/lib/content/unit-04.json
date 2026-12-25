@@ -2650,7 +2650,7 @@
 					"title": "Fill the gap",
 					"items": [
 						{
-							"ar": "البندورة ال____ أزكى من بندورة المشاتل.",
+							"ar": "البندورة ال____ أزكى من بندورة البيوت البلاستيكية.",
 							"en": "Baladi tomatoes are tastier than greenhouse ones.",
 							"options": [
 								"بلدي",
@@ -2672,7 +2672,7 @@
 							"audio": "audio/tts/u4/c6-2.wav"
 						},
 						{
-							"ar": "الضيف ما بياكل إلا لما نقول ____.",
+							"ar": "الضيف ما بوكل إلا لما نقول ____.",
 							"en": "The guest won't eat until we say tafaddal.",
 							"options": [
 								"تفضل",

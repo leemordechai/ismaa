@@ -39,7 +39,7 @@
 					["أم فادي", "لا، شو؟ خير إن شاء الله؟", "No — what? Nothing bad, hopefully?"],
 					["أبو جميل", "في حريق بسوق الخضرة! الدنيا دخان.", "There's a fire in the vegetable market! Smoke everywhere."],
 					["أم فادي", "يا لطيف! مين حكالك؟", "Good heavens! Who told you?"],
-					["أبو جميل", "ابن أختي مرق من هناك هلّق. وشفت الإطفائية بحالي.", "My nephew just passed by there. And I saw the fire truck myself."],
+					["أبو جميل", "ابن أختي مرق من هناك هلّق. وشفت الإطفائية بعيني.", "My nephew just passed by there. And I saw the fire truck myself."],
 					["أم فادي", "ومحل أبو العبد؟ الله يستر!", "And Abu al-Abed's shop? God protect us!"],
 					["أبو جميل", "بقولوا المحلات اللي جنب الفرن ولعوا. بس مش أكيد.", "They say the shops next to the bakery caught fire. But it's not confirmed."],
 					["أم فادي", "في إصابات؟", "Any injuries?"],
@@ -117,7 +117,7 @@
 					["المذيع", "وقال مصدر في البلدية إن سبب الحريق ما زال مجهولاً حتى الآن.", "A municipality source said the cause of the fire remains unknown."],
 					["سيدو", "يعني بعرفوش ليش ولع. قول هيك من الأول!", "Meaning: they don't know why it burned. Say so from the start!"],
 					["المذيع", "وفي الختام، تعود الحياة إلى طبيعتها في السوق صباح اليوم.", "In closing: life returns to normal in the market this morning."],
-					["سيدو", "طبيعتها، الله يعينهم. خلص، خلصت النشرة — طفي التلفزيون يا ستي.", "'Normal' — God give them strength. That's it, bulletin's over — turn off the TV, sweetheart."]
+					["سيدو", "طبيعتها، الله يعينهم. خلص، خلصت النشرة — طفي التلفزيون يا سيدي.", "'Normal' — God give them strength. That's it, bulletin's over — turn off the TV, sweetheart."]
 				]
 			},
 			"quiz": [

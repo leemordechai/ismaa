@@ -68,7 +68,7 @@ npm test; npm run check; npm run build
 
 ## Correcting text that is already live
 
-Put corrections in a JSON file and run `node scripts/apply-fixes.mjs <file>`: it changes the unit JSON and the compact source together. A change you can hear inside a long recording is deferred to `content-src/deferred-fixes.json` so text and sound keep matching. After re-recording: `node scripts/apply-fixes.mjs content-src/deferred-fixes.json --with-recordings`.
+Put corrections in a JSON file and run `node scripts/apply-fixes.mjs <file>`: it changes the unit JSON and the compact source together. A change you can hear inside a long recording is deferred to `content-src/deferred-fixes.json` so text and sound keep matching. When you are ready to re-record: `node scripts/apply-fixes.mjs content-src/deferred-fixes.json --with-recordings`. It lists the changed recordings in `scripts/stale-audio.json`; add their vowelled text to `content-src/unit-NN.spoken.txt`, run step 4, then empty the list. In a long recording from Units 1 to 5, do not redo the whole thing: make the one line with the original line itself as the reference voice (its old text in `refs.json`, `speed` 1.0, 8 to 12 takes), pick the take nearest in pitch, and put it between the two pauses with `local-tts.mjs splice`.
 
 **Voice roster (verified):** Sulafat (warm F — vocab/cloze/monologues), Algieba (smooth M), Charon (deep M — drivers, older men, news), Iapetus (clear M — grammar examples, drills). Two speakers max per dialogue (API limit).
 

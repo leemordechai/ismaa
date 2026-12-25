@@ -505,7 +505,7 @@
 						{ "speaker": "ختيار", "ar": "بعدين خود يمين، وامشي شوي بالسوق.", "en": "Then take a right, and walk a bit through the market.", "audio": "audio/tts/u3/d2-l07.wav" },
 						{ "speaker": "ختيار", "ar": "بتلاقي سوق العطارين قدامك — الخان قباله بالظبط.", "en": "You'll find the spice market in front of you — the khan is right opposite it.", "audio": "audio/tts/u3/d2-l08.wav" },
 						{ "speaker": "شاب", "ar": "يعني مش بعيد؟", "en": "So it's not far?", "audio": "audio/tts/u3/d2-l09.wav" },
-						{ "speaker": "ختيار", "ar": "قريب يا ابني — خمس دقايق. وكل الكنافة عالحساب تبعي إذا ضعت كمان مرة!", "en": "Close, son — five minutes. And all the knafeh's on me if you get lost again!", "audio": "audio/tts/u3/d2-l10.wav" }
+						{ "speaker": "ختيار", "ar": "قريب يا ابني — خمس دقايق. وكل الكنافة على حسابي إذا ضعت كمان مرة!", "en": "Close, son — five minutes. And all the knafeh's on me if you get lost again!", "audio": "audio/tts/u3/d2-l10.wav" }
 					]
 				},
 				{
@@ -1091,8 +1091,8 @@
 					],
 					"transcript": [
 						{ "speaker": "أبو يافا", "ar": "عيلتنا موزعة على كل الخريطة.", "en": "Our family is scattered across the whole map." },
-						{ "speaker": "أبو يافا", "ar": "أصلنا من يافا، من قبل الثمانية وأربعين.", "en": "We're originally from Jaffa — from before forty-eight." },
-						{ "speaker": "أبو يافا", "ar": "سيدي وتيتاي طلعوا عالخليل، وأنا انولدت فيها.", "en": "My grandparents left for Hebron, and I was born there." },
+						{ "speaker": "أبو يافا", "ar": "أصلنا من يافا، من قبل التمانية وأربعين.", "en": "We're originally from Jaffa — from before forty-eight." },
+						{ "speaker": "أبو يافا", "ar": "سيدي وستي طلعوا عالخليل، وأنا انولدت فيها.", "en": "My grandparents left for Hebron, and I was born there." },
 						{ "speaker": "أبو يافا", "ar": "درست في نابلس — أحلى كنافة بالدنيا، بالمناسبة.", "en": "I studied in Nablus — best knafeh on earth, by the way." },
 						{ "speaker": "أبو يافا", "ar": "واشتغلت سنتين في رام الله.", "en": "And I worked two years in Ramallah." },
 						{ "speaker": "أبو يافا", "ar": "أختي ساكنة في القدس — بدنا تصريح حتى نزورها.", "en": "My sister lives in Jerusalem — we need a permit just to visit her." },
@@ -1104,7 +1104,7 @@
 							"prompt": "Where is the family originally from?",
 							"options": ["يافا", "حيفا", "الخليل", "نابلس"],
 							"answer": 0,
-							"why": "من قبل الثمانية وأربعين — the sentence pattern from the grandparents clip."
+							"why": "من قبل التمانية وأربعين — the sentence pattern from the grandparents clip."
 						},
 						{
 							"prompt": "Where was the speaker born?",
@@ -1283,10 +1283,10 @@
 							"he": "בנזין, דלק",
 							"pos": "noun",
 							"register": "street",
-							"example": { "ar": "البنزين عندي عالآخر.", "en": "I'm almost out of petrol." },
+							"example": { "ar": "البنزين عندي قرّب يخلص.", "en": "I'm almost out of petrol." },
 							"audio": "audio/tts/u3/u3-banzin.wav",
 							"audioEx": "audio/tts/u3/u3-banzin-ex.wav",
-							"note": "Same European loan in both languages — بنزين/בנזין. عالآخر — 'at the end' — works for fuel, patience, and months."
+							"note": "Same European loan in both languages — بنزين/בנזין. قرّب يخلص — 'close to running out' — works for fuel, money, and patience."
 						},
 						{
 							"id": "u3-karaj",
@@ -1408,9 +1408,9 @@
 					],
 					"transcript": [
 						{ "speaker": "كريم", "ar": "ألو، أستاذ سمير؟ أنا عالطريق، بس في مشكلة.", "en": "Hello, Mr. Samir? I'm on my way — but there's a problem." },
-						{ "speaker": "كريم", "ar": "في عجقة فظيعة عند المفرق، إشي ما بتحرك.", "en": "A terrible jam at the junction — nothing's moving." },
+						{ "speaker": "كريم", "ar": "في عجقة فظيعة عند المفرق، ولا إشي بتحرك.", "en": "A terrible jam at the junction — nothing's moving." },
 						{ "speaker": "كريم", "ar": "بحكوا في حاجز طيار بعد الكراج.", "en": "They're saying there's a flying checkpoint past the depot." },
-						{ "speaker": "كريم", "ar": "والبنزين عندي عالآخر — الله يستر.", "en": "And my petrol's nearly gone — God help us." },
+						{ "speaker": "كريم", "ar": "والبنزين عندي قرّب يخلص — الله يستر.", "en": "And my petrol's nearly gone — God help us." },
 						{ "speaker": "كريم", "ar": "جربت الطريق الالتفافي، طلع مسكر كمان.", "en": "I tried the bypass road — turned out closed too." },
 						{ "speaker": "كريم", "ar": "في ناس نزلت من السرفيس وكملت مشي.", "en": "Some people got off the serveece and continued on foot." },
 						{ "speaker": "كريم", "ar": "أنا مستعجل، بعرف — بس شو بدي أعمل؟", "en": "I'm in a hurry, I know — but what can I do?" },
@@ -1430,7 +1430,7 @@
 						},
 						{
 							"prompt": "His two extra problems:",
-							"options": ["البنزين عالآخر والالتفافي مسكر", "الهوية ضايعة والتصريح خلص", "السرفيس مليان والأجرة غالية", "الدوام بلش والمعاش نزل"],
+							"options": ["البنزين قرّب يخلص والالتفافي مسكر", "الهوية ضايعة والتصريح خلص", "السرفيس مليان والأجرة غالية", "الدوام بلش والمعاش نزل"],
 							"answer": 0
 						},
 						{
@@ -1471,7 +1471,7 @@
 					"items": [
 						{ "ar": "في ____ فظيعة عند المفرق.", "en": "There's a terrible jam at the junction.", "options": ["عجقة", "عزومة", "أجرة"], "answer": 0, "audio": "audio/tts/u3/c5-1.wav" },
 						{ "ar": "بكرا ____ عام، كل إشي مسكر.", "en": "Tomorrow's a general strike — everything's closed.", "options": ["إضراب", "تفتيش", "تأخير"], "answer": 0, "audio": "audio/tts/u3/c5-2.wav" },
-						{ "ar": "ال____ عندي عالآخر.", "en": "I'm almost out of petrol.", "options": ["بنزين", "كراج", "خط"], "answer": 0, "audio": "audio/tts/u3/c5-3.wav" },
+						{ "ar": "ال____ عندي قرّب يخلص.", "en": "I'm almost out of petrol.", "options": ["بنزين", "كراج", "خط"], "answer": 0, "audio": "audio/tts/u3/c5-3.wav" },
 						{ "ar": "جربنا الطريق ال____، مسكر كمان.", "en": "We tried the bypass road — closed too.", "options": ["التفافي", "قديم", "فاضي"], "answer": 0, "audio": "audio/tts/u3/c5-4.wav" },
 						{ "ar": "____ آخر سرفيس، الحمدلله.", "en": "I caught the last serveece, thank God.", "options": ["لحقت", "فاتني", "وقفت"], "answer": 0, "audio": "audio/tts/u3/c5-5.wav" },
 						{ "ar": "____ يا زلمة، الطريق وعرة.", "en": "Easy does it, man — the road is rough.", "options": ["عَ مهلك", "يا حرام", "ولا إشي"], "answer": 0, "audio": "audio/tts/u3/c5-6.wav" }
