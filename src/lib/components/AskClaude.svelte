@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { Block, Lesson, Unit } from '../types.ts';
+	import type { Lesson, Unit } from '../types.ts';
 	import { DIALECT_RULES, learnerProfile, tutor, type Turn } from '../claude.svelte.ts';
 	import Icon from './Icon.svelte';
 
-	let { unit, lesson, step, onclose }: { unit: Unit; lesson: Lesson; step: Block; onclose: () => void } = $props();
+	let { unit, lesson, step, onclose }: { unit: Unit; lesson: Lesson; step: { type: string }; onclose: () => void } = $props();
 
 	let dialog: HTMLDialogElement;
 	let question = $state('');
@@ -20,8 +20,8 @@
 	});
 
 	// Drops the parts that say nothing about the language, to keep the prompt short.
-	const strip = (b: Block) =>
-		JSON.stringify(b, (k, v) => (/^(audio|audioEx|arPlain|id|tts.*|youtubeId|status)$/.test(k) ? undefined : v));
+	const strip = (b: object) =>
+		JSON.stringify(b, (k, v) => (/^(audio|audioEx|arPlain|id|tts.*|youtubeId|start|end|check|unit|lesson|status)$/.test(k) ? undefined : v));
 
 	async function ask() {
 		const q = question.trim();

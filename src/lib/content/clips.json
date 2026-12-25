@@ -1,0 +1,1891 @@
+[
+	{
+		"unit": "unit-01",
+		"lesson": 1,
+		"youtubeId": "OfJduw8koK4",
+		"start": 20,
+		"end": 36,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "After the English exam",
+		"titleAr": "بعد الامتحان",
+		"brief": "Ramallah, 2026. A school-leaver has just walked out of the final exam in English and is asked how it went.",
+		"words": [
+			{
+				"ar": "قَدَّم اِمْتِحان",
+				"en": "sat an exam",
+				"he": "ניגש לבחינה"
+			},
+			{
+				"ar": "سَهِل",
+				"en": "easy",
+				"he": "קל"
+			},
+			{
+				"ar": "صَعِب",
+				"en": "hard",
+				"he": "קשה"
+			},
+			{
+				"ar": "جاوَب",
+				"en": "answered",
+				"he": "ענה"
+			}
+		],
+		"lines": [
+			{
+				"ar": "اليوم قدّمنا امتحان إنجليزي، الجلسة الثانية.",
+				"en": "Today we sat the English exam, the second session."
+			},
+			{
+				"ar": "والحمد لله كان سهل، وبراعي الفروق الفردية،",
+				"en": "And thank God it was easy, and it allows for differences between students,"
+			},
+			{
+				"ar": "واللي دارس بيجاوب بسهولة، يعني.",
+				"en": "and whoever has studied answers easily, you know."
+			},
+			{
+				"ar": "الورقة الأولى كانت، الحمد لله، سهلة. ما كان فيها أشياء صعبة، يعني.",
+				"en": "The first paper was easy, thank God. There was nothing hard in it."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "How was the exam?",
+				"options": [
+					"Easy",
+					"Hard",
+					"Too long",
+					"Postponed"
+				],
+				"answer": 0,
+				"why": "كان سهل, and again سهلة for the paper, which is feminine."
+			},
+			{
+				"prompt": "Who answers easily, according to this student?",
+				"options": [
+					"Whoever has studied",
+					"Whoever is lucky",
+					"Everyone",
+					"Only the best students"
+				],
+				"answer": 0,
+				"why": "اللي دارس: the one who has studied."
+			}
+		]
+	},
+	{
+		"unit": "unit-01",
+		"lesson": 2,
+		"youtubeId": "BRQnEPOi2l0",
+		"start": 22,
+		"end": 33,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "Everyone is talking",
+		"titleAr": "كل السوشيال ميديا بتحكي",
+		"brief": "Ramallah, the last days of 2024. Asked for a message to Gaza, this speaker doubts that messages do anything.",
+		"words": [
+			{
+				"ar": "عالفاضي",
+				"en": "for nothing, in vain",
+				"he": "לשווא"
+			},
+			{
+				"ar": "شو ما",
+				"en": "whatever",
+				"he": "מה ש־... לא"
+			},
+			{
+				"ar": "سَواء",
+				"en": "whether",
+				"he": "בין אם"
+			},
+			{
+				"ar": "إِلْنا سَنِة",
+				"en": "we’ve been at it for a year",
+				"he": "אנחנו כבר שנה"
+			}
+		],
+		"lines": [
+			{
+				"ar": "لأنه صراحة فش قيمة للكلام، شو ما حكينا.",
+				"en": "Because honestly, talk is worth nothing, whatever we say."
+			},
+			{
+				"ar": "إلنا سنة ونص بنحكي، وعالفاضي.",
+				"en": "We’ve been talking for a year and a half, and for nothing."
+			},
+			{
+				"ar": "سواء ستوريات، سواء إنستغرام، سواء فيسبوك،",
+				"en": "Whether stories, whether Instagram, whether Facebook,"
+			},
+			{
+				"ar": "كل السوشيال ميديا بتحكي، بس عالفاضي.",
+				"en": "all of social media is talking, but for nothing."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What has all the talking achieved?",
+				"options": [
+					"Nothing",
+					"A ceasefire",
+					"A demonstration",
+					"More news"
+				],
+				"answer": 0,
+				"why": "عالفاضي, said twice."
+			},
+			{
+				"prompt": "How long have they been talking?",
+				"options": [
+					"A year and a half",
+					"Half a year",
+					"Two years",
+					"A week"
+				],
+				"answer": 0,
+				"why": "سنة ونص, with the ونص you know from clock times."
+			}
+		]
+	},
+	{
+		"unit": "unit-01",
+		"lesson": 3,
+		"youtubeId": "OfJduw8koK4",
+		"start": 212,
+		"end": 226,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "After the biology exam",
+		"titleAr": "مش طبيعي!",
+		"brief": "The same day, a different exam and a very different face. Listen for the reaction words before the details.",
+		"words": [
+			{
+				"ar": "بِصَراحَة",
+				"en": "honestly",
+				"he": "בכנות"
+			},
+			{
+				"ar": "مِن ناحِيتي",
+				"en": "as far as I’m concerned",
+				"he": "מבחינתי"
+			},
+			{
+				"ar": "مِش طَبيعي",
+				"en": "not normal, unreal",
+				"he": "לא נורמלי"
+			},
+			{
+				"ar": "نِجِح",
+				"en": "passed (an exam)",
+				"he": "עבר (בחינה)"
+			}
+		],
+		"lines": [
+			{
+				"ar": "اليوم قدّمنا امتحان أحياء.",
+				"en": "Today we sat the biology exam."
+			},
+			{
+				"ar": "بصراحة يعني، صعب جداً. من ناحيتي أنا، صعب جداً.",
+				"en": "Honestly, very hard. For me, very hard."
+			},
+			{
+				"ar": "مش طبيعي! ولا براعي الفروق الفردية.",
+				"en": "Unreal! And it doesn’t allow for differences between students."
+			},
+			{
+				"ar": "مش عارف، بصراحة. يعني إذا نجحنا، منيح.",
+				"en": "I don’t know, honestly. If we pass, that’s good."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "Which subject was it?",
+				"options": [
+					"Biology",
+					"English",
+					"Mathematics",
+					"Arabic"
+				],
+				"answer": 0,
+				"why": "أحياء, literally “living things”."
+			},
+			{
+				"prompt": "What would count as a good result?",
+				"options": [
+					"Just passing",
+					"A top mark",
+					"Sitting it again",
+					"Finishing early"
+				],
+				"answer": 0,
+				"why": "إذا نجحنا، منيح: if we pass, good."
+			}
+		]
+	},
+	{
+		"unit": "unit-02",
+		"lesson": 1,
+		"youtubeId": "zywS9tgIKbU",
+		"start": 43,
+		"end": 60,
+		"source": "The Ask Project",
+		"check": "subtitles",
+		"title": "What makes you happy?",
+		"titleAr": "شو اللي بيبسطك؟",
+		"brief": "One question, asked in the street. The answer comes from a mother.",
+		"words": [
+			{
+				"ar": "بَسَط",
+				"en": "made (someone) happy",
+				"he": "שימח"
+			},
+			{
+				"ar": "أُمّ",
+				"en": "mother",
+				"he": "אמא"
+			},
+			{
+				"ar": "مِتْعَلِّم",
+				"en": "educated",
+				"he": "משכיל"
+			},
+			{
+				"ar": "الدِّنْيا",
+				"en": "the world",
+				"he": "העולם"
+			}
+		],
+		"lines": [
+			{
+				"ar": "شو الأمور اللي بتسعدكم في الحياة، بتبسطكم؟",
+				"en": "What things in life make you happy?"
+			},
+			{
+				"ar": "أنا يعني، كأمّ، بحب أشوف أولادي متعلمين،",
+				"en": "Me, as a mother, I love to see my children educated,"
+			},
+			{
+				"ar": "أحسن ناس في الدنيا.",
+				"en": "the best people in the world."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What does she want for her children?",
+				"options": [
+					"An education",
+					"A big house",
+					"A trip abroad",
+					"A wedding"
+				],
+				"answer": 0,
+				"why": "متعلمين."
+			},
+			{
+				"prompt": "How does she introduce herself?",
+				"options": [
+					"As a mother",
+					"As a teacher",
+					"As a grandmother",
+					"As a student"
+				],
+				"answer": 0,
+				"why": "كأمّ: as a mother."
+			}
+		]
+	},
+	{
+		"unit": "unit-02",
+		"lesson": 2,
+		"youtubeId": "Dlxc3w9vONE",
+		"start": 119,
+		"end": 142,
+		"source": "The Ask Project",
+		"check": "subtitles",
+		"title": "A goal in life",
+		"titleAr": "شو هدفك في الحياة؟",
+		"brief": "A young business owner in Nablus answers a big question with a very practical list.",
+		"words": [
+			{
+				"ar": "هَدَف",
+				"en": "goal",
+				"he": "מטרה"
+			},
+			{
+				"ar": "شَكَّل عيلِة",
+				"en": "started a family",
+				"he": "הקים משפחה"
+			},
+			{
+				"ar": "شِرْكِة",
+				"en": "company",
+				"he": "חברה"
+			},
+			{
+				"ar": "تَوْصيل",
+				"en": "delivery",
+				"he": "משלוחים"
+			},
+			{
+				"ar": "طَرِد، طُرود",
+				"en": "parcel, parcels",
+				"he": "חבילה, חבילות"
+			}
+		],
+		"lines": [
+			{
+				"ar": "شو هدفك في الحياة؟",
+				"en": "What is your goal in life?"
+			},
+			{
+				"ar": "هدفي بالحياة إنه أتجوز، أشكّل عيلة،",
+				"en": "My goal in life is to get married, to start a family,"
+			},
+			{
+				"ar": "ويكون (…) شغلي الخاص، طبعاً.",
+				"en": "and to have my own business, of course."
+			},
+			{
+				"ar": "أنا عندي شركة. (…) عندي متورات توصيل لمطاعم،",
+				"en": "I have a company. I have delivery motorbikes for restaurants,"
+			},
+			{
+				"ar": "طرود، كافة أنواع الطرود.",
+				"en": "parcels, all kinds of parcels."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What comes first on the list?",
+				"options": [
+					"Marriage and a family",
+					"A new car",
+					"Studying abroad",
+					"Buying land"
+				],
+				"answer": 0,
+				"why": "أتجوز، أشكّل عيلة."
+			},
+			{
+				"prompt": "What does the company do?",
+				"options": [
+					"Deliveries",
+					"Building",
+					"Teaching",
+					"Farming"
+				],
+				"answer": 0,
+				"why": "توصيل: food for restaurants, and parcels."
+			}
+		]
+	},
+	{
+		"unit": "unit-02",
+		"lesson": 5,
+		"youtubeId": "c69F6KwaWeA",
+		"start": 243,
+		"end": 259,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "Ready for the holiday",
+		"titleAr": "أواعي العيد",
+		"brief": "The days before Eid al-Adha, 2026. The shopping is done; now listen for who will visit whom.",
+		"words": [
+			{
+				"ar": "أَغْراض",
+				"en": "things, shopping",
+				"he": "דברים, קניות"
+			},
+			{
+				"ar": "أَواعي",
+				"en": "clothes",
+				"he": "בגדים"
+			},
+			{
+				"ar": "سِتّي",
+				"en": "my grandma (like تيتا)",
+				"he": "סבתא שלי"
+			},
+			{
+				"ar": "عَيَّد عَلى",
+				"en": "went to wish (someone) a happy holiday",
+				"he": "בירך לחג"
+			}
+		],
+		"lines": [
+			{
+				"ar": "شرينا أغراض العيد وأواعي العيد،",
+				"en": "We bought the holiday things and the holiday clothes,"
+			},
+			{
+				"ar": "ورح نزور، ورح ييجوا عنا خوالي،",
+				"en": "and we’ll visit, and my uncles will come to us,"
+			},
+			{
+				"ar": "وإن شاء الله (…) رح نروح نزور ستي وسيدي ونعيّد عليهم.",
+				"en": "and hopefully we’ll go and visit my grandma and grandpa and wish them a happy holiday."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "Who is coming to visit?",
+				"options": [
+					"Uncles on the mother’s side",
+					"Uncles on the father’s side",
+					"The neighbours",
+					"Friends from school"
+				],
+				"answer": 0,
+				"why": "خوالي, from خال, not عم."
+			},
+			{
+				"prompt": "Who will they go to see?",
+				"options": [
+					"Grandma and grandpa",
+					"A teacher",
+					"A sister",
+					"Nobody"
+				],
+				"answer": 0,
+				"why": "ستي وسيدي."
+			}
+		]
+	},
+	{
+		"unit": "unit-03",
+		"lesson": 1,
+		"youtubeId": "rL6N3ff84w8",
+		"start": 102,
+		"end": 119,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "Half a shekel more",
+		"titleAr": "رفعنا نص شيكل",
+		"brief": "Spring 2026: fuel has gone up, and a serveece driver between Ramallah and al-Jalazone camp explains the new fare.",
+		"words": [
+			{
+				"ar": "رَفَع",
+				"en": "raised",
+				"he": "העלה"
+			},
+			{
+				"ar": "وِزارَة",
+				"en": "ministry",
+				"he": "משרד ממשלתי"
+			},
+			{
+				"ar": "مُواطِن",
+				"en": "citizen, ordinary person",
+				"he": "אזרח"
+			},
+			{
+				"ar": "عادي",
+				"en": "normal, no problem",
+				"he": "רגיל"
+			}
+		],
+		"lines": [
+			{
+				"ar": "إحنا على خط الجلزون. يعني نص شيكل الوزارة أعطتنا.",
+				"en": "We’re on the Jalazone line. So the ministry gave us half a shekel."
+			},
+			{
+				"ar": "كان عنا أربعة ونص، خمسة، رفعنا نص شيكل: خمسة ونص.",
+				"en": "We had four and a half, five; we went up half a shekel: five and a half."
+			},
+			{
+				"ar": "إحنا بالنسبة لنا، كخط الجلزون، بننزل على المواطن عنا عالمخيم عادي،",
+				"en": "For us on the Jalazone line, we go down to people in the camp as normal,"
+			},
+			{
+				"ar": "ما فيش أي مشكلة.",
+				"en": "there’s no problem."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "How much did the fare go up?",
+				"options": [
+					"Half a shekel",
+					"One shekel",
+					"Five shekels",
+					"It didn’t"
+				],
+				"answer": 0,
+				"why": "نص شيكل."
+			},
+			{
+				"prompt": "What is the new fare?",
+				"options": [
+					"Five and a half",
+					"Four and a half",
+					"Fifteen",
+					"Fifty"
+				],
+				"answer": 0,
+				"why": "خمسة ونص."
+			}
+		]
+	},
+	{
+		"unit": "unit-03",
+		"lesson": 2,
+		"youtubeId": "lbEwq0_nUF0",
+		"start": 38,
+		"end": 56,
+		"source": "The Ask Project",
+		"check": "subtitles",
+		"title": "Where would you go?",
+		"titleAr": "وين في العالم؟",
+		"brief": "Ramallah. Which country would you most like to visit? The answer is one word; the reason takes a little longer.",
+		"words": [
+			{
+				"ar": "نِفْسي أَروح",
+				"en": "I’d love to go",
+				"he": "בא לי מאוד ללכת"
+			},
+			{
+				"ar": "آثار",
+				"en": "ruins, historic remains",
+				"he": "עתיקות"
+			},
+			{
+				"ar": "حَضارَة",
+				"en": "civilization",
+				"he": "ציוויליזציה"
+			}
+		],
+		"lines": [
+			{
+				"ar": "إسبانيا.",
+				"en": "Spain."
+			},
+			{
+				"ar": "ليش؟",
+				"en": "Why?"
+			},
+			{
+				"ar": "لأنه في هناك كثير آثار للحضارة الإسلامية،",
+				"en": "Because there are a lot of remains of Islamic civilization there,"
+			},
+			{
+				"ar": "يعني نفسي إني أروح أشوفها.",
+				"en": "so I’d really love to go and see them."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "Why Spain?",
+				"options": [
+					"Its Islamic heritage",
+					"Its beaches",
+					"Family there",
+					"Football"
+				],
+				"answer": 0,
+				"why": "آثار للحضارة الإسلامية."
+			},
+			{
+				"prompt": "نفسي أروح means:",
+				"options": [
+					"I’d love to go",
+					"I went by myself",
+					"I have to go",
+					"I don’t want to go"
+				],
+				"answer": 0,
+				"why": "نفسي + a verb: something you long to do."
+			}
+		]
+	},
+	{
+		"unit": "unit-03",
+		"lesson": 3,
+		"youtubeId": "zHvUcA1aHiU",
+		"start": 209,
+		"end": 248,
+		"source": "The Ask Project",
+		"check": "subtitles",
+		"title": "The worst thing about it",
+		"titleAr": "أسوأ شي عالحواجز",
+		"brief": "A Jerusalemite on waiting at checkpoints. The interviewer’s English runs between the answers; keep to the Arabic.",
+		"words": [
+			{
+				"ar": "وَقَّف",
+				"en": "stopped (someone)",
+				"he": "עצר (מישהו)"
+			},
+			{
+				"ar": "خَلّى",
+				"en": "made, let",
+				"he": "גרם, הניח"
+			},
+			{
+				"ar": "مَزاج",
+				"en": "mood",
+				"he": "מצב רוח"
+			},
+			{
+				"ar": "اِزْدِحام",
+				"en": "crowding, congestion",
+				"he": "עומס, צפיפות"
+			}
+		],
+		"lines": [
+			{
+				"ar": "شو أسوأ شي عالحواجز؟",
+				"en": "What’s the worst thing about the checkpoints?"
+			},
+			{
+				"ar": "إنهم لما يوقفوك يخلوك تستني طول الوقت.",
+				"en": "That when they stop you, they make you wait the whole time."
+			},
+			{
+				"ar": "على مزاج الجندي.",
+				"en": "It depends on the soldier’s mood."
+			},
+			{
+				"ar": "قديش ممكن تستني، مثلاً؟",
+				"en": "How long might you wait, for example?"
+			},
+			{
+				"ar": "بتراوح. ممكن ساعتين (…) يكون في عنا ازدحام عالي.",
+				"en": "It varies. It can be two hours, when it’s very crowded."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What decides how long you wait?",
+				"options": [
+					"The soldier’s mood",
+					"The weather",
+					"The day of the week",
+					"The bus driver"
+				],
+				"answer": 0,
+				"why": "على مزاج الجندي."
+			},
+			{
+				"prompt": "How long can it take?",
+				"options": [
+					"Two hours",
+					"Two minutes",
+					"Half a day",
+					"Ten minutes"
+				],
+				"answer": 0,
+				"why": "ساعتين: one word, two hours."
+			}
+		]
+	},
+	{
+		"unit": "unit-04",
+		"lesson": 1,
+		"youtubeId": "BsPprbOenCA",
+		"start": 186,
+		"end": 209,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "Nuts by the price",
+		"titleAr": "عندك لوز، عندك زبيب",
+		"brief": "The market in Ramallah on the first day of Ramadan, 2026. A seller runs through the stall. Catch the numbers.",
+		"words": [
+			{
+				"ar": "جوز",
+				"en": "walnuts",
+				"he": "אגוזי מלך"
+			},
+			{
+				"ar": "لوز",
+				"en": "almonds",
+				"he": "שקדים"
+			},
+			{
+				"ar": "فُسْتُق حَلَبي",
+				"en": "pistachios",
+				"he": "פיסטוקים"
+			},
+			{
+				"ar": "زَبيب",
+				"en": "raisins",
+				"he": "צימוקים"
+			},
+			{
+				"ar": "بِحْدود المَعْقول",
+				"en": "within reason",
+				"he": "בגבול הסביר"
+			}
+		],
+		"lines": [
+			{
+				"ar": "عندك جوز بسبعة ونص، عندك (…) بتسعة،",
+				"en": "You’ve got walnuts for seven and a half, you’ve got … for nine,"
+			},
+			{
+				"ar": "عندك لوز بطنعش، عندك فستق حلبي بدال خمسة وعشرين، عشرين.",
+				"en": "you’ve got almonds for twelve, you’ve got pistachios, twenty instead of twenty-five."
+			},
+			{
+				"ar": "عندك زبيب أنواع، بلّش من خمسة لتسعة.",
+				"en": "You’ve got all kinds of raisins, starting from five up to nine."
+			},
+			{
+				"ar": "يعني كله، بشكل عام، أسعار بحدود المعقول، وأقل كمان.",
+				"en": "So all of it, in general: reasonable prices, and even less."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What do the pistachios cost now?",
+				"options": [
+					"20",
+					"25",
+					"12",
+					"9"
+				],
+				"answer": 0,
+				"why": "بدال خمسة وعشرين، عشرين: twenty instead of twenty-five."
+			},
+			{
+				"prompt": "How much are the raisins?",
+				"options": [
+					"From five to nine",
+					"Seven and a half",
+					"Twelve",
+					"Five for nine"
+				],
+				"answer": 0,
+				"why": "من خمسة لتسعة."
+			}
+		]
+	},
+	{
+		"unit": "unit-04",
+		"lesson": 2,
+		"youtubeId": "rL6N3ff84w8",
+		"start": 227,
+		"end": 236,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "Everything went up",
+		"titleAr": "ارتفع الرز",
+		"brief": "Ten seconds, one sentence pattern, three things to buy. The complaint you will hear in every shop.",
+		"words": [
+			{
+				"ar": "اِرْتَفَع",
+				"en": "went up",
+				"he": "עלה"
+			},
+			{
+				"ar": "دَجاج",
+				"en": "chicken",
+				"he": "עוף"
+			},
+			{
+				"ar": "رُزّ",
+				"en": "rice",
+				"he": "אורז"
+			},
+			{
+				"ar": "دَخِل",
+				"en": "income",
+				"he": "הכנסה"
+			}
+		],
+		"lines": [
+			{
+				"ar": "يعني أنا بدي أروح أشتري دجاج، ارتفع الدجاج.",
+				"en": "So I want to go and buy chicken: chicken’s gone up."
+			},
+			{
+				"ar": "لما بدي أروح أشتري غاز، ارتفع الغاز.",
+				"en": "When I want to go and buy gas, gas has gone up."
+			},
+			{
+				"ar": "لما بدي أشتري رز، ارتفع الرز.",
+				"en": "When I want to buy rice, rice has gone up."
+			},
+			{
+				"ar": "هلّا أنا ظل دخلي هو، يعني.",
+				"en": "And my income has stayed what it was."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What did not go up?",
+				"options": [
+					"The speaker’s income",
+					"Rice",
+					"Chicken",
+					"Gas"
+				],
+				"answer": 0,
+				"why": "ظل دخلي هو: my income stayed the same."
+			},
+			{
+				"prompt": "In which order do they come?",
+				"options": [
+					"Chicken, gas, rice",
+					"Rice, gas, chicken",
+					"Gas, rice, chicken",
+					"Chicken, rice, gas"
+				],
+				"answer": 0
+			}
+		]
+	},
+	{
+		"unit": "unit-04",
+		"lesson": 4,
+		"youtubeId": "_F8CWoUm7Qc",
+		"start": 28,
+		"end": 60,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "No house without it",
+		"titleAr": "الزيت والزعتر",
+		"brief": "October 2024, just before the olive harvest. What do olives mean here? Three of this lesson’s words come together near the end.",
+		"words": [
+			{
+				"ar": "تُراث",
+				"en": "heritage",
+				"he": "מורשת"
+			},
+			{
+				"ar": "أَجْداد",
+				"en": "grandparents, ancestors",
+				"he": "סבים, אבות קדומים"
+			},
+			{
+				"ar": "سَوّى",
+				"en": "made, did",
+				"he": "עשה"
+			},
+			{
+				"ar": "اِسْتَغْنى عَن",
+				"en": "did without",
+				"he": "ויתר על, הסתדר בלי"
+			}
+		],
+		"lines": [
+			{
+				"ar": "الزيتون بمثّل شغلة كبيرة بالنسبة للفلسطيني،",
+				"en": "Olives stand for something big for a Palestinian,"
+			},
+			{
+				"ar": "لأنه هو تراث، يعني شي من تراثنا.",
+				"en": "because it’s heritage, part of our heritage."
+			},
+			{
+				"ar": "أجدادنا كانوا يزرعوا (…) وكانوا يسوّوا زيت.",
+				"en": "Our grandparents used to plant, and used to make oil."
+			},
+			{
+				"ar": "(…) حتى اليوم، الزيت والزعتر (…) والزيتون ما حدا بستغني عنهن، في أي دار.",
+				"en": "To this day nobody does without oil and za’atar and olives, in any house."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "Why do olives matter so much, in this answer?",
+				"options": [
+					"They are heritage",
+					"They are cheap",
+					"They are rare",
+					"They are healthy"
+				],
+				"answer": 0,
+				"why": "شي من تراثنا."
+			},
+			{
+				"prompt": "What does ما حدا بستغني عنهن mean?",
+				"options": [
+					"Nobody does without them",
+					"Nobody buys them",
+					"Nobody plants them",
+					"Nobody likes them"
+				],
+				"answer": 0,
+				"why": "ما حدا: nobody. The verb is built on غني, rich: not needing something."
+			}
+		]
+	},
+	{
+		"unit": "unit-05",
+		"lesson": 1,
+		"youtubeId": "d5fPXeWgbNY",
+		"start": 122,
+		"end": 135,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "The headline they want",
+		"titleAr": "خبر عاجل إنه المعبر فتح",
+		"brief": "A market in Gaza, Ramadan 2025. The shelves are empty and the crossings are shut. Listen for the piece of news this shopper is waiting for.",
+		"words": [
+			{
+				"ar": "دَخَّل",
+				"en": "let in, brought in",
+				"he": "הכניס"
+			},
+			{
+				"ar": "مُتْعَب",
+				"en": "tired, worn out",
+				"he": "עייף"
+			},
+			{
+				"ar": "مُرْهَق",
+				"en": "exhausted",
+				"he": "מותש"
+			},
+			{
+				"ar": "مَعْبَر",
+				"en": "(border) crossing",
+				"he": "מעבר"
+			}
+		],
+		"lines": [
+			{
+				"ar": "ويدخّلوا بضاعة. يعني الناس (…) ومتعبة، مرهقة.",
+				"en": "And let goods in. People are worn out, exhausted."
+			},
+			{
+				"ar": "وإن شاء الله هيك نسمع خبر عاجل إنه المعبر فتح.",
+				"en": "And hopefully we’ll hear breaking news that the crossing has opened."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "Which headline is this person hoping for?",
+				"options": [
+					"The crossing has opened",
+					"The war has begun",
+					"Prices have risen",
+					"The market has closed"
+				],
+				"answer": 0,
+				"why": "خبر عاجل إنه المعبر فتح."
+			},
+			{
+				"prompt": "What would come in?",
+				"options": [
+					"Goods",
+					"Journalists",
+					"Soldiers",
+					"Tourists"
+				],
+				"answer": 0,
+				"why": "بضاعة, from the market unit."
+			}
+		]
+	},
+	{
+		"unit": "unit-05",
+		"lesson": 2,
+		"youtubeId": "0i4DOh1xZQ8",
+		"start": 138,
+		"end": 157,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "Changing the channel",
+		"titleAr": "صارت الناس تقلب القنوات",
+		"brief": "Ramallah, September 2024. Have people got used to the pictures from Gaza? The answer mixes news Arabic and street Arabic in one breath.",
+		"words": [
+			{
+				"ar": "اِعْتاد عَلى",
+				"en": "got used to",
+				"he": "התרגל ל־"
+			},
+			{
+				"ar": "مَشْهَد",
+				"en": "scene, sight",
+				"he": "מראה"
+			},
+			{
+				"ar": "لَدَرَجِة إِنُّه",
+				"en": "to the point that",
+				"he": "עד כדי כך ש־"
+			},
+			{
+				"ar": "قَلَب القَناة",
+				"en": "changed the channel",
+				"he": "העביר ערוץ"
+			},
+			{
+				"ar": "لَلأَسَف",
+				"en": "unfortunately",
+				"he": "לצערי"
+			}
+		],
+		"lines": [
+			{
+				"ar": "أعتقد إنه الناس بلّشت، أو بدأت، تعتاد على المشهد،",
+				"en": "I think people have started to get used to the sight,"
+			},
+			{
+				"ar": "لدرجة إنه في بعض الأحيان صارت الناس، للأسف، تقلب القنوات.",
+				"en": "to the point that sometimes people, unfortunately, now change the channel."
+			},
+			{
+				"ar": "واسأل الناس عن بداية الحرب وعن الوضع الحالي.",
+				"en": "Ask people about the start of the war, and about the situation now."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What do people do, sometimes, when the news is on?",
+				"options": [
+					"Change the channel",
+					"Turn up the sound",
+					"Call their relatives",
+					"Go to a demonstration"
+				],
+				"answer": 0,
+				"why": "تقلب القنوات."
+			},
+			{
+				"prompt": "The speaker says “started” twice. Why?",
+				"options": [
+					"Once in dialect, once in news Arabic",
+					"To correct a mistake about the date",
+					"Because the question was repeated",
+					"It is two different verbs for “stop”"
+				],
+				"answer": 0,
+				"why": "بلّشت is the street; بدأت is the bulletin."
+			}
+		]
+	},
+	{
+		"unit": "unit-05",
+		"lesson": 4,
+		"youtubeId": "zDQy5vyrGko",
+		"start": 87,
+		"end": 98,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "Nothing will change",
+		"titleAr": "ما راح يتغير علينا شي",
+		"brief": "Ramallah, the week Donald Trump was elected in November 2024. An opinion with its hedges showing: count them.",
+		"words": [
+			{
+				"ar": "بِتَقْديري",
+				"en": "in my estimation",
+				"he": "להערכתי"
+			},
+			{
+				"ar": "وُضوح",
+				"en": "clarity",
+				"he": "בהירות"
+			},
+			{
+				"ar": "اِتْغَيَّر",
+				"en": "changed",
+				"he": "השתנה"
+			},
+			{
+				"ar": "راح",
+				"en": "will (like رح)",
+				"he": "(סימן עתיד)"
+			}
+		],
+		"lines": [
+			{
+				"ar": "فبتقديري يعني، ممكن يكون ترامب أكثر وضوحاً من بايدن،",
+				"en": "So in my estimation, Trump may be clearer than Biden,"
+			},
+			{
+				"ar": "بس ما راح يتغير علينا شي.",
+				"en": "but nothing is going to change for us."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What will change, in this speaker’s view?",
+				"options": [
+					"Nothing",
+					"Everything",
+					"Only the prices",
+					"Only the borders"
+				],
+				"answer": 0,
+				"why": "ما راح يتغير علينا شي."
+			},
+			{
+				"prompt": "How is Trump different from Biden, perhaps?",
+				"options": [
+					"Clearer",
+					"Older",
+					"Weaker",
+					"More popular"
+				],
+				"answer": 0,
+				"why": "أكثر وضوحاً. And ممكن keeps it a maybe."
+			}
+		]
+	},
+	{
+		"unit": "unit-06",
+		"lesson": 2,
+		"youtubeId": "z8OXURuOWc0",
+		"start": 28,
+		"end": 45,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "A year and a half without work",
+		"titleAr": "إلهم سنة ونص قاعدين",
+		"brief": "Ramallah, Workers’ Day 2025. Since October 2023 most West Bank workers have lost their permits to work inside Israel. Listen for the pattern لا… ولا… ولا.",
+		"words": [
+			{
+				"ar": "حَلّ، حُلول",
+				"en": "solution, solutions",
+				"he": "פתרון, פתרונות"
+			},
+			{
+				"ar": "قاعِد",
+				"en": "sitting; out of work",
+				"he": "יושב; מובטל"
+			},
+			{
+				"ar": "مِش عارِف",
+				"en": "can’t, doesn’t know how to",
+				"he": "לא מצליח, לא יודע"
+			},
+			{
+				"ar": "عَلَّم",
+				"en": "taught, educated",
+				"he": "לימד, חינך"
+			}
+		],
+		"lines": [
+			{
+				"ar": "بدنا نعمل لهم حلول،",
+				"en": "We need to find solutions for them,"
+			},
+			{
+				"ar": "لأنه إلهم سنة ونص (…) قاعدين، يعني،",
+				"en": "because they’ve been sitting for a year and a half,"
+			},
+			{
+				"ar": "لا هم عارفين ياكلوا، ولا عارفين يشربوا،",
+				"en": "they can’t manage to eat, they can’t manage to drink,"
+			},
+			{
+				"ar": "ولا عارفين يتجوزوا، ولا عارفين يبنوا،",
+				"en": "they can’t get married, they can’t build,"
+			},
+			{
+				"ar": "ولا عارفين يعلّموا أولادهم، ولا عارفين يعملوا أي شي.",
+				"en": "they can’t educate their children, they can’t do anything."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "How long have the workers been without work?",
+				"options": [
+					"A year and a half",
+					"Half a year",
+					"Seven months",
+					"Two weeks"
+				],
+				"answer": 0,
+				"why": "سنة ونص."
+			},
+			{
+				"prompt": "Here قاعدين means:",
+				"options": [
+					"Out of work",
+					"Sitting in a café",
+					"Living nearby",
+					"Waiting for a bus"
+				],
+				"answer": 0,
+				"why": "Literally sitting. Said of workers, it means there is no work."
+			}
+		]
+	},
+	{
+		"unit": "unit-06",
+		"lesson": 3,
+		"youtubeId": "zHvUcA1aHiU",
+		"start": 351,
+		"end": 382,
+		"source": "The Ask Project",
+		"check": "subtitles",
+		"title": "The week the village was closed",
+		"titleAr": "حصار عالبلد",
+		"brief": "Students from the village of Nahalin, near Bethlehem, in 2016. How do you get to university when the road is shut?",
+		"words": [
+			{
+				"ar": "حِصار",
+				"en": "siege, closure",
+				"he": "מצור"
+			},
+			{
+				"ar": "سَوّى",
+				"en": "made, did",
+				"he": "עשה"
+			},
+			{
+				"ar": "طُرُق جْبال",
+				"en": "mountain tracks",
+				"he": "דרכי הרים"
+			},
+			{
+				"ar": "لَمُدِّة",
+				"en": "for (a length of time)",
+				"he": "למשך"
+			}
+		],
+		"lines": [
+			{
+				"ar": "قبل فترة سوّوا عنا عالبلد حصار.",
+				"en": "A while ago they put our village under siege."
+			},
+			{
+				"ar": "أي بلد؟",
+				"en": "Which village?"
+			},
+			{
+				"ar": "نحالين. قبل أسبوعين.",
+				"en": "Nahalin. Two weeks ago."
+			},
+			{
+				"ar": "كان الطريق مسكّر، وإحنا نزلنا عن (…) طرق جبال وهيك.",
+				"en": "The road was closed, and we went down by mountain tracks and so on."
+			},
+			{
+				"ar": "والبنات ما قدروا (…) الجامعة لمدة أسبوع.",
+				"en": "And the girls couldn’t get to university for a week."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "How did they get out?",
+				"options": [
+					"By mountain tracks",
+					"By the main road",
+					"By bus",
+					"They didn’t"
+				],
+				"answer": 0,
+				"why": "طرق جبال."
+			},
+			{
+				"prompt": "Who missed a week of university?",
+				"options": [
+					"The girls",
+					"The boys",
+					"The teachers",
+					"Everyone"
+				],
+				"answer": 0,
+				"why": "البنات ما قدروا."
+			}
+		]
+	},
+	{
+		"unit": "unit-06",
+		"lesson": 5,
+		"youtubeId": "_F8CWoUm7Qc",
+		"start": 86,
+		"end": 103,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "A lean year",
+		"titleAr": "الموسم هالسنة",
+		"brief": "October 2024, before the olive harvest. Two worries: the trees, and who will let the farmers reach them.",
+		"words": [
+			{
+				"ar": "مَوْسِم",
+				"en": "season, harvest",
+				"he": "עונה"
+			},
+			{
+				"ar": "حامِل",
+				"en": "bearing (of a tree)",
+				"he": "נושא פרי"
+			},
+			{
+				"ar": "تَنَكِة زيت",
+				"en": "a tin of oil (about 16 litres)",
+				"he": "פח שמן"
+			},
+			{
+				"ar": "مَجال",
+				"en": "room, a chance",
+				"he": "אפשרות, מרווח"
+			},
+			{
+				"ar": "قَطَف",
+				"en": "picked",
+				"he": "קטף"
+			}
+		],
+		"lines": [
+			{
+				"ar": "والله الموسم هذا، السنة، مش كثير حامل.",
+				"en": "Really, this season, this year, the trees aren’t bearing much."
+			},
+			{
+				"ar": "وبيحكوا إنه تنكة الزيت رح تغلى.",
+				"en": "And they say a tin of oil will get more expensive."
+			},
+			{
+				"ar": "(…) يعني اليهود والجيش ما خلّوا لنا مجال، خاصة المستوطنين والاعتداءات،",
+				"en": "The Jews and the army have left us no room, especially the settlers and the attacks,"
+			},
+			{
+				"ar": "ما خلّوا لنا مجال إنه نقطف زيتوننا، وإنه ننزل على محاصيلنا وعلى أراضينا.",
+				"en": "they’ve left us no chance to pick our olives, to go down to our crops and our land."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What is expected to happen to the price of oil?",
+				"options": [
+					"It will go up",
+					"It will go down",
+					"It will stay the same",
+					"It will be fixed by law"
+				],
+				"answer": 0,
+				"why": "رح تغلى."
+			},
+			{
+				"prompt": "What are they being kept from?",
+				"options": [
+					"Picking their olives",
+					"Selling their oil",
+					"Watering the trees",
+					"Building a house"
+				],
+				"answer": 0,
+				"why": "نقطف زيتوننا."
+			}
+		],
+		"note": "In everyday Palestinian speech اليهود often stands for the Israelis or the army. The translation keeps the word the speaker used."
+	},
+	{
+		"unit": "unit-07",
+		"lesson": 1,
+		"youtubeId": "XkIQ9ekt9Wk",
+		"start": 26,
+		"end": 40,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "From the second day",
+		"titleAr": "من ثاني يوم الحرب",
+		"brief": "January 2025, just after the ceasefire. A woman from al-Bureij camp, close to the border, sums up fifteen months.",
+		"words": [
+			{
+				"ar": "نَزَح",
+				"en": "was displaced, fled home",
+				"he": "נעקר מביתו"
+			},
+			{
+				"ar": "حُدودي",
+				"en": "on the border",
+				"he": "סמוך לגבול"
+			},
+			{
+				"ar": "لَفّ",
+				"en": "went all around",
+				"he": "הסתובב"
+			},
+			{
+				"ar": "الوُسْطى",
+				"en": "the central part of the Strip",
+				"he": "מרכז הרצועה"
+			}
+		],
+		"lines": [
+			{
+				"ar": "(…) من مخيم البريج، شرق.",
+				"en": "From al-Bureij camp, the east side."
+			},
+			{
+				"ar": "نزحنا. منطقة حدودية، طلعنا من منطقتنا من ثاني يوم الحرب.",
+				"en": "We fled. It’s a border area; we left our area on the second day of the war."
+			},
+			{
+				"ar": "ونزحنا أماكن كثيرة، ولفّينا يعني كل الوسطى تقريباً.",
+				"en": "And we fled to many places, we went round nearly all of the centre."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "When did they leave?",
+				"options": [
+					"On the second day of the war",
+					"After two months",
+					"When the ceasefire began",
+					"They never left"
+				],
+				"answer": 0,
+				"why": "من ثاني يوم الحرب."
+			},
+			{
+				"prompt": "Why so early?",
+				"options": [
+					"They lived near the border",
+					"Their house was hit",
+					"They had relatives in Rafah",
+					"The school closed"
+				],
+				"answer": 0,
+				"why": "منطقة حدودية."
+			}
+		]
+	},
+	{
+		"unit": "unit-07",
+		"lesson": 2,
+		"youtubeId": "a8ma1oSGNPk",
+		"start": 42,
+		"end": 60,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "Three minutes",
+		"titleAr": "أعطونا ثلاث دقايق",
+		"brief": "Gaza, May 2023, after an earlier round of bombing. A building got a warning before it was hit. This is a graduate who lived there.",
+		"words": [
+			{
+				"ar": "أُسْرَة",
+				"en": "family, household",
+				"he": "משפחה"
+			},
+			{
+				"ar": "مِن غير",
+				"en": "without",
+				"he": "בלי"
+			},
+			{
+				"ar": "شَهادِة",
+				"en": "certificate, diploma (also: testimony)",
+				"he": "תעודה (וגם: עדות)"
+			},
+			{
+				"ar": "ماجِسْتير",
+				"en": "master’s degree",
+				"he": "תואר שני"
+			}
+		],
+		"lines": [
+			{
+				"ar": "يعني كل أسرة عندها خمس أطفال، ست أطفال، في المنطقة هذي.",
+				"en": "Every family has five children, six children, in this area."
+			},
+			{
+				"ar": "أعطونا ثلاث دقايق.",
+				"en": "They gave us three minutes."
+			},
+			{
+				"ar": "طلعنا كلنا من غير هوياتنا، شهاداتنا.",
+				"en": "We all got out without our IDs, our diplomas."
+			},
+			{
+				"ar": "يعني أنا جامعية (…) السنة الجاية في ماجستير. كله راح.",
+				"en": "I’m a university graduate, next year there was a master’s. It’s all gone."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "How long did they have?",
+				"options": [
+					"Three minutes",
+					"Thirty minutes",
+					"Three hours",
+					"No warning at all"
+				],
+				"answer": 0,
+				"why": "ثلاث دقايق."
+			},
+			{
+				"prompt": "What was left behind?",
+				"options": [
+					"IDs and diplomas",
+					"The car",
+					"The children",
+					"Nothing"
+				],
+				"answer": 0,
+				"why": "من غير هوياتنا، شهاداتنا."
+			}
+		]
+	},
+	{
+		"unit": "unit-07",
+		"lesson": 3,
+		"youtubeId": "XkIQ9ekt9Wk",
+		"start": 49,
+		"end": 62,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "Twenty years of building",
+		"titleAr": "راح مرة وحدة",
+		"brief": "The woman from al-Bureij again. She is glad and sad in the same sentence; listen for both words.",
+		"words": [
+			{
+				"ar": "مَبْسوط",
+				"en": "happy",
+				"he": "שמח"
+			},
+			{
+				"ar": "خِلِص",
+				"en": "ended",
+				"he": "נגמר"
+			},
+			{
+				"ar": "مُوَظَّف",
+				"en": "employee",
+				"he": "עובד, פקיד"
+			},
+			{
+				"ar": "مَرَّة وَحْدِة",
+				"en": "all at once",
+				"he": "בבת אחת"
+			}
+		],
+		"lines": [
+			{
+				"ar": "أنا مبسوطة إنه هالحرب خلصت (…)،",
+				"en": "I’m happy that this war is over,"
+			},
+			{
+				"ar": "ولكن زعلانة على بيتي اللي راح.",
+				"en": "but I’m sad about my house that’s gone."
+			},
+			{
+				"ar": "أنا عشرين سنة كنت بعمّر في البيت.",
+				"en": "For twenty years I was building that house."
+			},
+			{
+				"ar": "كنت موظفة وبشتغل، وعملت البيت. راح مرة وحدة.",
+				"en": "I had a job, I worked, I made that house. It went all at once."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "How long had she been building the house?",
+				"options": [
+					"Twenty years",
+					"Two years",
+					"Twelve years",
+					"One year"
+				],
+				"answer": 0,
+				"why": "عشرين سنة."
+			},
+			{
+				"prompt": "راح مرة وحدة: what happened?",
+				"options": [
+					"It was lost all at once",
+					"She left it once",
+					"She went there one time",
+					"It was sold"
+				],
+				"answer": 0,
+				"why": "راح, “went”, is what you say of anything that is gone for good."
+			}
+		]
+	},
+	{
+		"unit": "unit-07",
+		"lesson": 4,
+		"youtubeId": "XkIQ9ekt9Wk",
+		"start": 75,
+		"end": 89,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "What she says instead",
+		"titleAr": "بس بقول الحمد لله",
+		"brief": "She ends where many Gazan testimonies end: her loss, then the people who lost more.",
+		"words": [
+			{
+				"ar": "تْذَكَّر",
+				"en": "remembered",
+				"he": "נזכר"
+			},
+			{
+				"ar": "كُلّ ما",
+				"en": "every time that",
+				"he": "בכל פעם ש־"
+			},
+			{
+				"ar": "رَبِّنا",
+				"en": "our Lord",
+				"he": "אלוהינו"
+			},
+			{
+				"ar": "جَرْحى",
+				"en": "wounded (plural of جريح)",
+				"he": "פצועים"
+			}
+		],
+		"lines": [
+			{
+				"ar": "يعني كل ما بتذكّر البيت وبتذكّر ذكرياته، بزعل،",
+				"en": "Every time I remember the house and remember its memories, I get sad,"
+			},
+			{
+				"ar": "وبس بقول: الحمد لله رب العالمين.",
+				"en": "and I just say: praise be to God, Lord of the worlds."
+			},
+			{
+				"ar": "في ناس راحت، الله يرحمهم.",
+				"en": "There are people who are gone, God have mercy on them."
+			},
+			{
+				"ar": "ربنا يرحم الشهدا، والجرحى إن شاء الله (…).",
+				"en": "May our Lord have mercy on the dead, and the wounded, God willing…"
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What makes her sad?",
+				"options": [
+					"Remembering the house",
+					"Hearing the planes",
+					"Leaving the camp",
+					"Reading the news"
+				],
+				"answer": 0,
+				"why": "كل ما بتذكّر البيت… بزعل."
+			},
+			{
+				"prompt": "في ناس راحت: what does راحت mean here?",
+				"options": [
+					"They died",
+					"They travelled",
+					"They came back",
+					"They got lost on the way"
+				],
+				"answer": 0,
+				"why": "The next words settle it: الله يرحمهم."
+			}
+		]
+	},
+	{
+		"unit": "unit-07",
+		"lesson": 5,
+		"youtubeId": "YC1Un_-WWN4",
+		"start": 39,
+		"end": 56,
+		"source": "The Ask Project",
+		"check": "captions",
+		"title": "Enough wars",
+		"titleAr": "بكفي حروب",
+		"brief": "Gaza, February 2025. People were asked about Donald Trump’s plan to move them out. Answers ran both ways; this speaker is simply worn out.",
+		"words": [
+			{
+				"ar": "قِرِف",
+				"en": "was sick of (it)",
+				"he": "נמאס לו"
+			},
+			{
+				"ar": "اِتْدَمَّر",
+				"en": "was destroyed",
+				"he": "נהרס"
+			},
+			{
+				"ar": "جيل، أَجْيال",
+				"en": "generation, generations",
+				"he": "דור, דורות"
+			},
+			{
+				"ar": "زَيّ النّاس",
+				"en": "like normal people",
+				"he": "כמו בני אדם"
+			}
+		],
+		"lines": [
+			{
+				"ar": "إحنا قرفنا. بدنا نطلع، بدنا نعيش. بدنا نطلع نعيش برّا،",
+				"en": "We’re sick of it. We want to leave, we want to live. We want to go and live abroad,"
+			},
+			{
+				"ar": "(…) أولادنا يتعلموا، يعيشوا زي الناس.",
+				"en": "our children should study, should live like normal people."
+			},
+			{
+				"ar": "اتدمرت الأجيال، والبلد اتدمرت.",
+				"en": "Whole generations have been destroyed, and the country’s been destroyed."
+			},
+			{
+				"ar": "بدنا الناس تعيش زي الناس.",
+				"en": "We want people to live like people."
+			},
+			{
+				"ar": "بكفي، بكفي، خلص! بكفي حروب، زهقنا حروب.",
+				"en": "Enough, enough, that’s it! Enough wars, we’re fed up with wars."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What does this speaker want for the children?",
+				"options": [
+					"An education and a normal life",
+					"To join the army",
+					"To stay in the house",
+					"To learn English"
+				],
+				"answer": 0,
+				"why": "يتعلموا، يعيشوا زي الناس."
+			},
+			{
+				"prompt": "زهقنا حروب means:",
+				"options": [
+					"We’re fed up with wars",
+					"We won the wars",
+					"We fear wars",
+					"We remember the wars"
+				],
+				"answer": 0,
+				"why": "زهق, one of this lesson’s words."
+			}
+		]
+	},
+	{
+		"unit": "unit-07",
+		"lesson": 6,
+		"youtubeId": "6BEIKv5Xd38",
+		"start": 24,
+		"end": 104,
+		"source": "Khabar Press (وكالة خبر)",
+		"check": "captions",
+		"title": "Back to the house",
+		"titleAr": "رجعنا على بيتنا",
+		"brief": "Al-Bureij camp, January 2025, the second day of the ceasefire. A woman stands in what is left of her home. Eighty seconds, unscripted. Listen twice for the gist before you open the text.",
+		"words": [
+			{
+				"ar": "مْشَتَّت",
+				"en": "scattered",
+				"he": "מפוזר"
+			},
+			{
+				"ar": "هان",
+				"en": "here (Gazan for هون)",
+				"he": "כאן"
+			},
+			{
+				"ar": "رَمّ",
+				"en": "patched up, repaired",
+				"he": "תיקן, שיפץ"
+			},
+			{
+				"ar": "الهَمّ وِالغُلُب",
+				"en": "worry and hardship",
+				"he": "דאגה וסבל"
+			},
+			{
+				"ar": "هَدّ",
+				"en": "knocked down",
+				"he": "הרס"
+			},
+			{
+				"ar": "وَنَّس",
+				"en": "kept (someone) company",
+				"he": "הנעים את זמנו של"
+			},
+			{
+				"ar": "الدّير",
+				"en": "Deir al-Balah",
+				"he": "דיר אל־בלח"
+			}
+		],
+		"lines": [
+			{
+				"ar": "رجعنا على بيتنا، وإن شاء الله بنبنيه (…) ونقعد إحنا (…) اللي ظلّوا.",
+				"en": "We’ve come back to our house, and God willing we’ll build it and stay, those of us who are left."
+			},
+			{
+				"ar": "إن شاء الله بنرمّ ونقعد فيه زي البني آدمين، مش نضلنا مشتتين هنا وهان.",
+				"en": "God willing we’ll patch it up and live in it like human beings, not stay scattered here and there."
+			},
+			{
+				"ar": "الواحد ما إله إلا داره، والله العظيم.",
+				"en": "A person has nothing but their own home, I swear by God."
+			},
+			{
+				"ar": "يقعد (…) في قلب داره، أحسن ما يقعد في الشوارع، وفي الهمّ وفي الغلب.",
+				"en": "To sit inside your own home is better than sitting in the streets, in worry and hardship."
+			},
+			{
+				"ar": "(…) في رفح، (…) في الزوايدة، (…) في الدير. يعني شو؟ والله تشتتنا.",
+				"en": "In Rafah, in al-Zawayda, in Deir al-Balah. What can I say? We were scattered."
+			},
+			{
+				"ar": "وإحنا صغار وإحنا مشتتين (…)، إحنا وأهلنا كنا مشتتين.",
+				"en": "Since we were little we’ve been scattered, we and our parents were scattered."
+			},
+			{
+				"ar": "كانت اليهود برضه هدّت دورنا في المعسكر، الشاطئ، وفي الشيخ رضوان.",
+				"en": "Back then too the Jews had knocked down our houses, in the camp, al-Shati, and in Sheikh Radwan."
+			},
+			{
+				"ar": "أنا واحدة من الناس تشتتت وين ما إجا.",
+				"en": "I’m one of those who got scattered all over."
+			},
+			{
+				"ar": "وإن شاء الله بتنحلّ، وبنقعد نونّس بعضنا، بنقعد عند بعضنا.",
+				"en": "God willing it will be resolved, and we’ll sit and keep each other company, sit at each other’s homes."
+			},
+			{
+				"ar": "الحمد لله، اللي صار لنا صار لغيرنا، وإحنا أحسن من غيرنا.",
+				"en": "Praise God, what happened to us happened to others, and we’re better off than others."
+			}
+		],
+		"questions": [
+			{
+				"prompt": "What does she plan to do with the house?",
+				"options": [
+					"Repair it and live in it",
+					"Sell it",
+					"Leave it for good",
+					"Turn it into a shop"
+				],
+				"answer": 0,
+				"why": "بنرمّ ونقعد فيه."
+			},
+			{
+				"prompt": "Which places does she list?",
+				"options": [
+					"Where they were displaced to",
+					"Where her children work",
+					"Where the house could be rebuilt",
+					"Where aid is handed out"
+				],
+				"answer": 0,
+				"why": "Rafah, al-Zawayda, Deir al-Balah: the stops on the way."
+			},
+			{
+				"prompt": "Was this the first time her family lost its homes?",
+				"options": [
+					"No, it had happened when she was young",
+					"Yes, the very first",
+					"She doesn’t say",
+					"It happened to the neighbours only"
+				],
+				"answer": 0,
+				"why": "وإحنا صغار وإحنا مشتتين, and برضه: that time too."
+			},
+			{
+				"prompt": "How does she end?",
+				"options": [
+					"Others have it worse",
+					"She will never return",
+					"She blames the neighbours",
+					"She asks for money"
+				],
+				"answer": 0,
+				"why": "إحنا أحسن من غيرنا."
+			}
+		],
+		"note": "In everyday Palestinian speech اليهود often stands for the Israelis or the army. The translation keeps the word the speaker used."
+	}
+]

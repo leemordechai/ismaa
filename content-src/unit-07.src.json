@@ -1,0 +1,2186 @@
+{
+	"n": 7,
+	"arc": 2,
+	"title": "The war",
+	"titleAr": "الحرب",
+	"mission": "The words people in Gaza use for the war, and the way they tell it. News Arabic counts strikes; testimony says أنا and إحنا and slips into the present tense. You learn both, with a few of the forms you will hear in Gaza and not in Ramallah. The first four lessons are heavy, and so is the last clip. The fifth is about water, lentils and a joke, because the people telling these stories also cook and laugh.",
+	"registerMix": {
+		"street": 60,
+		"news": 15,
+		"shared": 25
+	},
+	"sources": [
+		"Testimony forms and Gazan forms (هان، هلقيت، فش، بقدرش) follow the real clips in this unit: Khabar Press and The Ask Project, played from YouTube, never copied",
+		"ق in Gaza: William Cotter, '(q) as a sociolinguistic variable in the Arabic of Gaza City' (Perspectives on Arabic Linguistics, 2016)",
+		"زنانة: Al Jazeera Arabic, 18 May 2021",
+		"Dialogues and monologues were written for this course; the people in them are invented",
+		"Forms to be cross-checked against Madrasa dictionary and Living Arabic Project; native-speaker review pending"
+	],
+	"lessons": [
+		{
+			"title": "The war begins",
+			"titleAr": "بلشت الحرب",
+			"weight": "heavy",
+			"canDo": "I can follow a phone call with someone under bombing: what was hit, how close, and how they are.",
+			"intro": "This unit moves to Gaza, and comes early because it is what you came to understand. Start with a phone call from Ramallah to Gaza. The words of the bulletin are here (قصف، غارة، انفجار), and so is the name people in Gaza use for the drone, الزنانة, for its buzz.",
+			"vocab": [
+				{
+					"id": "harb",
+					"ar": "حَرْب",
+					"en": "war",
+					"he": "מלחמה",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"الحرب غيّرت كل إشي.",
+						"The war changed everything."
+					],
+					"root": "ح ر ب",
+					"note": "Feminine, though it has no ة: الحرب بلشت, الحرب خلصت.",
+					"cog": [
+						"shifted",
+						"חֶרֶב",
+						"Some dictionaries set حرب, war, beside Hebrew חרב, sword. The closer match in meaning is حربة, a spearhead or bayonet."
+					]
+				},
+				{
+					"id": "qasef",
+					"ar": "قَصِف",
+					"en": "bombing, shelling",
+					"he": "הפצצה, הפגזה",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"القصف ما وقف طول الليل.",
+						"The bombing didn’t stop all night."
+					],
+					"root": "ق ص ف",
+					"note": "The verb is قصف: قصفوا البيت, they bombed the house. “It got bombed” is انقصف, the انفعل you know from انعتقل.",
+					"matchEn": "bombing"
+				},
+				{
+					"id": "ghara",
+					"ar": "غارَة",
+					"en": "air strike",
+					"he": "תקיפה אווירית",
+					"pos": "noun",
+					"reg": "news",
+					"ex": [
+						"صار في غارة قريبة من المستشفى.",
+						"There was an air strike near the hospital."
+					],
+					"note": "Plural غارات. A bulletin word that everyone now uses."
+				},
+				{
+					"id": "sarukh",
+					"ar": "صاروخ",
+					"en": "missile, rocket",
+					"he": "טיל, רקטה",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"نزل صاروخ عالبناية اللي قبالنا.",
+						"A missile hit the building opposite us."
+					],
+					"root": "ص ر خ",
+					"note": "Plural صواريخ. Missiles “come down”: نزل الصاروخ. The letters are those of صرخ, screamed.",
+					"matchEn": "missile"
+				},
+				{
+					"id": "tayyara",
+					"ar": "طَيّارَة",
+					"en": "plane",
+					"he": "מטוס",
+					"pos": "noun",
+					"reg": "street",
+					"ex": [
+						"سمعنا طيارة فوق الدار.",
+						"We heard a plane above the house."
+					],
+					"root": "ط ي ر",
+					"note": "News Arabic says طائرة."
+				},
+				{
+					"id": "zannane",
+					"ar": "زَنّانِة",
+					"en": "drone (literally “the buzzer”)",
+					"he": "מל״ט, כטב״ם",
+					"pos": "noun",
+					"reg": "street",
+					"ex": [
+						"الزنانة فوق راسنا ليل نهار.",
+						"The drone is over our heads day and night."
+					],
+					"root": "ز ن ن",
+					"note": "The name used in Gaza, from زنّ, to buzz. News Arabic says طائرة مسيّرة.",
+					"matchEn": "drone"
+				},
+				{
+					"id": "infijar",
+					"ar": "اِنْفِجار",
+					"en": "explosion",
+					"he": "פיצוץ",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"صحينا على صوت انفجار.",
+						"We woke to the sound of an explosion."
+					],
+					"root": "ف ج ر",
+					"note": "The same letters as فجر, dawn: both are a bursting open."
+				},
+				{
+					"id": "khaf",
+					"ar": "خاف",
+					"en": "was afraid",
+					"he": "פחד",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"البنت خافت من الصوت.",
+						"The girl was frightened by the noise."
+					],
+					"root": "خ و ف",
+					"note": "بخاف من = I’m afraid of. ما تخاف = don’t be afraid."
+				},
+				{
+					"id": "hidi",
+					"ar": "هِدي",
+					"en": "calmed down, went quiet",
+					"he": "נרגע, שקט",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"هدي الوضع شوي الصبح.",
+						"Things calmed down a little in the morning."
+					],
+					"note": "بس يهدى الوضع: once things calm down.",
+					"matchEn": "calmed down"
+				},
+				{
+					"id": "darab",
+					"ar": "ضَرَب",
+					"en": "hit, struck",
+					"he": "הכה, פגע",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"ضربوا بناية بآخر الشارع.",
+						"They hit a building at the end of the street."
+					],
+					"root": "ض ر ب",
+					"note": "Everyday speech prefers it to قصف: ضربوا الدار, with no need to say who.",
+					"matchEn": "hit, struck"
+				}
+			],
+			"dialogue": {
+				"t": "A call to Gaza",
+				"tAr": "تلفون على غزة",
+				"sit": "Samar, in Ramallah, finally gets through to her cousin Yousef in Gaza City. Yousef says فش and هلقيت where Samar would say ما في and هلّق.",
+				"voices": {
+					"سمر": [
+						"Samar",
+						"Sulafat"
+					],
+					"يوسف": [
+						"Yousef",
+						"Algieba"
+					]
+				},
+				"lines": [
+					[
+						"سمر",
+						"ألو، يوسف؟ الحمد لله رديت! شو الوضع عندكم؟",
+						"Hello, Yousef? Thank God you answered! What’s the situation where you are?"
+					],
+					[
+						"يوسف",
+						"الوضع صعب. القصف من الفجر ما وقف.",
+						"It’s bad. The bombing hasn’t stopped since dawn."
+					],
+					[
+						"سمر",
+						"سمعنا بالأخبار عن غارات على وسط البلد. إنتو قريبين؟",
+						"We heard on the news about air strikes on the centre of town. Are you close?"
+					],
+					[
+						"يوسف",
+						"قريبين كتير. قبل شوي ضربوا بناية بآخر الشارع.",
+						"Very close. A little while ago they hit a building at the end of the street."
+					],
+					[
+						"سمر",
+						"الله يستر! وكيف الولاد؟",
+						"God protect you! And how are the children?"
+					],
+					[
+						"يوسف",
+						"خافوا من صوت الانفجار. هلقيت ناموا.",
+						"They were frightened by the explosion. Now they’ve gone to sleep."
+					],
+					[
+						"سمر",
+						"وشو هالصوت اللي عندك؟",
+						"And what’s that noise I can hear?"
+					],
+					[
+						"يوسف",
+						"هاي الزنانة. ليل نهار فوق راسنا.",
+						"That’s the drone. Day and night over our heads."
+					],
+					[
+						"سمر",
+						"دير بالك على حالك وعالولاد. احكي معي كل يوم.",
+						"Look after yourself and the children. Talk to me every day."
+					],
+					[
+						"يوسف",
+						"إن شاء الله. بس فش كهربا نشحن. بس يهدى الوضع بحكي معك.",
+						"God willing. But there’s no electricity to charge the phone. Once things calm down I’ll call you."
+					]
+				]
+			},
+			"quiz": [
+				[
+					"Since when has the bombing been going on?",
+					[
+						"Since dawn",
+						"Since yesterday",
+						"For a week",
+						"For an hour"
+					],
+					0,
+					"من الفجر ما وقف: from dawn, it hasn’t stopped."
+				],
+				[
+					"What was hit a little while ago?",
+					[
+						"A building at the end of the street",
+						"Yousef’s house",
+						"The hospital",
+						"The market"
+					],
+					0
+				],
+				[
+					"How are the children?",
+					[
+						"They were frightened, and are now asleep",
+						"They are at school",
+						"They are hurt",
+						"They are in Ramallah"
+					],
+					0,
+					"هلقيت ناموا: now they’ve fallen asleep."
+				],
+				[
+					"What is the noise on the line?",
+					[
+						"A drone",
+						"A generator",
+						"The television",
+						"Rain"
+					],
+					0
+				],
+				[
+					"Why might he not call every day?",
+					[
+						"There is no electricity to charge the phone",
+						"He is too busy",
+						"He has no credit",
+						"He is travelling"
+					],
+					0,
+					"فش كهربا نشحن."
+				]
+			],
+			"match": [
+				"harb",
+				"qasef",
+				"ghara",
+				"sarukh",
+				"zannane",
+				"infijar",
+				"hidi",
+				"darab"
+			],
+			"cloze": [
+				[
+					"ال____ ما وقف طول الليل.",
+					"The bombing didn’t stop all night.",
+					[
+						"قصف",
+						"اتفاق",
+						"دوام"
+					],
+					0
+				],
+				[
+					"نزل ____ عالبناية اللي قبالنا.",
+					"A missile hit the building opposite us.",
+					[
+						"صاروخ",
+						"ضيف",
+						"طابور"
+					],
+					0
+				],
+				[
+					"البنت ____ من الصوت.",
+					"The girl was frightened by the noise.",
+					[
+						"خافت",
+						"هديت",
+						"رجعت"
+					],
+					0
+				],
+				[
+					"____ فوق راسنا ليل نهار.",
+					"The drone is over our heads day and night.",
+					[
+						"الزنانة",
+						"الهوية",
+						"الأجرة"
+					],
+					0
+				],
+				[
+					"بس ____ الوضع بحكي معك.",
+					"Once things calm down I’ll call you.",
+					[
+						"يهدى",
+						"يطبخ",
+						"ينتشر"
+					],
+					0
+				],
+				[
+					"صحينا على صوت ____.",
+					"We woke to the sound of an explosion.",
+					[
+						"انفجار",
+						"معاش",
+						"ميزان"
+					],
+					0
+				]
+			],
+			"grammar": [
+				{
+					"ar": "هان، إيش، فش، هلقيت",
+					"exp": "These are not a different language, only different habits. Two of them are in Yousef’s lines; the other two are just as common. Where you learned هون، شو، ما في، هلّق, many people in Gaza say هان، إيش، فش (or فيش)، هلقيت. You will meet some of them in the West Bank too, above all in villages. Learn to hear them; you can go on speaking the way you do.",
+					"ex": [
+						[
+							"هلقيت إحنا هان، وفش كهربا.",
+							"Right now we’re here, and there’s no electricity."
+						],
+						[
+							"إيش صار عندكم؟",
+							"What happened where you are?"
+						]
+					]
+				},
+				{
+					"ar": "من الفجر ما وقف",
+					"exp": "From a point in time until now, and still not: من + time + ما + past. من مبارح ما نمت, I haven’t slept since yesterday. English needs “since” and “haven’t”; Arabic simply says “from yesterday, I didn’t sleep”.",
+					"ex": [
+						[
+							"من مبارح ما نمت.",
+							"I haven’t slept since yesterday."
+						],
+						[
+							"من أول الحرب ما شفت إمي.",
+							"I haven’t seen my mother since the war began."
+						]
+					]
+				}
+			],
+			"cognates": [
+				[
+					"حَرْب",
+					"חֶרֶב",
+					"shifted",
+					"War in Arabic, sword in Hebrew, on the same three consonants. Some dictionaries set them side by side; the closer match in meaning is حربة, a spearhead or bayonet."
+				],
+				[
+					"ليل",
+					"לַיְלָה",
+					"true",
+					"Night. ليل نهار, “night, day”, is how Yousef says “all the time”."
+				]
+			]
+		},
+		{
+			"title": "Everybody out",
+			"titleAr": "اطلعوا من الدار",
+			"weight": "heavy",
+			"canDo": "I can follow someone telling how they had minutes to leave their home.",
+			"intro": "A phone rings: the Israeli army is going to bomb the building, and a family has five minutes. Stories like this one have been told since long before October 2023; the real clip at the end of the lesson is from May of that year. Umm Yousef is invented, her story is not unusual. Listen for the orders first: اطلعوا، انزلوا، اتركوا.",
+			"vocab": [
+				{
+					"id": "dar",
+					"ar": "دار",
+					"en": "house, home",
+					"he": "בית",
+					"pos": "noun",
+					"reg": "street",
+					"ex": [
+						"رجعنا عالدار قبل المغرب.",
+						"We got home before sunset."
+					],
+					"root": "د و ر",
+					"note": "بيت and دار both mean home. In Gaza and in villages دار is the everyday word; it is also a family: دار أبو يوسف. Plural دور.",
+					"cog": [
+						"true",
+						"דִּירָה",
+						"The Semitic root d-w-r, to dwell. Hebrew dira narrowed to an apartment."
+					],
+					"matchEn": "house, home"
+				},
+				{
+					"id": "ikhla",
+					"ar": "إِخْلاء",
+					"en": "evacuation",
+					"he": "פינוי",
+					"pos": "noun",
+					"reg": "news",
+					"ex": [
+						"وصل أمر إخلاء للمنطقة كلها.",
+						"An evacuation order came for the whole area."
+					],
+					"root": "خ ل و",
+					"note": "The verb is أخلى. Officials say أمر إخلاء; people say قالوا لنا نطلع, they told us to leave."
+				},
+				{
+					"id": "ittasal",
+					"ar": "اِتَّصَل",
+					"en": "called, phoned",
+					"he": "התקשר",
+					"pos": "verb",
+					"reg": "shared",
+					"ex": [
+						"اتصل فيي رقم غريب.",
+						"An unknown number called me."
+					],
+					"root": "و ص ل",
+					"note": "اتصل في or اتصل على someone.",
+					"matchEn": "phoned"
+				},
+				{
+					"id": "haddad",
+					"ar": "هَدَّد",
+					"en": "threatened",
+					"he": "איים",
+					"pos": "verb",
+					"reg": "shared",
+					"ex": [
+						"هددوا يقصفوا البرج.",
+						"They threatened to bomb the tower."
+					],
+					"root": "ه د د",
+					"note": "The noun is تهديد, a threat."
+				},
+				{
+					"id": "daqiqa",
+					"ar": "دَقيقَة",
+					"en": "minute",
+					"he": "דקה",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"استنى دقيقة، جاي.",
+						"Wait a minute, I’m coming."
+					],
+					"root": "د ق ق",
+					"note": "Plural دقايق, dual دقيقتين.",
+					"cog": [
+						"true",
+						"דַּקָּה",
+						"The root d-q-q means thin, fine: a thin slice of an hour. Hebrew formed its word on the same root."
+					]
+				},
+				{
+					"id": "shanta",
+					"ar": "شَنْطَة",
+					"en": "bag, suitcase",
+					"he": "תיק, מזוודה",
+					"pos": "noun",
+					"reg": "street",
+					"ex": [
+						"الشنطة جاهزة ورا الباب.",
+						"The bag is ready behind the door."
+					],
+					"note": "From Turkish çanta. In Gaza a packed bag by the door is ordinary.",
+					"matchEn": "bag"
+				},
+				{
+					"id": "awraq",
+					"ar": "أَوْراق",
+					"en": "papers, documents",
+					"he": "ניירות, מסמכים",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"أهم إشي الأوراق والهويات.",
+						"The most important thing is the papers and the IDs."
+					],
+					"root": "و ر ق",
+					"note": "Plural of ورقة, a sheet of paper and also a leaf.",
+					"cog": [
+						"shifted",
+						"יָרוֹק",
+						"Arabic ورق is leaves, then paper. Hebrew has י where Arabic has و at the start of a word, and ירוק is the colour of the leaf."
+					],
+					"matchEn": "papers"
+				},
+				{
+					"id": "daraj",
+					"ar": "دَرَج",
+					"en": "stairs",
+					"he": "מדרגות",
+					"pos": "noun",
+					"reg": "street",
+					"ex": [
+						"نزلنا عالدرج ركض.",
+						"We ran down the stairs."
+					],
+					"root": "د ر ج",
+					"cog": [
+						"true",
+						"מַדְרֵגָה",
+						"The same root, d-r-g, a step."
+					]
+				},
+				{
+					"id": "burj",
+					"ar": "بُرْج",
+					"en": "tower, high-rise",
+					"he": "מגדל, רב קומות",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"ساكنين بالبرج، الطابق السابع.",
+						"We live in the tower, seventh floor."
+					],
+					"note": "In Gaza City the tall apartment blocks are known by name as أبراج.",
+					"matchEn": "tower"
+				},
+				{
+					"id": "niji",
+					"ar": "نِجي",
+					"en": "survived, got out alive",
+					"he": "ניצל",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"نجينا كلنا، الحمد لله.",
+						"We all got out alive, thank God."
+					],
+					"root": "ن ج و",
+					"note": "A survivor is ناجي, plural ناجين.",
+					"matchEn": "survived"
+				}
+			],
+			"listen": {
+				"t": "Five minutes",
+				"tAr": "معكم خمس دقايق",
+				"brief": "Umm Yousef tells how the family left. She speaks calmly, as people often do about this. Listen once for the order of events and once for what she took with her.",
+				"speaker": "أم يوسف",
+				"voice": "Sulafat",
+				"pre": [
+					"What were they doing when the phone rang?",
+					"What did they take, and who was carried?",
+					"Which verb does she use for the missile: hit, or came down?"
+				],
+				"lines": [
+					[
+						"كنا قاعدين عالغدا، وفجأة رن التلفون.",
+						"We were sitting at lunch, and suddenly the phone rang."
+					],
+					[
+						"واحد بحكي عربي: الدار بدها تنقصف. معكم خمس دقايق.",
+						"Someone speaking Arabic: the house is going to be bombed. You have five minutes."
+					],
+					[
+						"بالأول ما صدقت. قلت يمكن حدا بيمزح.",
+						"At first I didn’t believe it. I thought maybe someone was joking."
+					],
+					[
+						"جوزي صرخ: يلا، اطلعوا! اتركوا كل إشي!",
+						"My husband shouted: come on, get out! Leave everything!"
+					],
+					[
+						"أخدت الشنطة اللي فيها الأوراق، ونزلنا عالدرج ركض.",
+						"I took the bag with the papers in it, and we ran down the stairs."
+					],
+					[
+						"جارتنا كبيرة وما بتقدر تنزل. ابني حملها ونزل فيها أربع طوابق.",
+						"Our neighbour is old and can’t manage the stairs. My son carried her down four floors."
+					],
+					[
+						"وقفنا بآخر الشارع. بعد دقيقتين نزل الصاروخ.",
+						"We stopped at the end of the street. Two minutes later the missile came down."
+					],
+					[
+						"البرج كله راح بلحظة. بس إحنا نجينا، الحمد لله.",
+						"The whole tower was gone in a moment. But we got out alive, thank God."
+					]
+				],
+				"qs": [
+					[
+						"What were they doing when the phone rang?",
+						[
+							"Eating lunch",
+							"Sleeping",
+							"Watching the news",
+							"Packing"
+						],
+						0,
+						"قاعدين عالغدا."
+					],
+					[
+						"What did the caller say?",
+						[
+							"They had five minutes",
+							"They had five hours",
+							"The war was over",
+							"To stay indoors"
+						],
+						0,
+						"معكم خمس دقايق."
+					],
+					[
+						"What did she take?",
+						[
+							"The bag with the papers",
+							"The photographs",
+							"Food and water",
+							"Nothing"
+						],
+						0
+					],
+					[
+						"Who carried the neighbour?",
+						[
+							"Her son",
+							"Her husband",
+							"The fire brigade",
+							"She walked"
+						],
+						0,
+						"ابني حملها ونزل فيها أربع طوابق."
+					],
+					[
+						"When did the missile come?",
+						[
+							"Two minutes after they stopped",
+							"While they were on the stairs",
+							"The next morning",
+							"It never came"
+						],
+						0,
+						"بعد دقيقتين."
+					]
+				]
+			},
+			"match": [
+				"dar",
+				"ikhla",
+				"ittasal",
+				"haddad",
+				"daqiqa",
+				"awraq",
+				"daraj",
+				"niji"
+			],
+			"cloze": [
+				[
+					"وصل أمر ____ للمنطقة كلها.",
+					"An evacuation order came for the whole area.",
+					[
+						"إخلاء",
+						"إفراج",
+						"توسيع"
+					],
+					0
+				],
+				[
+					"معكم خمس ____.",
+					"You have five minutes.",
+					[
+						"دقايق",
+						"هوية",
+						"طابور"
+					],
+					0
+				],
+				[
+					"أخدت الشنطة اللي فيها ال____.",
+					"I took the bag with the papers in it.",
+					[
+						"أوراق",
+						"قصف",
+						"برج"
+					],
+					0
+				],
+				[
+					"نزلنا عال____ ركض.",
+					"We ran down the stairs.",
+					[
+						"درج",
+						"ميزان",
+						"خط"
+					],
+					0
+				],
+				[
+					"____ كلنا، الحمد لله.",
+					"We all got out alive, thank God.",
+					[
+						"نجينا",
+						"هددنا",
+						"اتصل"
+					],
+					0
+				],
+				[
+					"____ فيي رقم غريب.",
+					"An unknown number called me.",
+					[
+						"اتصل",
+						"انهدم",
+						"ولع"
+					],
+					0
+				]
+			],
+			"grammar": [
+				{
+					"ar": "اطلعوا، انزلوا، اتركوا، خدوا",
+					"exp": "You know the singular orders from the service taxi: اطلع، انزل، خود. For more than one person add ـوا: اطلعوا، انزلوا، خدوا. To forbid, use ما + ت: ما ترجعوا, don’t go back. In stories about bombing these come one after another, with no softening words.",
+					"ex": [
+						[
+							"اطلعوا بسرعة، وما ترجعوا!",
+							"Get out quickly, and don’t go back!"
+						],
+						[
+							"خدوا الأوراق واتركوا الباقي.",
+							"Take the papers and leave the rest."
+						]
+					]
+				},
+				{
+					"ar": "ما لحقت ألبس",
+					"exp": "لحق was catching a bus. With ما and a second verb it is what you had no time for: ما لحقت ألبس, I had no time to get dressed. You will hear it in almost every account of leaving home.",
+					"ex": [
+						[
+							"ما لحقنا ناخد إشي.",
+							"We had no time to take anything."
+						],
+						[
+							"ما لحقت ألبس، طلعت حافي.",
+							"I had no time to dress, I left barefoot."
+						]
+					]
+				}
+			],
+			"cognates": [
+				[
+					"دار",
+					"דִּירָה",
+					"true",
+					"The root of dwelling. In Hebrew it is a flat; in Gaza it is the house, and the family in it."
+				],
+				[
+					"دَرَج",
+					"מַדְרֵגָה",
+					"true",
+					"Stairs and step, one root. دَرَجَة is also a degree, of heat or of a university."
+				],
+				[
+					"أَوْراق",
+					"יָרוֹק",
+					"shifted",
+					"Leaves on one side, green on the other. From leaves Arabic went on to sheets of paper."
+				]
+			]
+		},
+		{
+			"title": "The house is gone",
+			"titleAr": "البيت راح",
+			"weight": "heavy",
+			"canDo": "I can follow people describing what is left of their home, and tell testimony from a bulletin.",
+			"intro": "A house in Gaza is often built slowly, a room at a time, over years of wages. So when it is gone, people count the years. Listen for عمّر, to build, and for راح, which is only “went” but says everything here. Then compare it with the way the news says the same thing.",
+			"vocab": [
+				{
+					"id": "damar",
+					"ar": "دَمار",
+					"en": "destruction",
+					"he": "הרס, חורבן",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"الدمار بكل مكان.",
+						"The destruction is everywhere."
+					],
+					"root": "د م ر",
+					"note": "The verb: دمّر, destroyed; اتدمّر, was destroyed."
+				},
+				{
+					"id": "rukam",
+					"ar": "رُكام",
+					"en": "rubble",
+					"he": "הריסות, עיי חורבות",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"لسا في ناس تحت الركام.",
+						"There are still people under the rubble."
+					],
+					"root": "ر ك م",
+					"note": "تحت الركام is among the most repeated phrases of this war’s news. You will also hear تحت الردم."
+				},
+				{
+					"id": "inhadam",
+					"ar": "اِنْهَدَم",
+					"en": "collapsed, was demolished",
+					"he": "קרס, נהרס",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"نص البيت انهدم.",
+						"Half the house collapsed."
+					],
+					"root": "ه د م",
+					"note": "انفعل again. The noun هدم is also used for demolitions ordered in the West Bank and Jerusalem.",
+					"matchEn": "collapsed"
+				},
+				{
+					"id": "3ammar",
+					"ar": "عَمَّر",
+					"en": "built, rebuilt",
+					"he": "בנה, שיקם",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"بدنا نرجع نعمر البيت.",
+						"We want to go back and rebuild the house."
+					],
+					"root": "ع م ر",
+					"note": "Like بنى, to build; عمّر is the everyday word for putting up a house, or putting it up again. The news noun is إعادة إعمار, reconstruction. The letters are those of عمر, age.",
+					"matchEn": "built, rebuilt"
+				},
+				{
+					"id": "hajar",
+					"ar": "حَجَر",
+					"en": "stone",
+					"he": "אבן",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"بنى البيت حجر حجر.",
+						"He built the house stone by stone."
+					],
+					"root": "ح ج ر",
+					"note": "Plural حجار or حجارة."
+				},
+				{
+					"id": "saqef",
+					"ar": "سَقِف",
+					"en": "ceiling, roof",
+					"he": "תקרה, גג",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"السقف نازل عالأرض.",
+						"The ceiling is down on the floor."
+					],
+					"root": "س ق ف"
+				},
+				{
+					"id": "zikrayat",
+					"ar": "ذِكْرَيات",
+					"en": "memories",
+					"he": "זיכרונות",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"كل غرفة فيها ذكريات.",
+						"Every room has memories in it."
+					],
+					"root": "ذ ك ر",
+					"note": "In city speech the ذ often sounds like z.",
+					"cog": [
+						"true",
+						"זִכָּרוֹן",
+						"Arabic ذ-ك-ر and Hebrew ז-כ-ר are the same root, remembering, by regular sound change."
+					]
+				},
+				{
+					"id": "khisir",
+					"ar": "خِسِر",
+					"en": "lost",
+					"he": "הפסיד, איבד",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"خسرنا كل إشي بيوم واحد.",
+						"We lost everything in one day."
+					],
+					"root": "خ س ر",
+					"note": "You know the noun, خسائر. Lost a game, money, a home. For a death there is a more usual verb in the next lesson.",
+					"matchEn": "lost (things)"
+				},
+				{
+					"id": "rah",
+					"ar": "راح",
+					"en": "went; is gone",
+					"he": "הלך; אבד",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"البيت راح، بس إحنا بخير.",
+						"The house is gone, but we’re all right."
+					],
+					"root": "ر و ح",
+					"note": "Said of people it can mean they died: في ناس راحت.",
+					"matchEn": "went; is gone"
+				},
+				{
+					"id": "za3lan",
+					"ar": "زَعْلان",
+					"en": "sad, upset",
+					"he": "עצוב, פגוע",
+					"pos": "adj",
+					"reg": "street",
+					"ex": [
+						"زعلانة عالبيت اللي راح.",
+						"She’s sad about the house that’s gone."
+					],
+					"root": "ز ع ل",
+					"note": "زعلان على is grief for something; زعلان من is being cross with someone.",
+					"matchEn": "sad, upset"
+				}
+			],
+			"dialogue": {
+				"t": "What is left",
+				"tAr": "شو ضل؟",
+				"sit": "The first days of a ceasefire. Two neighbours meet in the street where they used to live.",
+				"voices": {
+					"مريم": [
+						"Maryam",
+						"Sulafat"
+					],
+					"أبو خالد": [
+						"AbuKhaled",
+						"Charon"
+					]
+				},
+				"lines": [
+					[
+						"مريم",
+						"أبو خالد! رجعتوا؟ الحمد لله عالسلامة.",
+						"Abu Khaled! You’re back? Thank God you’re safe."
+					],
+					[
+						"أبو خالد",
+						"الله يسلمك. رجعنا مبارح، بس ما لقينا دار.",
+						"God keep you. We came back yesterday, but we found no house."
+					],
+					[
+						"مريم",
+						"ما ضل إشي؟",
+						"Nothing left?"
+					],
+					[
+						"أبو خالد",
+						"ركام. السقف نازل عالأرض، والدرج راح.",
+						"Rubble. The ceiling’s down on the floor, and the stairs are gone."
+					],
+					[
+						"مريم",
+						"يا حرام. وإحنا نص بيتنا انهدم. ضلت غرفة والمطبخ.",
+						"How awful. Half of ours collapsed too. One room is left, and the kitchen."
+					],
+					[
+						"أبو خالد",
+						"عشرين سنة وأنا بعمر فيه، حجر حجر.",
+						"Twenty years I’ve been building it, stone by stone."
+					],
+					[
+						"مريم",
+						"والصور؟ لقيتوا إشي؟",
+						"And the photographs? Did you find anything?"
+					],
+					[
+						"أبو خالد",
+						"ابني طلّع صورة العرس من تحت الحجار. زعلت وانبسطت بنفس الوقت.",
+						"My son got the wedding picture out from under the stones. I was sad and happy at the same time."
+					],
+					[
+						"مريم",
+						"إن شاء الله بترجعوا تعمروه.",
+						"God willing you’ll build it again."
+					],
+					[
+						"أبو خالد",
+						"بنعمر. خسرنا البيت، بس ما خسرنا بعض.",
+						"We will. We lost the house, but we didn’t lose each other."
+					]
+				]
+			},
+			"quiz": [
+				[
+					"What did Abu Khaled find when he came back?",
+					[
+						"Rubble",
+						"The house as he left it",
+						"Another family living there",
+						"Soldiers"
+					],
+					0
+				],
+				[
+					"What is left of Maryam’s house?",
+					[
+						"One room and the kitchen",
+						"Only the stairs",
+						"Everything but the roof",
+						"Nothing"
+					],
+					0,
+					"ضلت غرفة والمطبخ."
+				],
+				[
+					"How long had he been building?",
+					[
+						"Twenty years",
+						"Two years",
+						"Ten years",
+						"Since the war"
+					],
+					0
+				],
+				[
+					"What did his son find?",
+					[
+						"The wedding picture",
+						"The keys",
+						"The papers",
+						"Some money"
+					],
+					0,
+					"صورة العرس."
+				],
+				[
+					"خسرنا البيت، بس ما خسرنا بعض. What does he mean?",
+					[
+						"The family is alive",
+						"They will move away",
+						"The house can be sold",
+						"They have quarrelled"
+					],
+					0,
+					"بعض: each other."
+				]
+			],
+			"match": [
+				"damar",
+				"rukam",
+				"inhadam",
+				"3ammar",
+				"hajar",
+				"zikrayat",
+				"khisir",
+				"za3lan"
+			],
+			"cloze": [
+				[
+					"لسا في ناس تحت ال____.",
+					"There are still people under the rubble.",
+					[
+						"ركام",
+						"طابور",
+						"حساب"
+					],
+					0
+				],
+				[
+					"عشرين سنة وأنا ب____ بالبيت.",
+					"I’ve been building the house for twenty years.",
+					[
+						"عمر",
+						"نفي",
+						"نقي"
+					],
+					0
+				],
+				[
+					"نص البيت ____.",
+					"Half the house collapsed.",
+					[
+						"انهدم",
+						"اتصل",
+						"انتشر"
+					],
+					0
+				],
+				[
+					"البيت ____، بس إحنا بخير.",
+					"The house is gone, but we’re all right.",
+					[
+						"راح",
+						"رجع",
+						"بنى"
+					],
+					0
+				],
+				[
+					"كل غرفة فيها ____.",
+					"Every room has memories in it.",
+					[
+						"ذكريات",
+						"تصاريح",
+						"مشاوير"
+					],
+					0
+				],
+				[
+					"____ كل إشي بيوم واحد.",
+					"We lost everything in one day.",
+					[
+						"خسرنا",
+						"خفنا",
+						"نجينا"
+					],
+					0
+				]
+			],
+			"grammar": [
+				{
+					"ar": "دُمِّر المنزل / بيتي راح",
+					"exp": "The bulletin and the owner describe one event. The bulletin: a passive verb, formal منزل for house, a number, nobody speaking: دُمِّرَ أَرْبَعونَ مَنْزِلاً. The owner: بيتي, my house, first person, a plain verb, and usually the years it took. When you hear أنا، إحنا، بيتي, you are in testimony.",
+					"ex": [
+						[
+							"دُمِّرَ أربعون منزلاً في غارات أمس.",
+							"Forty homes were destroyed in yesterday’s strikes."
+						],
+						[
+							"بيتي راح. عشرين سنة شغل راحت.",
+							"My house is gone. Twenty years of work, gone."
+						]
+					]
+				},
+				{
+					"ar": "بنسمع الصوت، بنركض عالدرج",
+					"exp": "At the worst moment of a story, people often leave the past tense and tell it as if it were happening: كنا نايمين، وفجأة بنسمع صوت، بنركض عالدرج. English does this too (“so we hear this noise…”). It is not a mistake about time; it tells you that this is the moment the speaker still sees.",
+					"ex": [
+						[
+							"كنا نايمين، وفجأة بنسمع انفجار.",
+							"We were asleep, and suddenly we hear an explosion."
+						],
+						[
+							"بنركض عالدرج، وبنلاقي الباب مسكر.",
+							"We run to the stairs, and we find the door shut."
+						]
+					]
+				}
+			],
+			"cognates": [
+				[
+					"ذِكْرَيات",
+					"זִכָּרוֹן",
+					"true",
+					"Memory. Arabic ذ regularly answers Hebrew ז, as in ذهب and זהב, gold."
+				],
+				[
+					"بيت",
+					"בַּיִת",
+					"true",
+					"House, in both languages since before either was written."
+				]
+			]
+		},
+		{
+			"title": "The dead and the wounded",
+			"titleAr": "شهيد وجريح",
+			"weight": "heavy",
+			"canDo": "I can understand how people speak about someone who was killed or wounded, and what is said to the family.",
+			"intro": "The heaviest lesson in the course so far. Its first word, شهيد, is what Palestinians call anyone killed in the war: a child, a nurse, a fighter. The bulletin counts شهداء وجرحى; people say الله يرحمه. A nurse tells one night. You can stop at any point and come back; your place is kept.",
+			"vocab": [
+				{
+					"id": "shahid",
+					"ar": "شَهيد",
+					"en": "martyr; someone killed in the war",
+					"he": "שהיד; הרוג במלחמה",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"ابنهم شهيد من الحرب الأولى.",
+						"Their son was killed in the first war."
+					],
+					"root": "ش ه د",
+					"note": "Plural شهدا, in news Arabic شهداء. The root is that of شاهد, witness.",
+					"cog": [
+						"loan",
+						"שָׁהִיד",
+						"Hebrew borrowed the Arabic word, but in Hebrew it mostly means an attacker. In Palestinian speech it is anyone killed by the conflict."
+					],
+					"matchEn": "martyr, one killed"
+				},
+				{
+					"id": "istashhad",
+					"ar": "اِسْتَشْهَد",
+					"en": "was killed (became a شهيد)",
+					"he": "נהרג (נפל כשהיד)",
+					"pos": "verb",
+					"reg": "shared",
+					"ex": [
+						"استشهد أبوها بالغارة.",
+						"Her father was killed in the air strike."
+					],
+					"root": "ش ه د",
+					"note": "News Arabic uses the passive form, اُسْتُشْهِدَ.",
+					"matchEn": "was killed"
+				},
+				{
+					"id": "jarih",
+					"ar": "جَريح",
+					"en": "wounded person",
+					"he": "פצוע",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"نقلوا الجريح بسيارة خاصة.",
+						"They took the wounded man in a private car."
+					],
+					"root": "ج ر ح",
+					"note": "Plural جرحى. Everyday speech also says مصاب and انصاب, was hit.",
+					"matchEn": "wounded"
+				},
+				{
+					"id": "mustashfa",
+					"ar": "مُسْتَشْفى",
+					"en": "hospital",
+					"he": "בית חולים",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"المستشفى مليان، ما في سراير.",
+						"The hospital is full, there are no beds."
+					],
+					"root": "ش ف ي",
+					"note": "From شفى, to heal. Plural مستشفيات."
+				},
+				{
+					"id": "damm",
+					"ar": "دَمّ",
+					"en": "blood",
+					"he": "דם",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"بدهم حدا يتبرع بالدم.",
+						"They need someone to donate blood."
+					],
+					"cog": [
+						"true",
+						"דָּם",
+						"The same word."
+					]
+				},
+				{
+					"id": "faqad",
+					"ar": "فَقَد",
+					"en": "lost (a person)",
+					"he": "איבד (אדם)",
+					"pos": "verb",
+					"reg": "shared",
+					"ex": [
+						"فقدت أخوها الصغير.",
+						"She lost her little brother."
+					],
+					"root": "ف ق د",
+					"note": "The usual verb for losing someone to death. خسر can be used of people too, as in ما خسرنا بعض. مفقود is a missing person.",
+					"matchEn": "lost (a person)"
+				},
+				{
+					"id": "allahyirhamo",
+					"ar": "الله يِرْحَمُه",
+					"en": "God have mercy on him",
+					"he": "יהי זכרו ברוך",
+					"pos": "phrase",
+					"reg": "street",
+					"ex": [
+						"أبوي، الله يرحمه، كان معلم.",
+						"My father, God have mercy on him, was a teacher."
+					],
+					"root": "ر ح م",
+					"note": "Said whenever someone dead is mentioned: يرحمها for her, يرحمهم for them. It also tells you the person has died.",
+					"cog": [
+						"true",
+						"רַחֲמִים",
+						"r-ḥ-m, mercy, in both languages; the Jewish memorial prayer אל מלא רחמים has it in its first words."
+					],
+					"matchEn": "may he rest in peace"
+				},
+				{
+					"id": "janaze",
+					"ar": "جَنازِة",
+					"en": "funeral",
+					"he": "הלוויה",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"الجنازة بعد صلاة الظهر.",
+						"The funeral is after the noon prayer."
+					],
+					"root": "ج ن ز"
+				},
+				{
+					"id": "3aza",
+					"ar": "عَزا",
+					"en": "condolence gathering, mourning",
+					"he": "ניחום אבלים",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"رحنا عالعزا مبارح.",
+						"We went to pay condolences yesterday."
+					],
+					"note": "Usually three days. News Arabic: عزاء. A house of mourning is بيت عزا.",
+					"matchEn": "condolences"
+				},
+				{
+					"id": "sabr",
+					"ar": "صَبِر",
+					"en": "patience, endurance",
+					"he": "סבלנות, אורך רוח",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"بدها صبر، شو نعمل؟",
+						"It takes patience, what can we do?"
+					],
+					"root": "ص ب ر",
+					"note": "More than waiting politely: holding on. The plant صبر, the prickly pear, has the same letters.",
+					"matchEn": "patience, endurance"
+				}
+			],
+			"listen": {
+				"t": "One night",
+				"tAr": "ليلة وحدة بس",
+				"brief": "A nurse called Sami tells about one night in a Gaza hospital. He is invented; hospital staff have told many nights like it. Slow, short sentences.",
+				"speaker": "سامي",
+				"voice": "Algieba",
+				"pre": [
+					"What does everyone who arrives ask about?",
+					"What does the girl say to him?",
+					"What does he know that she does not?"
+				],
+				"lines": [
+					[
+						"أنا ممرض بالمستشفى. بدي أحكيلكم عن ليلة وحدة بس.",
+						"I’m a nurse at the hospital. I want to tell you about just one night."
+					],
+					[
+						"الساعة عشرة بالليل بلشت سيارات الإسعاف توصل، وحدة ورا التانية.",
+						"At ten at night the ambulances started arriving, one after another."
+					],
+					[
+						"جريح عالأرض، وجريح عالدرج. ما ضل سرير فاضي.",
+						"A wounded man on the floor, a wounded man on the stairs. There wasn’t an empty bed left."
+					],
+					[
+						"كل واحد بيسأل عن أهله: شفت أخوي؟ شفت إمي؟",
+						"Everyone asks about their family: have you seen my brother? Have you seen my mother?"
+					],
+					[
+						"بنت صغيرة مسكت إيدي وقالت: ما تتركني.",
+						"A little girl held my hand and said: don’t leave me."
+					],
+					[
+						"عمرها سبع سنين. استشهد أبوها بنفس الغارة، وهي لسا ما بتعرف.",
+						"She’s seven years old. Her father was killed in the same strike, and she doesn’t know yet."
+					],
+					[
+						"ضليت معها للصبح. إجت خالتها وأخدتها.",
+						"I stayed with her till morning. Her aunt came and took her."
+					],
+					[
+						"كل يوم بقول لحالي: صبر. بكرا كمان في ناس بدها حدا يمسك إيدها.",
+						"Every day I tell myself: patience. Tomorrow, too, there’ll be people who need someone to hold their hand."
+					]
+				],
+				"qs": [
+					[
+						"What did everyone ask about?",
+						[
+							"Their family",
+							"The doctor",
+							"The time",
+							"Water"
+						],
+						0,
+						"شفت أخوي؟ شفت إمي؟"
+					],
+					[
+						"What did the girl say?",
+						[
+							"Don’t leave me",
+							"I want to go home",
+							"Where am I?",
+							"I’m not afraid"
+						],
+						0,
+						"ما تتركني."
+					],
+					[
+						"What does she not know yet?",
+						[
+							"That her father was killed",
+							"That her house is gone",
+							"That the war is over",
+							"That her aunt is coming"
+						],
+						0,
+						"استشهد أبوها… وهي لسا ما بتعرف."
+					],
+					[
+						"Who came for her in the morning?",
+						[
+							"Her mother’s sister",
+							"Her father’s sister",
+							"Her mother",
+							"Her teacher"
+						],
+						0,
+						"خالتها, from خال."
+					],
+					[
+						"Which sentence is in the present, though the night is over?",
+						[
+							"كل واحد بيسأل عن أهله",
+							"بنت صغيرة مسكت إيدي",
+							"ضليت معها للصبح",
+							"إجت خالتها"
+						],
+						0,
+						"The testimony present from the last lesson."
+					]
+				]
+			},
+			"match": [
+				"shahid",
+				"jarih",
+				"mustashfa",
+				"damm",
+				"faqad",
+				"janaze",
+				"3aza",
+				"sabr"
+			],
+			"cloze": [
+				[
+					"ال____ مليان، ما في سراير.",
+					"The hospital is full, there are no beds.",
+					[
+						"مستشفى",
+						"كراج",
+						"مطعم"
+					],
+					0
+				],
+				[
+					"أبوي، ____، كان معلم.",
+					"My father, God have mercy on him, was a teacher.",
+					[
+						"الله يرحمه",
+						"يسلمو إيديكي",
+						"صحتين"
+					],
+					0
+				],
+				[
+					"____ أبوها بالغارة.",
+					"Her father was killed in the air strike.",
+					[
+						"استشهد",
+						"اتصل",
+						"عزم"
+					],
+					0
+				],
+				[
+					"ال____ بعد صلاة الظهر.",
+					"The funeral is after the noon prayer.",
+					[
+						"جنازة",
+						"شنطة",
+						"دار"
+					],
+					0
+				],
+				[
+					"بدهم حدا يتبرع بال____.",
+					"They need someone to donate blood.",
+					[
+						"دم",
+						"دين",
+						"سكر"
+					],
+					0
+				],
+				[
+					"____ أخوها الصغير.",
+					"She lost her little brother.",
+					[
+						"فقدت",
+						"جددت",
+						"انهدمت"
+					],
+					0
+				]
+			],
+			"grammar": [
+				{
+					"ar": "الله يرحمه — الله يصبّركم — العوض بسلامتكم",
+					"exp": "What is said, and to whom. About the dead: الله يرحمه, يرحمها, يرحمهم. To the family: الله يصبّركم, may God give you strength. To someone who lost a home but lived: الحمد لله عالسلامة, or العوض بسلامتك, your safety makes up for it. The first two have the shape الله + verb: a wish, not a report.",
+					"ex": [
+						[
+							"الله يرحمه ويصبّركم.",
+							"God have mercy on him, and give you strength."
+						],
+						[
+							"راح البيت؟ العوض بسلامتكم.",
+							"The house is gone? At least you’re safe."
+						]
+					]
+				},
+				{
+					"ar": "استشهد، انقتل، مات",
+					"exp": "Three verbs, and the choice says something. مات is to die of anything. انقتل is to be killed. استشهد is the word Palestinians use, at home and in their media, for those killed by Israel. Other Arabic channels and translated news may write قُتل. The choice can reflect a point of view, or only a newsroom’s house style. Palestinians also say انقتل.",
+					"ex": [
+						[
+							"سيدي مات قبل الحرب.",
+							"My grandfather died before the war."
+						],
+						[
+							"استشهد جارنا وهو بيجيب خبز.",
+							"Our neighbour was killed while he was getting bread."
+						]
+					]
+				}
+			],
+			"cognates": [
+				[
+					"دَمّ",
+					"דָּם",
+					"true",
+					"Blood. One of the oldest shared words there is."
+				],
+				[
+					"الله يِرْحَمُه",
+					"רַחֲמִים",
+					"true",
+					"Mercy, r-ḥ-m. In both languages the root also gives the womb: رحم, רחם."
+				],
+				[
+					"شَهيد",
+					"שָׁהִיד",
+					"loan",
+					"The same word with two lives. In Hebrew news it is an attacker; in Palestinian Arabic it is anyone killed in the conflict, a baby included. Expect the wider sense whenever a Palestinian says it."
+				]
+			]
+		},
+		{
+			"title": "We want to live",
+			"titleAr": "وبدنا نعيش",
+			"canDo": "I can follow a family talking about water, firewood and a phone with no signal, and catch the joke.",
+			"intro": "Most of a war is waiting for water, looking for something to burn and trying to get a signal. This lesson is a normal one: a mother, a son and a pot of lentils (عدس). Gazan forms are thick here (إيش، هان، فش), and the ق gets its own note.",
+			"vocab": [
+				{
+					"id": "mayy",
+					"ar": "مَيّ",
+					"en": "water",
+					"he": "מים",
+					"pos": "noun",
+					"reg": "street",
+					"ex": [
+						"المي بتيجي يوم وبتقطع يومين.",
+						"The water comes one day and is cut for two."
+					],
+					"note": "News Arabic: ماء, مياه. Some people say مَيّة.",
+					"cog": [
+						"true",
+						"מַיִם",
+						"The same ancient word; Hebrew keeps only the plural."
+					]
+				},
+				{
+					"id": "hatab",
+					"ar": "حَطَب",
+					"en": "firewood",
+					"he": "עצי הסקה",
+					"pos": "noun",
+					"reg": "shared",
+					"ex": [
+						"بنطبخ عالحطب، ما في غاز.",
+						"We cook on firewood, there’s no gas."
+					],
+					"root": "ح ط ب",
+					"cog": [
+						"true",
+						"חָטַב",
+						"Hebrew has the verb, to cut wood, as in חוטב עצים; Arabic has the wood itself."
+					]
+				},
+				{
+					"id": "shahan",
+					"ar": "شَحَن",
+					"en": "charged (a phone)",
+					"he": "הטעין",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"وين بقدر أشحن التلفون؟",
+						"Where can I charge the phone?"
+					],
+					"root": "ش ح ن",
+					"note": "مشحون: charged. The noun is شحن.",
+					"matchEn": "charged"
+				},
+				{
+					"id": "irsal",
+					"ar": "إِرْسال",
+					"en": "signal, reception",
+					"he": "קליטה",
+					"pos": "noun",
+					"reg": "street",
+					"ex": [
+						"اطلع عالسطح، بتلاقي إرسال.",
+						"Go up on the roof, you’ll find a signal."
+					],
+					"root": "ر س ل",
+					"note": "From sending, like رسالة, a message.",
+					"matchEn": "signal"
+				},
+				{
+					"id": "tabakh",
+					"ar": "طَبَخ",
+					"en": "cooked",
+					"he": "בישל",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"شو طبختوا اليوم؟",
+						"What did you cook today?"
+					],
+					"root": "ط ب خ",
+					"cog": [
+						"true",
+						"טַבָּח",
+						"A Hebrew טבח is a cook. The same Hebrew root also means slaughter; the Arabic one is all kitchen."
+					]
+				},
+				{
+					"id": "dihik",
+					"ar": "ضِحِك",
+					"en": "laughed",
+					"he": "צחק",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"ضحكنا لحد ما بكينا.",
+						"We laughed till we cried."
+					],
+					"root": "ض ح ك",
+					"cog": [
+						"true",
+						"צָחַק",
+						"Arabic ض answers Hebrew צ, as in أرض and ארץ. The last letters, ك and ק, are not a regular match, but the two are generally taken as one old word."
+					]
+				},
+				{
+					"id": "nukte",
+					"ar": "نُكْتِة",
+					"en": "joke",
+					"he": "בדיחה",
+					"pos": "noun",
+					"reg": "street",
+					"ex": [
+						"احكيلنا نكتة، زهقنا أخبار.",
+						"Tell us a joke, we’re sick of news."
+					],
+					"note": "Plural نكت."
+				},
+				{
+					"id": "zihiq",
+					"ar": "زِهِق",
+					"en": "got fed up, was bored",
+					"he": "נמאס לו, השתעמם",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"زهقت من العدس.",
+						"I’m fed up with lentils."
+					],
+					"root": "ز ه ق",
+					"note": "With من, or straight on, as in the clip: زهقنا حروب.",
+					"matchEn": "got fed up"
+				},
+				{
+					"id": "3ash",
+					"ar": "عاش",
+					"en": "lived",
+					"he": "חי",
+					"pos": "verb",
+					"reg": "street",
+					"ex": [
+						"بدنا نعيش زي الناس.",
+						"We want to live like normal people."
+					],
+					"root": "ع ي ش",
+					"note": "عيش is also bread in Egypt. عيشة is a way of living: عيشة صعبة.",
+					"matchEn": "lived"
+				},
+				{
+					"id": "bandora",
+					"ar": "بَنْدورَة",
+					"en": "tomatoes",
+					"he": "עגבניות",
+					"pos": "noun",
+					"reg": "street",
+					"ex": [
+						"كيلو البندورة بقديش؟",
+						"How much is a kilo of tomatoes?"
+					],
+					"note": "From Italian pomodoro. News Arabic, and Egypt, say طماطم.",
+					"matchEn": "tomatoes"
+				}
+			],
+			"dialogue": {
+				"t": "Lentils again",
+				"tAr": "كمان عدس",
+				"sit": "Umm Ahmad and her son in a flat in Gaza with no gas, no water today and a charged phone that cannot call anyone.",
+				"voices": {
+					"أم أحمد": [
+						"UmmAhmad",
+						"Sulafat"
+					],
+					"أحمد": [
+						"Ahmad",
+						"Algieba"
+					]
+				},
+				"lines": [
+					[
+						"أم أحمد",
+						"أحمد! وين المي؟ إلنا ساعة بنستنى.",
+						"Ahmad! Where’s the water? We’ve been waiting an hour."
+					],
+					[
+						"أحمد",
+						"فش مي اليوم يمّا. بس جبت حطب.",
+						"No water today, Mum. But I brought firewood."
+					],
+					[
+						"أم أحمد",
+						"منيح. ولّع النار، بدي أطبخ.",
+						"Good. Light the fire, I want to cook."
+					],
+					[
+						"أحمد",
+						"إيش بدك تطبخي؟",
+						"What are you going to cook?"
+					],
+					[
+						"أم أحمد",
+						"مبارح عدس، واليوم عدس، وبكرا مفاجأة.",
+						"Yesterday lentils, today lentils, and tomorrow a surprise."
+					],
+					[
+						"أحمد",
+						"عدس؟",
+						"Lentils?"
+					],
+					[
+						"أم أحمد",
+						"شايف كيف ابني ذكي!",
+						"See how clever my son is!"
+					],
+					[
+						"أحمد",
+						"والله زهقت من العدس. نفسي بصحن بندورة وخيار.",
+						"I swear I’m fed up with lentils. I’m longing for a plate of tomatoes and cucumbers."
+					],
+					[
+						"أم أحمد",
+						"كيلو البندورة هلقيت بده قرض من البنك. شحنت التلفون؟",
+						"A kilo of tomatoes now takes a loan from the bank. Did you charge the phone?"
+					],
+					[
+						"أحمد",
+						"شحنته عند الجيران، بس هان فش إرسال.",
+						"I charged it at the neighbours’, but there’s no signal here."
+					],
+					[
+						"أم أحمد",
+						"يعني معنا تلفون مشحون وما بنقدر نحكي. اضحك يا ابني، اضحك!",
+						"So we have a charged phone and we can’t talk. Laugh, son, laugh!"
+					]
+				]
+			},
+			"quiz": [
+				[
+					"What did Ahmad bring?",
+					[
+						"Firewood",
+						"Water",
+						"Tomatoes",
+						"Bread"
+					],
+					0,
+					"فش مي… بس جبت حطب."
+				],
+				[
+					"What is tomorrow’s surprise?",
+					[
+						"Lentils",
+						"Tomatoes",
+						"Chicken",
+						"A guest"
+					],
+					0
+				],
+				[
+					"What does Ahmad long for?",
+					[
+						"Tomatoes and cucumbers",
+						"Meat",
+						"Knafeh",
+						"Coffee"
+					],
+					0,
+					"نفسي بـ + a thing: I’m longing for it."
+				],
+				[
+					"بده قرض من البنك. What is she saying about tomatoes?",
+					[
+						"They cost a fortune",
+						"The bank sells them",
+						"They are free",
+						"She owes the seller"
+					],
+					0,
+					"It “needs a loan from the bank”."
+				],
+				[
+					"Why can’t they call anyone?",
+					[
+						"There is no signal",
+						"The battery is flat",
+						"The phone is broken",
+						"They have no number"
+					],
+					0,
+					"هان فش إرسال."
+				]
+			],
+			"match": [
+				"mayy",
+				"hatab",
+				"shahan",
+				"irsal",
+				"tabakh",
+				"nukte",
+				"zihiq",
+				"bandora"
+			],
+			"cloze": [
+				[
+					"بنطبخ عال____، ما في غاز.",
+					"We cook on firewood, there’s no gas.",
+					[
+						"حطب",
+						"سقف",
+						"حساب"
+					],
+					0
+				],
+				[
+					"وين بقدر ____ التلفون؟",
+					"Where can I charge the phone?",
+					[
+						"أشحن",
+						"أطبخ",
+						"أزرع"
+					],
+					0
+				],
+				[
+					"اطلع عالسطح، بتلاقي ____.",
+					"Go up on the roof, you’ll find a signal.",
+					[
+						"إرسال",
+						"عزا",
+						"درج"
+					],
+					0
+				],
+				[
+					"____ من العدس.",
+					"I’m fed up with lentils.",
+					[
+						"زهقت",
+						"نجيت",
+						"شحنت"
+					],
+					0
+				],
+				[
+					"احكيلنا ____، زهقنا أخبار.",
+					"Tell us a joke, we’re sick of news.",
+					[
+						"نكتة",
+						"بندورة",
+						"وكالة"
+					],
+					0
+				],
+				[
+					"بدنا ____ زي الناس.",
+					"We want to live like normal people.",
+					[
+						"نعيش",
+						"نهدد",
+						"ننهدم"
+					],
+					0
+				]
+			],
+			"grammar": [
+				{
+					"ar": "قال، قلب، قهوة",
+					"exp": "In the voices of this course ق is the catch in the throat you know from Ramallah and Jerusalem. In Gaza City the most common sound is a hard g, as in “go”: قال and قلب both open with it. Families who came from Jaffa in 1948, and many women, have the Ramallah sound, so one household can have both. Nothing changes in the spelling. In the clips, when a g turns up where you expected nothing, think ق.",
+					"ex": [
+						[
+							"قال لي قلبه بيوجعه.",
+							"He told me his heart hurts."
+						],
+						[
+							"قوم اشرب قهوة قبل ما تروح.",
+							"Come and have coffee before you go."
+						]
+					]
+				},
+				{
+					"ar": "بقدرش، بعرفش، معيش",
+					"exp": "You negate with ما, or with ما…ش. In Gaza, and in many West Bank villages, the ش can do it alone: بقدرش, I can’t; بعرفش, I don’t know; معيش, I haven’t got any on me. The end of the word carries the “not”, so it is easy to miss. Captions miss it too.",
+					"ex": [
+						[
+							"بقدرش أنام من الصوت.",
+							"I can’t sleep because of the noise."
+						],
+						[
+							"معيش مصاري، وبعرفش وين أروح.",
+							"I have no money, and I don’t know where to go."
+						]
+					]
+				}
+			],
+			"cognates": [
+				[
+					"مَيّ",
+					"מַיִם",
+					"true",
+					"Water."
+				],
+				[
+					"ضِحِك",
+					"צָחַק",
+					"true",
+					"Laughed. Arabic ض and Hebrew צ again, the pair you met in أرض and ארץ, though the last letters do not match so neatly. It is also the name Isaac, יצחק."
+				],
+				[
+					"طَبَخ",
+					"טַבָּח",
+					"true",
+					"A cook is טבח in Hebrew and طبّاخ in Arabic, built the same way from the same root."
+				]
+			]
+		},
+		{
+			"title": "Review & free listening",
+			"titleAr": "مراجعة واستماع حر",
+			"weight": "heavy",
+			"canDo": "I can follow eighty seconds of unscripted testimony from Gaza: what happened, where the speaker went, and what they mean to do now.",
+			"intro": "Fifty words, two ways of telling, and a few Gazan habits. After the review comes a woman in al-Bureij camp, filmed on the second day of the January 2025 ceasefire in what was left of her house. Nobody slowed down for you.",
+			"quiz": [
+				[
+					"@qasef",
+					"Play the word. What does it mean?",
+					[
+						"bombing",
+						"rubble",
+						"funeral",
+						"firewood"
+					],
+					0
+				],
+				[
+					"@zannane",
+					"Play the word. What is it?",
+					[
+						"a drone",
+						"a tower",
+						"an ambulance",
+						"a phone signal"
+					],
+					0
+				],
+				[
+					"@ikhla",
+					"Play the word. What does it mean?",
+					[
+						"evacuation",
+						"reconstruction",
+						"explosion",
+						"reception"
+					],
+					0
+				],
+				[
+					"@rukam",
+					"Play the word. What does it mean?",
+					[
+						"rubble",
+						"blood",
+						"stairs",
+						"papers"
+					],
+					0
+				],
+				[
+					"@3ammar",
+					"Play the word. What does it mean?",
+					[
+						"built, rebuilt",
+						"lost",
+						"threatened",
+						"charged"
+					],
+					0
+				],
+				[
+					"@faqad",
+					"Play the word. What does it mean?",
+					[
+						"lost a person",
+						"lost money",
+						"found",
+						"got fed up"
+					],
+					0
+				],
+				[
+					"@sabr",
+					"Play the word. What does it mean?",
+					[
+						"patience, endurance",
+						"condolences",
+						"memories",
+						"destruction"
+					],
+					0
+				],
+				[
+					"@irsal",
+					"Play the word. What is it?",
+					[
+						"a phone signal",
+						"an air strike",
+						"a hospital",
+						"a joke"
+					],
+					0
+				]
+			],
+			"match": [
+				"sarukh",
+				"khaf",
+				"haddad",
+				"burj",
+				"saqef",
+				"rah",
+				"mustashfa",
+				"hatab"
+			],
+			"cloze": [
+				[
+					"من الفجر القصف ما ____.",
+					"The bombing hasn’t stopped since dawn.",
+					[
+						"وقف",
+						"طبخ",
+						"نجي"
+					],
+					0
+				],
+				[
+					"ما ____ ناخد إشي.",
+					"We had no time to take anything.",
+					[
+						"لحقنا",
+						"نجينا",
+						"ضحكنا"
+					],
+					0
+				],
+				[
+					"بنى البيت ____ حجر.",
+					"He built the house stone by stone.",
+					[
+						"حجر",
+						"درج",
+						"برج"
+					],
+					0
+				],
+				[
+					"في ناس راحت، الله ____.",
+					"There are people who are gone, God have mercy on them.",
+					[
+						"يرحمهم",
+						"يرحمه",
+						"يرحمك"
+					],
+					0
+				],
+				[
+					"____ أنام من الصوت.",
+					"I can’t sleep because of the noise.",
+					[
+						"بقدرش",
+						"بضحك",
+						"بطبخ"
+					],
+					0
+				],
+				[
+					"خسرنا البيت، بس ما خسرنا ____.",
+					"We lost the house, but we didn’t lose each other.",
+					[
+						"بعض",
+						"فوق",
+						"كمان"
+					],
+					0
+				]
+			]
+		}
+	]
+}

@@ -45,8 +45,8 @@ Five arcs, 20 units, ~6 lessons each. At 15–20 min/day ≈ 2 weeks/unit → **
 | Arc | Name | Units | Mission |
 |---|---|---|---|
 | 1 | **الشارع** · The Street | 1–4 | Consolidate A2 into *fast* comprehension: small talk at native speed, getting around, market, work & family. |
-| 2 | **الأخبار** · The News | 5–9 | Enter the news register: "what happened today?", West Bank realities, Jerusalem, the vocabulary of occupation. |
-| 3 | **غزة** · Gaza | 10–13 | War, displacement, hunger, ceasefire discourse; survivor testimony register; Gazan dialect notes. |
+| 2 | **الأخبار** · The News | 5–10 | Enter the news register: "what happened today?", West Bank realities, the war in Gaza (Unit 7), Jerusalem, the vocabulary of occupation. |
+| 3 | **غزة** · Gaza | 11–13 | Displacement, hunger, ceasefire discourse; survivor testimony register; Gazan dialect notes. |
 | 4 | **السياسة** · Politics | 14–17 | Factions, the PA, prisoners, protests and chants, negotiations discourse. |
 | 5 | **أصوات** · Voices | 18–20 | Wean off scaffolds: full interviews and podcasts, strategies for unscripted speech. Exit exam: a 10-minute unscaffolded interview, understood. |
 
@@ -87,7 +87,7 @@ Changed 2026-12: a chatbot partner was a non-goal because generated speech could
 
 - **Storage:** one JSON file per unit (`src/lib/content/unit-XX.json`), schema in `src/lib/types.ts`. Content is data, the player is code — adding Unit 7 means writing JSON, no new components.
 - **Item anatomy (vocab):** Arabic (vowelized + plain), English, Hebrew gloss, root, part of speech, register tag (`street` / `news` / `shared-MSA`), cognate note (`true|shifted|false-friend` + one-liner), example sentence (ar/en), audio ref.
-- **Dialect standard:** urban Palestinian koine (Jerusalem/Ramallah) as the default; Gazan variants noted in Arc 3 where they matter (e.g., pronunciation of ق). Orthography follows common Palestinian written-dialect conventions (شو، هلّق، بدّي، مش).
+- **Dialect standard:** urban Palestinian koine (Jerusalem/Ramallah) as the default; Gazan variants noted from Unit 7 where they matter (e.g., pronunciation of ق). Orthography follows common Palestinian written-dialect conventions (شو، هلّق، بدّي، مش).
 - **Authenticity QA:** every authored dialogue gets checked against at least one reference (Madrasa dictionary, Living Arabic, Curras corpus — MADAR consult-only, its license forbids shipping content) before it ships; anything unverifiable gets rewritten around verified language. A `sources` field on each lesson records what it was checked against.
 - **Authoring pipeline:** author JSON → run `scripts/tts.mjs` (or link real audio) → `npm run build`. Images per unit via the imagen pipeline (editorial illustration style, no text in images).
 

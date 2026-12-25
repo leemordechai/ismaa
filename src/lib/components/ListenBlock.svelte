@@ -1,9 +1,8 @@
 <script lang="ts">
 	import type { DialogueLine, QuizQuestion } from '../types.ts';
-	import { inClaude } from '../claude.svelte.ts';
-	import Icon from './Icon.svelte';
 	import ListenFirst from './ListenFirst.svelte';
 	import QuizBlock from './QuizBlock.svelte';
+	import YouTubeClip from './YouTubeClip.svelte';
 
 	let {
 		brief,
@@ -37,20 +36,7 @@
 
 <div class="mt-5">
 	{#if youtubeId}
-		{#if !inClaude}
-			<div class="card mb-3 aspect-video overflow-hidden">
-				<iframe
-					class="h-full w-full"
-					src="https://www.youtube-nocookie.com/embed/{youtubeId}"
-					title="Listening clip"
-					allow="encrypted-media; picture-in-picture; fullscreen"
-				></iframe>
-			</div>
-		{/if}
-		<a class="btn w-full" href="https://www.youtube.com/watch?v={youtubeId}" target="_blank" rel="noreferrer">
-			<Icon name="youtube-logo" size={24} />{inClaude ? 'Watch the clip on YouTube' : 'Open on YouTube'}
-		</a>
-		<p class="text-ink-faint mt-2 text-sm">Real, unscripted speech. If it runs away from you, set YouTube's speed to 0.75.</p>
+		<YouTubeClip {youtubeId} />
 	{:else}
 		<ListenFirst {audio} lines={transcript} />
 	{/if}

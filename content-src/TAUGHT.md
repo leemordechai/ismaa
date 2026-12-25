@@ -176,17 +176,50 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 
 ### U6 L6 — مراجعة واستماع حر · Review & free listening
 
+## Unit 7 — الحرب · The war
+
+### U7 L1 — بلشت الحرب · The war begins
+- **Vocab:** حرب (war) · قصف (bombing, shelling) · غارة (air strike) · صاروخ (missile, rocket) · طيارة (plane) · زنانة (drone (literally “the buzzer”)) · انفجار (explosion) · خاف (was afraid) · هدي (calmed down, went quiet) · ضرب (hit, struck)
+- **Grammar:** هان، إيش، فش، هلقيت · من الفجر ما وقف
+- **Cognates:** حرب ↔ חֶרֶב (shifted) · ليل ↔ לַיְלָה (true)
+
+### U7 L2 — اطلعوا من الدار · Everybody out
+- **Vocab:** دار (house, home) · إخلاء (evacuation) · اتصل (called, phoned) · هدد (threatened) · دقيقة (minute) · شنطة (bag, suitcase) · أوراق (papers, documents) · درج (stairs) · برج (tower, high-rise) · نجي (survived, got out alive)
+- **Grammar:** اطلعوا، انزلوا، اتركوا، خدوا · ما لحقت ألبس
+- **Cognates:** دار ↔ דִּירָה (true) · دقيقة ↔ דַּקָּה (true) · أوراق ↔ יָרוֹק (shifted) · درج ↔ מַדְרֵגָה (true)
+
+### U7 L3 — البيت راح · The house is gone
+- **Vocab:** دمار (destruction) · ركام (rubble) · انهدم (collapsed, was demolished) · عمر (built, rebuilt) · حجر (stone) · سقف (ceiling, roof) · ذكريات (memories) · خسر (lost) · راح (went; is gone) · زعلان (sad, upset)
+- **Grammar:** دُمِّر المنزل / بيتي راح · بنسمع الصوت، بنركض عالدرج
+- **Cognates:** ذكريات ↔ זִכָּרוֹן (true) · بيت ↔ בַּיִת (true)
+
+### U7 L4 — شهيد وجريح · The dead and the wounded
+- **Vocab:** شهيد (martyr; someone killed in the war) · استشهد (was killed (became a شهيد)) · جريح (wounded person) · مستشفى (hospital) · دم (blood) · فقد (lost (a person)) · الله يرحمه (God have mercy on him) · جنازة (funeral) · عزا (condolence gathering, mourning) · صبر (patience, endurance)
+- **Grammar:** الله يرحمه — الله يصبّركم — العوض بسلامتكم · استشهد، انقتل، مات
+- **Cognates:** شهيد ↔ שָׁהִיד (loan) · دم ↔ דָּם (true) · الله يرحمه ↔ רַחֲמִים (true)
+
+### U7 L5 — وبدنا نعيش · We want to live
+- **Vocab:** مي (water) · حطب (firewood) · شحن (charged (a phone)) · إرسال (signal, reception) · طبخ (cooked) · ضحك (laughed) · نكتة (joke) · زهق (got fed up, was bored) · عاش (lived) · بندورة (tomatoes)
+- **Grammar:** قال، قلب، قهوة · بقدرش، بعرفش، معيش
+- **Cognates:** مي ↔ מַיִם (true) · حطب ↔ חָטַב (true) · طبخ ↔ טַבָּח (true) · ضحك ↔ צָחַק (true)
+
+### U7 L6 — مراجعة واستماع حر · Review & free listening
+
 ## Flat word index (alphabetical by Arabic)
 
+- اتصل — called, phoned — U7 L2
 - اتفاق — agreement, accord — U6 L3
 - اجرة — fare — U3 L1
 - احتلال — occupation — U6 L1
 - احدعش — eleven — U2 L4
 - إخطار — (military/demolition) notice — U6 L5
+- إخلاء — evacuation — U7 L2
 - اخوة — siblings, brothers — U2 L1
 - إدارة — administration — U6 L3
+- إرسال — signal, reception — U7 L5
 - أرض — land; ground — U6 L1
 - اريحا — Jericho — U3 L4
+- استشهد — was killed (became a شهيد) — U7 L4
 - استنى — waited; wait! — U3 L3
 - إسعاف — ambulance — U5 L1
 - إشاعة — rumor — U1 L2
@@ -214,14 +247,19 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - العامية — colloquial Arabic, the dialect — U5 L2
 - الفصحى — Modern Standard Arabic — U5 L2
 - القدس — Jerusalem — U3 L4
+- الله يرحمه — God have mercy on him — U7 L4
 - الله يستر — God protect us (worry about what's coming) — U1 L3
 - أمني — security- (adj) — U6 L3
 - ان شاء الله — hopefully, God willing — U1 L3
 - انتشر — spread (news, fire, rumor) — U5 L1
+- انفجار — explosion — U7 L1
+- انهدم — collapsed, was demolished — U7 L3
 - أهلا وسهلا — welcome — U4 L3
+- أوراق — papers, documents — U7 L2
 - بؤرة — outpost — U6 L5
 - بث مباشر — live broadcast — U5 L2
 - بحكوا — they say, word is — U1 L5
+- برج — tower, high-rise — U7 L2
 - بضاعة — goods, stock — U4 L2
 - بطال — bad, no good; idle — U2 L2
 - بعيد — far — U3 L2
@@ -229,6 +267,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - بكير — early — U1 L4
 - بلد — town; downtown — U1 L4
 - بلش — started — U2 L3
+- بندورة — tomatoes — U7 L5
 - بنزين — petrol, gas — U3 L5
 - بنى — built — U6 L1
 - بوابة — gate — U6 L2
@@ -256,7 +295,9 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - جدار — the Wall; wall — U6 L1
 - جدد — renewed — U6 L2
 - جرافة — bulldozer — U6 L1
+- جريح — wounded person — U7 L4
 - جريدة — newspaper — U1 L2
+- جنازة — funeral — U7 L4
 - جنب — next to — U1 L4
 - جندي — soldier — U3 L3
 - جوز — husband — U2 L1
@@ -266,35 +307,47 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - حارة — neighborhood, quarter — U1 L4
 - حامض — sour — U4 L5
 - حبة — a piece, one (of produce) — U4 L1
+- حجر — stone — U7 L3
 - حدث — event — U5 L5
+- حرب — war — U7 L1
 - حريق — fire (a blaze, the event) — U5 L1
 - حساب — bill; account, tab — U4 L2
 - حسب — according to — U1 L5
+- حطب — firewood — U7 L5
 - حق — price; right, due — U4 L2
 - حكى — spoke, told — U1 L1
 - حلو — sweet; nice, pretty — U4 L5
 - حمص — hummus; chickpeas — U4 L4
 - حملة — campaign, wave (of arrests) — U6 L4
 - حيفا — Haifa — U3 L4
+- خاف — was afraid — U7 L1
 - خال — uncle (mother's side) — U2 L1
 - خبر — a piece of news — U1 L1
 - خبر — told, informed — U2 L5
 - خبرية — a story, a tidbit — U1 L5
 - خبز — bread — U4 L4
 - خسائر — losses, damage — U5 L1
+- خسر — lost — U7 L3
 - خضرة — vegetables, greens — U4 L1
 - خط — line, route — U3 L5
 - خطة — plan — U6 L5
 - خلص — finished — U2 L3
 - خمسطعش — fifteen — U2 L4
 - خمسين — fifty — U2 L4
+- دار — house, home — U7 L2
+- درج — stairs — U7 L2
 - دغري — straight ahead — U3 L2
+- دقيقة — minute — U7 L2
+- دم — blood — U7 L4
+- دمار — destruction — U7 L3
 - دوار — roundabout — U1 L4
 - دوام — work hours, shift — U2 L2
 - دورية — patrol — U6 L4
 - دونم — dunam (≈ 1000 m²) — U6 L5
 - دير بالك — take care; watch out — U2 L5
 - دين — debt; credit — U4 L2
+- ذكريات — memories — U7 L3
+- راح — went; is gone — U7 L3
 - راكب — passenger — U3 L1
 - ربع — quarter — U2 L4
 - رجع — returned, came back — U2 L3
@@ -302,6 +355,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - رخيص — cheap — U4 L1
 - رسمي — official (adj) — U5 L4
 - رفض — refused, rejected — U6 L2
+- ركام — rubble — U7 L3
 - ركض — ran — U5 L3
 - ريحة — smell, scent — U4 L5
 - زار — visited — U2 L5
@@ -309,6 +363,9 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - زبون — customer — U4 L1
 - زرع — planted, sowed — U6 L5
 - زعتر — za'atar — U4 L4
+- زعلان — sad, upset — U7 L3
+- زنانة — drone (literally “the buzzer”) — U7 L1
+- زهق — got fed up, was bored — U7 L5
 - زيت — oil (olive, by default) — U4 L4
 - زيتون — olives — U4 L4
 - ساحة — square, plaza — U1 L4
@@ -318,6 +375,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - سبب — cause, reason — U5 L4
 - سجن — prison — U6 L4
 - سرفيس — serveece (shared taxi) — U3 L1
+- سقف — ceiling, roof — U7 L3
 - سكر — sugar — U4 L3
 - سلطة — authority; the PA — U6 L3
 - سمع — heard — U1 L1
@@ -329,11 +387,16 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - شاهد عيان — eyewitness — U5 L3
 - شاي — tea — U4 L3
 - شبعان — full, sated — U4 L5
+- شحن — charged (a phone) — U7 L5
 - شغل — work, job — U2 L2
 - شكله — it seems, looks like — U1 L5
 - شمال — left; north — U3 L2
+- شنطة — bag, suitcase — U7 L2
+- شهيد — martyr; someone killed in the war — U7 L4
 - شوي — a little; (قبل شوي) a little while ago — U1 L4
 - صار — happened; became — U1 L1
+- صاروخ — missile, rocket — U7 L1
+- صبر — patience, endurance — U7 L4
 - صحتين — bon appétit — U4 L3
 - صحح — corrected — U5 L5
 - صحفي — journalist — U1 L2
@@ -344,32 +407,40 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - صرف — spent (money) — U2 L5
 - صوت — sound; voice — U5 L3
 - ضايع — lost — U3 L2
+- ضحك — laughed — U7 L5
 - ضخم — exaggerated, blew up — U5 L5
+- ضرب — hit, struck — U7 L1
 - ضيافة — hospitality — U4 L5
 - ضيف — guest — U4 L3
 - طابور — queue, line — U3 L3
 - طازة — fresh — U4 L1
+- طبخ — cooked — U7 L5
 - طبعا — of course — U1 L3
 - طريق — road, way — U3 L1
 - طعم — taste, flavor — U4 L5
 - طفى — put out (fire); turned off — U5 L3
 - طلب — application; request — U6 L2
 - طلع — turned out; came out, went up — U5 L5
+- طيارة — plane — U7 L1
 - ع مهلك — take it slow, easy does it — U3 L5
 - عاجل — urgent; breaking (news) — U5 L1
+- عاش — lived — U7 L5
 - عاطل عن الشغل — unemployed — U2 L2
 - عامل — worker, laborer — U6 L2
 - عجقة — traffic jam, crush — U3 L5
+- عزا — condolence gathering, mourning — U7 L4
 - عزم — invited — U4 L3
 - عزومة — dinner invitation, a hosted meal — U2 L3
 - عسكري — military (adj) — U6 L1
 - عشرين — twenty — U2 L4
 - عم — uncle (father's side) — U2 L1
 - عمر — age — U2 L4
+- عمر — built, rebuilt — U7 L3
 - عنجد — really, seriously — U1 L1
 - عند — to have; at someone's place — U2 L5
 - عنوان — headline; address — U5 L5
 - عين — eye; (water) spring — U5 L3
+- غارة — air strike — U7 L1
 - غالي — expensive — U4 L1
 - غزة — Gaza — U3 L4
 - غطى — covered (a story) — U5 L5
@@ -378,6 +449,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - فجر — dawn — U6 L2
 - فراطة — small change — U4 L2
 - فزع — rushed to help; panicked — U5 L3
+- فقد — lost (a person) — U7 L4
 - فلاح — farmer, fellah — U6 L5
 - فواكه — fruit — U4 L1
 - قال — said — U1 L5
@@ -387,6 +459,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - قرايب — relatives — U2 L1
 - قريب — near, close — U3 L2
 - قرية — village — U6 L3
+- قصف — bombing, shelling — U7 L1
 - قناة — channel — U1 L2
 - قهوة — coffee — U4 L3
 - كذب — lies, lying — U1 L2
@@ -414,6 +487,7 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - مرق — passed (through) — U3 L3
 - مزبوط — right, exact — U1 L5
 - مسؤول — official (person); responsible — U5 L4
+- مستشفى — hospital — U7 L4
 - مستعجل — in a hurry — U3 L5
 - مستوطن — settler — U6 L1
 - مستوطنة — settlement — U6 L1
@@ -444,17 +518,22 @@ Purpose: check before authoring that a word / grammar point / cognate is new (or
 - مهندس — engineer — U2 L2
 - موظف — employee, clerk — U2 L2
 - موقع — website; location — U1 L2
+- مي — water — U7 L5
 - مية — hundred — U2 L4
 - ميزان — scale — U4 L2
 - نابلس — Nablus — U3 L4
 - نار — fire, flame — U5 L1
 - ناطق — spokesman — U5 L4
 - نام — slept; went to bed — U2 L3
+- نجي — survived, got out alive — U7 L2
 - نزل — let (someone) off, drop off — U3 L1
 - نشرة — news bulletin — U5 L2
 - نص — half — U2 L4
 - نفى — denied — U5 L4
 - نقي — pick, choose (for yourself) — U4 L2
+- نكتة — joke — U7 L5
+- هدد — threatened — U7 L2
+- هدي — calmed down, went quiet — U7 L1
 - هلّق — now — U1 L4
 - هوية — ID card — U3 L3
 - هيك — like this, so — U1 L1

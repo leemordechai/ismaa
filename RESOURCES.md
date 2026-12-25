@@ -24,7 +24,7 @@ Everything below was live-verified by research agents on this date unless marked
 
 | Source | URL | Dialect/register | A2-B1 fit | Integration |
 |---|---|---|---|---|
-| **The Ask Project** | https://www.youtube.com/@coreygs | West Bank street answers, English subs | **Best graded source**: one question, many short self-contained answers | Timestamped iframe embeds |
+| **The Ask Project** | https://www.youtube.com/@CoreyGilShusterAskProject | West Bank street answers, English subs | **Best graded source**: one question, many short self-contained answers | Timestamped iframe embeds |
 | **Wattan News (وطن)** | https://www.youtube.com/@WattanNews | Ramallah vox-pops, news packages | B1 | Embeds |
 | **Khabar Press (وكالة خبر)** | https://www.youtube.com/@khbrpress1 | **Gaza-dialect** street interviews | B1 — Arc 3 source | Embeds |
 | **Quds News Network** | https://www.youtube.com/@QudsNPS | News clips, dialect interviewees | B1+ | Embeds |
@@ -36,7 +36,16 @@ Everything below was live-verified by research agents on this date unless marked
 
 ## Audio generation
 
-> **2026-12-24: the key has no free tier any more** (`HTTP 402, prepayment credits are depleted`). Everything below about free quota is history. New recordings cost money: ask the owner first. The Unit 6 backlog is counted by `node scripts/pending-audio.mjs`.
+**Current way (since 2026-12-25): لهجتنا, free, on the GPU desktop** (`ssh gpu`, `C:\university\ismaa-tts`)
+
+- **Model:** [oddadmix/lahgtna-omnivoice-v2](https://huggingface.co/oddadmix/lahgtna-omnivoice-v2), a fine-tune of [OmniVoice](https://huggingface.co/k2-fsa/OmniVoice) for spoken Arabic dialects, Palestinian among them; language tag `apc`; reads vowel marks. The base model's weights are **CC BY-NC**: non-commercial use, with credit. The dialect model's page names no licence of its own.
+- **Voices:** it continues the course's four synthetic voices from one clean line of each. Never give it a real person's voice.
+- **Quality control:** several takes of each clip; Whisper large-v3 and a phoneme model listen to all of them, and the best is kept. That checks the words and catches odd vowels. It does not replace a native ear.
+- **Not used:** Habibi-TTS (dialect model on F5-TTS, non-commercial), a fallback if this one disappoints.
+
+### Before that: Gemini (Units 1–5)
+
+> The key has had no free tier since 2026-12-24 (`HTTP 402, prepayment credits are depleted`). What follows about free quota is history.
 
 - **Key:** `GEMINI_API_KEY` env var (user-level). Send as `x-goog-api-key` header. Never in URLs, never committed.
 - **Script:** `scripts/tts.mjs` (zero-dep Node, single + `--jobs` batch mode, retry on 429/5xx, writes RIFF/WAV from 24kHz 16-bit PCM). Sample definitions: `scripts/tts-samples.json`.

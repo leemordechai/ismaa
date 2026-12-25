@@ -1,0 +1,2779 @@
+{
+	"id": "unit-07",
+	"n": 7,
+	"arc": 2,
+	"title": "The war",
+	"titleAr": "الحرب",
+	"mission": "The words people in Gaza use for the war, and the way they tell it. News Arabic counts strikes; testimony says أنا and إحنا and slips into the present tense. You learn both, with a few of the forms you will hear in Gaza and not in Ramallah. The first four lessons are heavy, and so is the last clip. The fifth is about water, lentils and a joke, because the people telling these stories also cook and laugh.",
+	"cover": "img/covers/unit-07.png",
+	"registerMix": {
+		"street": 60,
+		"news": 15,
+		"shared": 25
+	},
+	"sources": [
+		"Testimony forms and Gazan forms (هان، هلقيت، فش، بقدرش) follow the real clips in this unit: Khabar Press and The Ask Project, played from YouTube, never copied",
+		"ق in Gaza: William Cotter, '(q) as a sociolinguistic variable in the Arabic of Gaza City' (Perspectives on Arabic Linguistics, 2016)",
+		"زنانة: Al Jazeera Arabic, 18 May 2021",
+		"Dialogues and monologues were written for this course; the people in them are invented",
+		"Forms to be cross-checked against Madrasa dictionary and Living Arabic Project; native-speaker review pending"
+	],
+	"lessons": [
+		{
+			"n": 1,
+			"title": "The war begins",
+			"titleAr": "بلشت الحرب",
+			"canDo": "I can follow a phone call with someone under bombing: what was hit, how close, and how they are.",
+			"status": "ready",
+			"blocks": [
+				{
+					"type": "intro",
+					"body": "This unit moves to Gaza, and comes early because it is what you came to understand. Start with a phone call from Ramallah to Gaza. The words of the bulletin are here (قصف، غارة، انفجار), and so is the name people in Gaza use for the drone, الزنانة, for its buzz."
+				},
+				{
+					"type": "vocab",
+					"title": "New words",
+					"items": [
+						{
+							"id": "u7-harb",
+							"ar": "حَرْب",
+							"arPlain": "حرب",
+							"en": "war",
+							"he": "מלחמה",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "الحرب غيّرت كل إشي.",
+								"en": "The war changed everything."
+							},
+							"audio": "audio/tts/u7/u7-harb.wav",
+							"audioEx": "audio/tts/u7/u7-harb-ex.wav",
+							"root": "ح ر ب",
+							"note": "Feminine, though it has no ة: الحرب بلشت, الحرب خلصت.",
+							"cognate": {
+								"kind": "shifted",
+								"he": "חֶרֶב",
+								"note": "Some dictionaries set حرب, war, beside Hebrew חרב, sword. The closer match in meaning is حربة, a spearhead or bayonet."
+							}
+						},
+						{
+							"id": "u7-qasef",
+							"ar": "قَصِف",
+							"arPlain": "قصف",
+							"en": "bombing, shelling",
+							"he": "הפצצה, הפגזה",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "القصف ما وقف طول الليل.",
+								"en": "The bombing didn’t stop all night."
+							},
+							"audio": "audio/tts/u7/u7-qasef.wav",
+							"audioEx": "audio/tts/u7/u7-qasef-ex.wav",
+							"root": "ق ص ف",
+							"note": "The verb is قصف: قصفوا البيت, they bombed the house. “It got bombed” is انقصف, the انفعل you know from انعتقل."
+						},
+						{
+							"id": "u7-ghara",
+							"ar": "غارَة",
+							"arPlain": "غارة",
+							"en": "air strike",
+							"he": "תקיפה אווירית",
+							"pos": "noun",
+							"register": "news",
+							"example": {
+								"ar": "صار في غارة قريبة من المستشفى.",
+								"en": "There was an air strike near the hospital."
+							},
+							"audio": "audio/tts/u7/u7-ghara.wav",
+							"audioEx": "audio/tts/u7/u7-ghara-ex.wav",
+							"note": "Plural غارات. A bulletin word that everyone now uses."
+						},
+						{
+							"id": "u7-sarukh",
+							"ar": "صاروخ",
+							"arPlain": "صاروخ",
+							"en": "missile, rocket",
+							"he": "טיל, רקטה",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "نزل صاروخ عالبناية اللي قبالنا.",
+								"en": "A missile hit the building opposite us."
+							},
+							"audio": "audio/tts/u7/u7-sarukh.wav",
+							"audioEx": "audio/tts/u7/u7-sarukh-ex.wav",
+							"root": "ص ر خ",
+							"note": "Plural صواريخ. Missiles “come down”: نزل الصاروخ. The letters are those of صرخ, screamed."
+						},
+						{
+							"id": "u7-tayyara",
+							"ar": "طَيّارَة",
+							"arPlain": "طيارة",
+							"en": "plane",
+							"he": "מטוס",
+							"pos": "noun",
+							"register": "street",
+							"example": {
+								"ar": "سمعنا طيارة فوق الدار.",
+								"en": "We heard a plane above the house."
+							},
+							"audio": "audio/tts/u7/u7-tayyara.wav",
+							"audioEx": "audio/tts/u7/u7-tayyara-ex.wav",
+							"root": "ط ي ر",
+							"note": "News Arabic says طائرة."
+						},
+						{
+							"id": "u7-zannane",
+							"ar": "زَنّانِة",
+							"arPlain": "زنانة",
+							"en": "drone (literally “the buzzer”)",
+							"he": "מל״ט, כטב״ם",
+							"pos": "noun",
+							"register": "street",
+							"example": {
+								"ar": "الزنانة فوق راسنا ليل نهار.",
+								"en": "The drone is over our heads day and night."
+							},
+							"audio": "audio/tts/u7/u7-zannane.wav",
+							"audioEx": "audio/tts/u7/u7-zannane-ex.wav",
+							"root": "ز ن ن",
+							"note": "The name used in Gaza, from زنّ, to buzz. News Arabic says طائرة مسيّرة."
+						},
+						{
+							"id": "u7-infijar",
+							"ar": "اِنْفِجار",
+							"arPlain": "انفجار",
+							"en": "explosion",
+							"he": "פיצוץ",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "صحينا على صوت انفجار.",
+								"en": "We woke to the sound of an explosion."
+							},
+							"audio": "audio/tts/u7/u7-infijar.wav",
+							"audioEx": "audio/tts/u7/u7-infijar-ex.wav",
+							"root": "ف ج ر",
+							"note": "The same letters as فجر, dawn: both are a bursting open."
+						},
+						{
+							"id": "u7-khaf",
+							"ar": "خاف",
+							"arPlain": "خاف",
+							"en": "was afraid",
+							"he": "פחד",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "البنت خافت من الصوت.",
+								"en": "The girl was frightened by the noise."
+							},
+							"audio": "audio/tts/u7/u7-khaf.wav",
+							"audioEx": "audio/tts/u7/u7-khaf-ex.wav",
+							"root": "خ و ف",
+							"note": "بخاف من = I’m afraid of. ما تخاف = don’t be afraid."
+						},
+						{
+							"id": "u7-hidi",
+							"ar": "هِدي",
+							"arPlain": "هدي",
+							"en": "calmed down, went quiet",
+							"he": "נרגע, שקט",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "هدي الوضع شوي الصبح.",
+								"en": "Things calmed down a little in the morning."
+							},
+							"audio": "audio/tts/u7/u7-hidi.wav",
+							"audioEx": "audio/tts/u7/u7-hidi-ex.wav",
+							"note": "بس يهدى الوضع: once things calm down."
+						},
+						{
+							"id": "u7-darab",
+							"ar": "ضَرَب",
+							"arPlain": "ضرب",
+							"en": "hit, struck",
+							"he": "הכה, פגע",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "ضربوا بناية بآخر الشارع.",
+								"en": "They hit a building at the end of the street."
+							},
+							"audio": "audio/tts/u7/u7-darab.wav",
+							"audioEx": "audio/tts/u7/u7-darab-ex.wav",
+							"root": "ض ر ب",
+							"note": "Everyday speech prefers it to قصف: ضربوا الدار, with no need to say who."
+						}
+					]
+				},
+				{
+					"type": "dialogue",
+					"title": "A call to Gaza",
+					"titleAr": "تلفون على غزة",
+					"situation": "Samar, in Ramallah, finally gets through to her cousin Yousef in Gaza City. Yousef says فش and هلقيت where Samar would say ما في and هلّق.",
+					"audio": "audio/tts/u7/d1.wav",
+					"ttsVoices": {
+						"سمر": {
+							"label": "Samar",
+							"voice": "Sulafat"
+						},
+						"يوسف": {
+							"label": "Yousef",
+							"voice": "Algieba"
+						}
+					},
+					"lines": [
+						{
+							"speaker": "سمر",
+							"ar": "ألو، يوسف؟ الحمد لله رديت! شو الوضع عندكم؟",
+							"en": "Hello, Yousef? Thank God you answered! What’s the situation where you are?",
+							"audio": "audio/tts/u7/d1-l01.wav"
+						},
+						{
+							"speaker": "يوسف",
+							"ar": "الوضع صعب. القصف من الفجر ما وقف.",
+							"en": "It’s bad. The bombing hasn’t stopped since dawn.",
+							"audio": "audio/tts/u7/d1-l02.wav"
+						},
+						{
+							"speaker": "سمر",
+							"ar": "سمعنا بالأخبار عن غارات على وسط البلد. إنتو قريبين؟",
+							"en": "We heard on the news about air strikes on the centre of town. Are you close?",
+							"audio": "audio/tts/u7/d1-l03.wav"
+						},
+						{
+							"speaker": "يوسف",
+							"ar": "قريبين كتير. قبل شوي ضربوا بناية بآخر الشارع.",
+							"en": "Very close. A little while ago they hit a building at the end of the street.",
+							"audio": "audio/tts/u7/d1-l04.wav"
+						},
+						{
+							"speaker": "سمر",
+							"ar": "الله يستر! وكيف الولاد؟",
+							"en": "God protect you! And how are the children?",
+							"audio": "audio/tts/u7/d1-l05.wav"
+						},
+						{
+							"speaker": "يوسف",
+							"ar": "خافوا من صوت الانفجار. هلقيت ناموا.",
+							"en": "They were frightened by the explosion. Now they’ve gone to sleep.",
+							"audio": "audio/tts/u7/d1-l06.wav"
+						},
+						{
+							"speaker": "سمر",
+							"ar": "وشو هالصوت اللي عندك؟",
+							"en": "And what’s that noise I can hear?",
+							"audio": "audio/tts/u7/d1-l07.wav"
+						},
+						{
+							"speaker": "يوسف",
+							"ar": "هاي الزنانة. ليل نهار فوق راسنا.",
+							"en": "That’s the drone. Day and night over our heads.",
+							"audio": "audio/tts/u7/d1-l08.wav"
+						},
+						{
+							"speaker": "سمر",
+							"ar": "دير بالك على حالك وعالولاد. احكي معي كل يوم.",
+							"en": "Look after yourself and the children. Talk to me every day.",
+							"audio": "audio/tts/u7/d1-l09.wav"
+						},
+						{
+							"speaker": "يوسف",
+							"ar": "إن شاء الله. بس فش كهربا نشحن. بس يهدى الوضع بحكي معك.",
+							"en": "God willing. But there’s no electricity to charge the phone. Once things calm down I’ll call you.",
+							"audio": "audio/tts/u7/d1-l10.wav"
+						}
+					]
+				},
+				{
+					"type": "quiz",
+					"title": "Did you catch it?",
+					"questions": [
+						{
+							"prompt": "Since when has the bombing been going on?",
+							"options": [
+								"Since dawn",
+								"Since yesterday",
+								"For a week",
+								"For an hour"
+							],
+							"answer": 0,
+							"why": "من الفجر ما وقف: from dawn, it hasn’t stopped."
+						},
+						{
+							"prompt": "What was hit a little while ago?",
+							"options": [
+								"A building at the end of the street",
+								"Yousef’s house",
+								"The hospital",
+								"The market"
+							],
+							"answer": 0
+						},
+						{
+							"prompt": "How are the children?",
+							"options": [
+								"They were frightened, and are now asleep",
+								"They are at school",
+								"They are hurt",
+								"They are in Ramallah"
+							],
+							"answer": 0,
+							"why": "هلقيت ناموا: now they’ve fallen asleep."
+						},
+						{
+							"prompt": "What is the noise on the line?",
+							"options": [
+								"A drone",
+								"A generator",
+								"The television",
+								"Rain"
+							],
+							"answer": 0
+						},
+						{
+							"prompt": "Why might he not call every day?",
+							"options": [
+								"There is no electricity to charge the phone",
+								"He is too busy",
+								"He has no credit",
+								"He is travelling"
+							],
+							"answer": 0,
+							"why": "فش كهربا نشحن."
+						}
+					]
+				},
+				{
+					"type": "match",
+					"title": "Match",
+					"pairs": [
+						{
+							"ar": "حَرْب",
+							"en": "war",
+							"audio": "audio/tts/u7/u7-harb.wav"
+						},
+						{
+							"ar": "قَصِف",
+							"en": "bombing",
+							"audio": "audio/tts/u7/u7-qasef.wav"
+						},
+						{
+							"ar": "غارَة",
+							"en": "air strike",
+							"audio": "audio/tts/u7/u7-ghara.wav"
+						},
+						{
+							"ar": "صاروخ",
+							"en": "missile",
+							"audio": "audio/tts/u7/u7-sarukh.wav"
+						},
+						{
+							"ar": "زَنّانِة",
+							"en": "drone",
+							"audio": "audio/tts/u7/u7-zannane.wav"
+						},
+						{
+							"ar": "اِنْفِجار",
+							"en": "explosion",
+							"audio": "audio/tts/u7/u7-infijar.wav"
+						},
+						{
+							"ar": "هِدي",
+							"en": "calmed down",
+							"audio": "audio/tts/u7/u7-hidi.wav"
+						},
+						{
+							"ar": "ضَرَب",
+							"en": "hit, struck",
+							"audio": "audio/tts/u7/u7-darab.wav"
+						}
+					]
+				},
+				{
+					"type": "cloze",
+					"title": "Fill the gap",
+					"items": [
+						{
+							"ar": "ال____ ما وقف طول الليل.",
+							"en": "The bombing didn’t stop all night.",
+							"options": [
+								"قصف",
+								"اتفاق",
+								"دوام"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c1-1.wav"
+						},
+						{
+							"ar": "نزل ____ عالبناية اللي قبالنا.",
+							"en": "A missile hit the building opposite us.",
+							"options": [
+								"صاروخ",
+								"ضيف",
+								"طابور"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c1-2.wav"
+						},
+						{
+							"ar": "البنت ____ من الصوت.",
+							"en": "The girl was frightened by the noise.",
+							"options": [
+								"خافت",
+								"هديت",
+								"رجعت"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c1-3.wav"
+						},
+						{
+							"ar": "____ فوق راسنا ليل نهار.",
+							"en": "The drone is over our heads day and night.",
+							"options": [
+								"الزنانة",
+								"الهوية",
+								"الأجرة"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c1-4.wav"
+						},
+						{
+							"ar": "بس ____ الوضع بحكي معك.",
+							"en": "Once things calm down I’ll call you.",
+							"options": [
+								"يهدى",
+								"يطبخ",
+								"ينتشر"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c1-5.wav"
+						},
+						{
+							"ar": "صحينا على صوت ____.",
+							"en": "We woke to the sound of an explosion.",
+							"options": [
+								"انفجار",
+								"معاش",
+								"ميزان"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c1-6.wav"
+						}
+					]
+				},
+				{
+					"type": "grammar",
+					"title": "Pattern",
+					"points": [
+						{
+							"ar": "هان، إيش، فش، هلقيت",
+							"explanation": "These are not a different language, only different habits. Two of them are in Yousef’s lines; the other two are just as common. Where you learned هون، شو، ما في، هلّق, many people in Gaza say هان، إيش، فش (or فيش)، هلقيت. You will meet some of them in the West Bank too, above all in villages. Learn to hear them; you can go on speaking the way you do.",
+							"examples": [
+								{
+									"ar": "هلقيت إحنا هان، وفش كهربا.",
+									"en": "Right now we’re here, and there’s no electricity.",
+									"audio": "audio/tts/u7/g1-1-1.wav"
+								},
+								{
+									"ar": "إيش صار عندكم؟",
+									"en": "What happened where you are?",
+									"audio": "audio/tts/u7/g1-1-2.wav"
+								}
+							]
+						},
+						{
+							"ar": "من الفجر ما وقف",
+							"explanation": "From a point in time until now, and still not: من + time + ما + past. من مبارح ما نمت, I haven’t slept since yesterday. English needs “since” and “haven’t”; Arabic simply says “from yesterday, I didn’t sleep”.",
+							"examples": [
+								{
+									"ar": "من مبارح ما نمت.",
+									"en": "I haven’t slept since yesterday.",
+									"audio": "audio/tts/u7/g1-2-1.wav"
+								},
+								{
+									"ar": "من أول الحرب ما شفت إمي.",
+									"en": "I haven’t seen my mother since the war began.",
+									"audio": "audio/tts/u7/g1-2-2.wav"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "cognates",
+					"title": "Hebrew bridges",
+					"items": [
+						{
+							"ar": "حَرْب",
+							"he": "חֶרֶב",
+							"kind": "shifted",
+							"story": "War in Arabic, sword in Hebrew, on the same three consonants. Some dictionaries set them side by side; the closer match in meaning is حربة, a spearhead or bayonet."
+						},
+						{
+							"ar": "ليل",
+							"he": "לַיְלָה",
+							"kind": "true",
+							"story": "Night. ليل نهار, “night, day”, is how Yousef says “all the time”."
+						}
+					]
+				}
+			],
+			"weight": "heavy"
+		},
+		{
+			"n": 2,
+			"title": "Everybody out",
+			"titleAr": "اطلعوا من الدار",
+			"canDo": "I can follow someone telling how they had minutes to leave their home.",
+			"status": "ready",
+			"blocks": [
+				{
+					"type": "intro",
+					"body": "A phone rings: the Israeli army is going to bomb the building, and a family has five minutes. Stories like this one have been told since long before October 2023; the real clip at the end of the lesson is from May of that year. Umm Yousef is invented, her story is not unusual. Listen for the orders first: اطلعوا، انزلوا، اتركوا."
+				},
+				{
+					"type": "vocab",
+					"title": "New words",
+					"items": [
+						{
+							"id": "u7-dar",
+							"ar": "دار",
+							"arPlain": "دار",
+							"en": "house, home",
+							"he": "בית",
+							"pos": "noun",
+							"register": "street",
+							"example": {
+								"ar": "رجعنا عالدار قبل المغرب.",
+								"en": "We got home before sunset."
+							},
+							"audio": "audio/tts/u7/u7-dar.wav",
+							"audioEx": "audio/tts/u7/u7-dar-ex.wav",
+							"root": "د و ر",
+							"note": "بيت and دار both mean home. In Gaza and in villages دار is the everyday word; it is also a family: دار أبو يوسف. Plural دور.",
+							"cognate": {
+								"kind": "true",
+								"he": "דִּירָה",
+								"note": "The Semitic root d-w-r, to dwell. Hebrew dira narrowed to an apartment."
+							}
+						},
+						{
+							"id": "u7-ikhla",
+							"ar": "إِخْلاء",
+							"arPlain": "إخلاء",
+							"en": "evacuation",
+							"he": "פינוי",
+							"pos": "noun",
+							"register": "news",
+							"example": {
+								"ar": "وصل أمر إخلاء للمنطقة كلها.",
+								"en": "An evacuation order came for the whole area."
+							},
+							"audio": "audio/tts/u7/u7-ikhla.wav",
+							"audioEx": "audio/tts/u7/u7-ikhla-ex.wav",
+							"root": "خ ل و",
+							"note": "The verb is أخلى. Officials say أمر إخلاء; people say قالوا لنا نطلع, they told us to leave."
+						},
+						{
+							"id": "u7-ittasal",
+							"ar": "اِتَّصَل",
+							"arPlain": "اتصل",
+							"en": "called, phoned",
+							"he": "התקשר",
+							"pos": "verb",
+							"register": "shared",
+							"example": {
+								"ar": "اتصل فيي رقم غريب.",
+								"en": "An unknown number called me."
+							},
+							"audio": "audio/tts/u7/u7-ittasal.wav",
+							"audioEx": "audio/tts/u7/u7-ittasal-ex.wav",
+							"root": "و ص ل",
+							"note": "اتصل في or اتصل على someone."
+						},
+						{
+							"id": "u7-haddad",
+							"ar": "هَدَّد",
+							"arPlain": "هدد",
+							"en": "threatened",
+							"he": "איים",
+							"pos": "verb",
+							"register": "shared",
+							"example": {
+								"ar": "هددوا يقصفوا البرج.",
+								"en": "They threatened to bomb the tower."
+							},
+							"audio": "audio/tts/u7/u7-haddad.wav",
+							"audioEx": "audio/tts/u7/u7-haddad-ex.wav",
+							"root": "ه د د",
+							"note": "The noun is تهديد, a threat."
+						},
+						{
+							"id": "u7-daqiqa",
+							"ar": "دَقيقَة",
+							"arPlain": "دقيقة",
+							"en": "minute",
+							"he": "דקה",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "استنى دقيقة، جاي.",
+								"en": "Wait a minute, I’m coming."
+							},
+							"audio": "audio/tts/u7/u7-daqiqa.wav",
+							"audioEx": "audio/tts/u7/u7-daqiqa-ex.wav",
+							"root": "د ق ق",
+							"note": "Plural دقايق, dual دقيقتين.",
+							"cognate": {
+								"kind": "true",
+								"he": "דַּקָּה",
+								"note": "The root d-q-q means thin, fine: a thin slice of an hour. Hebrew formed its word on the same root."
+							}
+						},
+						{
+							"id": "u7-shanta",
+							"ar": "شَنْطَة",
+							"arPlain": "شنطة",
+							"en": "bag, suitcase",
+							"he": "תיק, מזוודה",
+							"pos": "noun",
+							"register": "street",
+							"example": {
+								"ar": "الشنطة جاهزة ورا الباب.",
+								"en": "The bag is ready behind the door."
+							},
+							"audio": "audio/tts/u7/u7-shanta.wav",
+							"audioEx": "audio/tts/u7/u7-shanta-ex.wav",
+							"note": "From Turkish çanta. In Gaza a packed bag by the door is ordinary."
+						},
+						{
+							"id": "u7-awraq",
+							"ar": "أَوْراق",
+							"arPlain": "أوراق",
+							"en": "papers, documents",
+							"he": "ניירות, מסמכים",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "أهم إشي الأوراق والهويات.",
+								"en": "The most important thing is the papers and the IDs."
+							},
+							"audio": "audio/tts/u7/u7-awraq.wav",
+							"audioEx": "audio/tts/u7/u7-awraq-ex.wav",
+							"root": "و ر ق",
+							"note": "Plural of ورقة, a sheet of paper and also a leaf.",
+							"cognate": {
+								"kind": "shifted",
+								"he": "יָרוֹק",
+								"note": "Arabic ورق is leaves, then paper. Hebrew has י where Arabic has و at the start of a word, and ירוק is the colour of the leaf."
+							}
+						},
+						{
+							"id": "u7-daraj",
+							"ar": "دَرَج",
+							"arPlain": "درج",
+							"en": "stairs",
+							"he": "מדרגות",
+							"pos": "noun",
+							"register": "street",
+							"example": {
+								"ar": "نزلنا عالدرج ركض.",
+								"en": "We ran down the stairs."
+							},
+							"audio": "audio/tts/u7/u7-daraj.wav",
+							"audioEx": "audio/tts/u7/u7-daraj-ex.wav",
+							"root": "د ر ج",
+							"cognate": {
+								"kind": "true",
+								"he": "מַדְרֵגָה",
+								"note": "The same root, d-r-g, a step."
+							}
+						},
+						{
+							"id": "u7-burj",
+							"ar": "بُرْج",
+							"arPlain": "برج",
+							"en": "tower, high-rise",
+							"he": "מגדל, רב קומות",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "ساكنين بالبرج، الطابق السابع.",
+								"en": "We live in the tower, seventh floor."
+							},
+							"audio": "audio/tts/u7/u7-burj.wav",
+							"audioEx": "audio/tts/u7/u7-burj-ex.wav",
+							"note": "In Gaza City the tall apartment blocks are known by name as أبراج."
+						},
+						{
+							"id": "u7-niji",
+							"ar": "نِجي",
+							"arPlain": "نجي",
+							"en": "survived, got out alive",
+							"he": "ניצל",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "نجينا كلنا، الحمد لله.",
+								"en": "We all got out alive, thank God."
+							},
+							"audio": "audio/tts/u7/u7-niji.wav",
+							"audioEx": "audio/tts/u7/u7-niji-ex.wav",
+							"root": "ن ج و",
+							"note": "A survivor is ناجي, plural ناجين."
+						}
+					]
+				},
+				{
+					"type": "listen",
+					"title": "Five minutes",
+					"titleAr": "معكم خمس دقايق",
+					"brief": "Umm Yousef tells how the family left. She speaks calmly, as people often do about this. Listen once for the order of events and once for what she took with her.",
+					"preQuestions": [
+						"What were they doing when the phone rang?",
+						"What did they take, and who was carried?",
+						"Which verb does she use for the missile: hit, or came down?"
+					],
+					"transcript": [
+						{
+							"speaker": "أم يوسف",
+							"ar": "كنا قاعدين عالغدا، وفجأة رن التلفون.",
+							"en": "We were sitting at lunch, and suddenly the phone rang."
+						},
+						{
+							"speaker": "أم يوسف",
+							"ar": "واحد بحكي عربي: الدار بدها تنقصف. معكم خمس دقايق.",
+							"en": "Someone speaking Arabic: the house is going to be bombed. You have five minutes."
+						},
+						{
+							"speaker": "أم يوسف",
+							"ar": "بالأول ما صدقت. قلت يمكن حدا بيمزح.",
+							"en": "At first I didn’t believe it. I thought maybe someone was joking."
+						},
+						{
+							"speaker": "أم يوسف",
+							"ar": "جوزي صرخ: يلا، اطلعوا! اتركوا كل إشي!",
+							"en": "My husband shouted: come on, get out! Leave everything!"
+						},
+						{
+							"speaker": "أم يوسف",
+							"ar": "أخدت الشنطة اللي فيها الأوراق، ونزلنا عالدرج ركض.",
+							"en": "I took the bag with the papers in it, and we ran down the stairs."
+						},
+						{
+							"speaker": "أم يوسف",
+							"ar": "جارتنا كبيرة وما بتقدر تنزل. ابني حملها ونزل فيها أربع طوابق.",
+							"en": "Our neighbour is old and can’t manage the stairs. My son carried her down four floors."
+						},
+						{
+							"speaker": "أم يوسف",
+							"ar": "وقفنا بآخر الشارع. بعد دقيقتين نزل الصاروخ.",
+							"en": "We stopped at the end of the street. Two minutes later the missile came down."
+						},
+						{
+							"speaker": "أم يوسف",
+							"ar": "البرج كله راح بلحظة. بس إحنا نجينا، الحمد لله.",
+							"en": "The whole tower was gone in a moment. But we got out alive, thank God."
+						}
+					],
+					"questions": [
+						{
+							"prompt": "What were they doing when the phone rang?",
+							"options": [
+								"Eating lunch",
+								"Sleeping",
+								"Watching the news",
+								"Packing"
+							],
+							"answer": 0,
+							"why": "قاعدين عالغدا."
+						},
+						{
+							"prompt": "What did the caller say?",
+							"options": [
+								"They had five minutes",
+								"They had five hours",
+								"The war was over",
+								"To stay indoors"
+							],
+							"answer": 0,
+							"why": "معكم خمس دقايق."
+						},
+						{
+							"prompt": "What did she take?",
+							"options": [
+								"The bag with the papers",
+								"The photographs",
+								"Food and water",
+								"Nothing"
+							],
+							"answer": 0
+						},
+						{
+							"prompt": "Who carried the neighbour?",
+							"options": [
+								"Her son",
+								"Her husband",
+								"The fire brigade",
+								"She walked"
+							],
+							"answer": 0,
+							"why": "ابني حملها ونزل فيها أربع طوابق."
+						},
+						{
+							"prompt": "When did the missile come?",
+							"options": [
+								"Two minutes after they stopped",
+								"While they were on the stairs",
+								"The next morning",
+								"It never came"
+							],
+							"answer": 0,
+							"why": "بعد دقيقتين."
+						}
+					],
+					"audio": "audio/tts/u7/listen2.wav",
+					"ttsVoice": "Sulafat"
+				},
+				{
+					"type": "match",
+					"title": "Match",
+					"pairs": [
+						{
+							"ar": "دار",
+							"en": "house, home",
+							"audio": "audio/tts/u7/u7-dar.wav"
+						},
+						{
+							"ar": "إِخْلاء",
+							"en": "evacuation",
+							"audio": "audio/tts/u7/u7-ikhla.wav"
+						},
+						{
+							"ar": "اِتَّصَل",
+							"en": "phoned",
+							"audio": "audio/tts/u7/u7-ittasal.wav"
+						},
+						{
+							"ar": "هَدَّد",
+							"en": "threatened",
+							"audio": "audio/tts/u7/u7-haddad.wav"
+						},
+						{
+							"ar": "دَقيقَة",
+							"en": "minute",
+							"audio": "audio/tts/u7/u7-daqiqa.wav"
+						},
+						{
+							"ar": "أَوْراق",
+							"en": "papers",
+							"audio": "audio/tts/u7/u7-awraq.wav"
+						},
+						{
+							"ar": "دَرَج",
+							"en": "stairs",
+							"audio": "audio/tts/u7/u7-daraj.wav"
+						},
+						{
+							"ar": "نِجي",
+							"en": "survived",
+							"audio": "audio/tts/u7/u7-niji.wav"
+						}
+					]
+				},
+				{
+					"type": "cloze",
+					"title": "Fill the gap",
+					"items": [
+						{
+							"ar": "وصل أمر ____ للمنطقة كلها.",
+							"en": "An evacuation order came for the whole area.",
+							"options": [
+								"إخلاء",
+								"إفراج",
+								"توسيع"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c2-1.wav"
+						},
+						{
+							"ar": "معكم خمس ____.",
+							"en": "You have five minutes.",
+							"options": [
+								"دقايق",
+								"هوية",
+								"طابور"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c2-2.wav"
+						},
+						{
+							"ar": "أخدت الشنطة اللي فيها ال____.",
+							"en": "I took the bag with the papers in it.",
+							"options": [
+								"أوراق",
+								"قصف",
+								"برج"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c2-3.wav"
+						},
+						{
+							"ar": "نزلنا عال____ ركض.",
+							"en": "We ran down the stairs.",
+							"options": [
+								"درج",
+								"ميزان",
+								"خط"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c2-4.wav"
+						},
+						{
+							"ar": "____ كلنا، الحمد لله.",
+							"en": "We all got out alive, thank God.",
+							"options": [
+								"نجينا",
+								"هددنا",
+								"اتصل"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c2-5.wav"
+						},
+						{
+							"ar": "____ فيي رقم غريب.",
+							"en": "An unknown number called me.",
+							"options": [
+								"اتصل",
+								"انهدم",
+								"ولع"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c2-6.wav"
+						}
+					]
+				},
+				{
+					"type": "grammar",
+					"title": "Pattern",
+					"points": [
+						{
+							"ar": "اطلعوا، انزلوا، اتركوا، خدوا",
+							"explanation": "You know the singular orders from the service taxi: اطلع، انزل، خود. For more than one person add ـوا: اطلعوا، انزلوا، خدوا. To forbid, use ما + ت: ما ترجعوا, don’t go back. In stories about bombing these come one after another, with no softening words.",
+							"examples": [
+								{
+									"ar": "اطلعوا بسرعة، وما ترجعوا!",
+									"en": "Get out quickly, and don’t go back!",
+									"audio": "audio/tts/u7/g2-1-1.wav"
+								},
+								{
+									"ar": "خدوا الأوراق واتركوا الباقي.",
+									"en": "Take the papers and leave the rest.",
+									"audio": "audio/tts/u7/g2-1-2.wav"
+								}
+							]
+						},
+						{
+							"ar": "ما لحقت ألبس",
+							"explanation": "لحق was catching a bus. With ما and a second verb it is what you had no time for: ما لحقت ألبس, I had no time to get dressed. You will hear it in almost every account of leaving home.",
+							"examples": [
+								{
+									"ar": "ما لحقنا ناخد إشي.",
+									"en": "We had no time to take anything.",
+									"audio": "audio/tts/u7/g2-2-1.wav"
+								},
+								{
+									"ar": "ما لحقت ألبس، طلعت حافي.",
+									"en": "I had no time to dress, I left barefoot.",
+									"audio": "audio/tts/u7/g2-2-2.wav"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "cognates",
+					"title": "Hebrew bridges",
+					"items": [
+						{
+							"ar": "دار",
+							"he": "דִּירָה",
+							"kind": "true",
+							"story": "The root of dwelling. In Hebrew it is a flat; in Gaza it is the house, and the family in it."
+						},
+						{
+							"ar": "دَرَج",
+							"he": "מַדְרֵגָה",
+							"kind": "true",
+							"story": "Stairs and step, one root. دَرَجَة is also a degree, of heat or of a university."
+						},
+						{
+							"ar": "أَوْراق",
+							"he": "יָרוֹק",
+							"kind": "shifted",
+							"story": "Leaves on one side, green on the other. From leaves Arabic went on to sheets of paper."
+						}
+					]
+				}
+			],
+			"weight": "heavy"
+		},
+		{
+			"n": 3,
+			"title": "The house is gone",
+			"titleAr": "البيت راح",
+			"canDo": "I can follow people describing what is left of their home, and tell testimony from a bulletin.",
+			"status": "ready",
+			"blocks": [
+				{
+					"type": "intro",
+					"body": "A house in Gaza is often built slowly, a room at a time, over years of wages. So when it is gone, people count the years. Listen for عمّر, to build, and for راح, which is only “went” but says everything here. Then compare it with the way the news says the same thing."
+				},
+				{
+					"type": "vocab",
+					"title": "New words",
+					"items": [
+						{
+							"id": "u7-damar",
+							"ar": "دَمار",
+							"arPlain": "دمار",
+							"en": "destruction",
+							"he": "הרס, חורבן",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "الدمار بكل مكان.",
+								"en": "The destruction is everywhere."
+							},
+							"audio": "audio/tts/u7/u7-damar.wav",
+							"audioEx": "audio/tts/u7/u7-damar-ex.wav",
+							"root": "د م ر",
+							"note": "The verb: دمّر, destroyed; اتدمّر, was destroyed."
+						},
+						{
+							"id": "u7-rukam",
+							"ar": "رُكام",
+							"arPlain": "ركام",
+							"en": "rubble",
+							"he": "הריסות, עיי חורבות",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "لسا في ناس تحت الركام.",
+								"en": "There are still people under the rubble."
+							},
+							"audio": "audio/tts/u7/u7-rukam.wav",
+							"audioEx": "audio/tts/u7/u7-rukam-ex.wav",
+							"root": "ر ك م",
+							"note": "تحت الركام is among the most repeated phrases of this war’s news. You will also hear تحت الردم."
+						},
+						{
+							"id": "u7-inhadam",
+							"ar": "اِنْهَدَم",
+							"arPlain": "انهدم",
+							"en": "collapsed, was demolished",
+							"he": "קרס, נהרס",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "نص البيت انهدم.",
+								"en": "Half the house collapsed."
+							},
+							"audio": "audio/tts/u7/u7-inhadam.wav",
+							"audioEx": "audio/tts/u7/u7-inhadam-ex.wav",
+							"root": "ه د م",
+							"note": "انفعل again. The noun هدم is also used for demolitions ordered in the West Bank and Jerusalem."
+						},
+						{
+							"id": "u7-3ammar",
+							"ar": "عَمَّر",
+							"arPlain": "عمر",
+							"en": "built, rebuilt",
+							"he": "בנה, שיקם",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "بدنا نرجع نعمر البيت.",
+								"en": "We want to go back and rebuild the house."
+							},
+							"audio": "audio/tts/u7/u7-3ammar.wav",
+							"audioEx": "audio/tts/u7/u7-3ammar-ex.wav",
+							"root": "ع م ر",
+							"note": "Like بنى, to build; عمّر is the everyday word for putting up a house, or putting it up again. The news noun is إعادة إعمار, reconstruction. The letters are those of عمر, age."
+						},
+						{
+							"id": "u7-hajar",
+							"ar": "حَجَر",
+							"arPlain": "حجر",
+							"en": "stone",
+							"he": "אבן",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "بنى البيت حجر حجر.",
+								"en": "He built the house stone by stone."
+							},
+							"audio": "audio/tts/u7/u7-hajar.wav",
+							"audioEx": "audio/tts/u7/u7-hajar-ex.wav",
+							"root": "ح ج ر",
+							"note": "Plural حجار or حجارة."
+						},
+						{
+							"id": "u7-saqef",
+							"ar": "سَقِف",
+							"arPlain": "سقف",
+							"en": "ceiling, roof",
+							"he": "תקרה, גג",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "السقف نازل عالأرض.",
+								"en": "The ceiling is down on the floor."
+							},
+							"audio": "audio/tts/u7/u7-saqef.wav",
+							"audioEx": "audio/tts/u7/u7-saqef-ex.wav",
+							"root": "س ق ف"
+						},
+						{
+							"id": "u7-zikrayat",
+							"ar": "ذِكْرَيات",
+							"arPlain": "ذكريات",
+							"en": "memories",
+							"he": "זיכרונות",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "كل غرفة فيها ذكريات.",
+								"en": "Every room has memories in it."
+							},
+							"audio": "audio/tts/u7/u7-zikrayat.wav",
+							"audioEx": "audio/tts/u7/u7-zikrayat-ex.wav",
+							"root": "ذ ك ر",
+							"note": "In city speech the ذ often sounds like z.",
+							"cognate": {
+								"kind": "true",
+								"he": "זִכָּרוֹן",
+								"note": "Arabic ذ-ك-ر and Hebrew ז-כ-ר are the same root, remembering, by regular sound change."
+							}
+						},
+						{
+							"id": "u7-khisir",
+							"ar": "خِسِر",
+							"arPlain": "خسر",
+							"en": "lost",
+							"he": "הפסיד, איבד",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "خسرنا كل إشي بيوم واحد.",
+								"en": "We lost everything in one day."
+							},
+							"audio": "audio/tts/u7/u7-khisir.wav",
+							"audioEx": "audio/tts/u7/u7-khisir-ex.wav",
+							"root": "خ س ر",
+							"note": "You know the noun, خسائر. Lost a game, money, a home. For a death there is a more usual verb in the next lesson."
+						},
+						{
+							"id": "u7-rah",
+							"ar": "راح",
+							"arPlain": "راح",
+							"en": "went; is gone",
+							"he": "הלך; אבד",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "البيت راح، بس إحنا بخير.",
+								"en": "The house is gone, but we’re all right."
+							},
+							"audio": "audio/tts/u7/u7-rah.wav",
+							"audioEx": "audio/tts/u7/u7-rah-ex.wav",
+							"root": "ر و ح",
+							"note": "Said of people it can mean they died: في ناس راحت."
+						},
+						{
+							"id": "u7-za3lan",
+							"ar": "زَعْلان",
+							"arPlain": "زعلان",
+							"en": "sad, upset",
+							"he": "עצוב, פגוע",
+							"pos": "adj",
+							"register": "street",
+							"example": {
+								"ar": "زعلانة عالبيت اللي راح.",
+								"en": "She’s sad about the house that’s gone."
+							},
+							"audio": "audio/tts/u7/u7-za3lan.wav",
+							"audioEx": "audio/tts/u7/u7-za3lan-ex.wav",
+							"root": "ز ع ل",
+							"note": "زعلان على is grief for something; زعلان من is being cross with someone."
+						}
+					]
+				},
+				{
+					"type": "dialogue",
+					"title": "What is left",
+					"titleAr": "شو ضل؟",
+					"situation": "The first days of a ceasefire. Two neighbours meet in the street where they used to live.",
+					"audio": "audio/tts/u7/d3.wav",
+					"ttsVoices": {
+						"مريم": {
+							"label": "Maryam",
+							"voice": "Sulafat"
+						},
+						"أبو خالد": {
+							"label": "AbuKhaled",
+							"voice": "Charon"
+						}
+					},
+					"lines": [
+						{
+							"speaker": "مريم",
+							"ar": "أبو خالد! رجعتوا؟ الحمد لله عالسلامة.",
+							"en": "Abu Khaled! You’re back? Thank God you’re safe.",
+							"audio": "audio/tts/u7/d3-l01.wav"
+						},
+						{
+							"speaker": "أبو خالد",
+							"ar": "الله يسلمك. رجعنا مبارح، بس ما لقينا دار.",
+							"en": "God keep you. We came back yesterday, but we found no house.",
+							"audio": "audio/tts/u7/d3-l02.wav"
+						},
+						{
+							"speaker": "مريم",
+							"ar": "ما ضل إشي؟",
+							"en": "Nothing left?",
+							"audio": "audio/tts/u7/d3-l03.wav"
+						},
+						{
+							"speaker": "أبو خالد",
+							"ar": "ركام. السقف نازل عالأرض، والدرج راح.",
+							"en": "Rubble. The ceiling’s down on the floor, and the stairs are gone.",
+							"audio": "audio/tts/u7/d3-l04.wav"
+						},
+						{
+							"speaker": "مريم",
+							"ar": "يا حرام. وإحنا نص بيتنا انهدم. ضلت غرفة والمطبخ.",
+							"en": "How awful. Half of ours collapsed too. One room is left, and the kitchen.",
+							"audio": "audio/tts/u7/d3-l05.wav"
+						},
+						{
+							"speaker": "أبو خالد",
+							"ar": "عشرين سنة وأنا بعمر فيه، حجر حجر.",
+							"en": "Twenty years I’ve been building it, stone by stone.",
+							"audio": "audio/tts/u7/d3-l06.wav"
+						},
+						{
+							"speaker": "مريم",
+							"ar": "والصور؟ لقيتوا إشي؟",
+							"en": "And the photographs? Did you find anything?",
+							"audio": "audio/tts/u7/d3-l07.wav"
+						},
+						{
+							"speaker": "أبو خالد",
+							"ar": "ابني طلّع صورة العرس من تحت الحجار. زعلت وانبسطت بنفس الوقت.",
+							"en": "My son got the wedding picture out from under the stones. I was sad and happy at the same time.",
+							"audio": "audio/tts/u7/d3-l08.wav"
+						},
+						{
+							"speaker": "مريم",
+							"ar": "إن شاء الله بترجعوا تعمروه.",
+							"en": "God willing you’ll build it again.",
+							"audio": "audio/tts/u7/d3-l09.wav"
+						},
+						{
+							"speaker": "أبو خالد",
+							"ar": "بنعمر. خسرنا البيت، بس ما خسرنا بعض.",
+							"en": "We will. We lost the house, but we didn’t lose each other.",
+							"audio": "audio/tts/u7/d3-l10.wav"
+						}
+					]
+				},
+				{
+					"type": "quiz",
+					"title": "Did you catch it?",
+					"questions": [
+						{
+							"prompt": "What did Abu Khaled find when he came back?",
+							"options": [
+								"Rubble",
+								"The house as he left it",
+								"Another family living there",
+								"Soldiers"
+							],
+							"answer": 0
+						},
+						{
+							"prompt": "What is left of Maryam’s house?",
+							"options": [
+								"One room and the kitchen",
+								"Only the stairs",
+								"Everything but the roof",
+								"Nothing"
+							],
+							"answer": 0,
+							"why": "ضلت غرفة والمطبخ."
+						},
+						{
+							"prompt": "How long had he been building?",
+							"options": [
+								"Twenty years",
+								"Two years",
+								"Ten years",
+								"Since the war"
+							],
+							"answer": 0
+						},
+						{
+							"prompt": "What did his son find?",
+							"options": [
+								"The wedding picture",
+								"The keys",
+								"The papers",
+								"Some money"
+							],
+							"answer": 0,
+							"why": "صورة العرس."
+						},
+						{
+							"prompt": "خسرنا البيت، بس ما خسرنا بعض. What does he mean?",
+							"options": [
+								"The family is alive",
+								"They will move away",
+								"The house can be sold",
+								"They have quarrelled"
+							],
+							"answer": 0,
+							"why": "بعض: each other."
+						}
+					]
+				},
+				{
+					"type": "match",
+					"title": "Match",
+					"pairs": [
+						{
+							"ar": "دَمار",
+							"en": "destruction",
+							"audio": "audio/tts/u7/u7-damar.wav"
+						},
+						{
+							"ar": "رُكام",
+							"en": "rubble",
+							"audio": "audio/tts/u7/u7-rukam.wav"
+						},
+						{
+							"ar": "اِنْهَدَم",
+							"en": "collapsed",
+							"audio": "audio/tts/u7/u7-inhadam.wav"
+						},
+						{
+							"ar": "عَمَّر",
+							"en": "built, rebuilt",
+							"audio": "audio/tts/u7/u7-3ammar.wav"
+						},
+						{
+							"ar": "حَجَر",
+							"en": "stone",
+							"audio": "audio/tts/u7/u7-hajar.wav"
+						},
+						{
+							"ar": "ذِكْرَيات",
+							"en": "memories",
+							"audio": "audio/tts/u7/u7-zikrayat.wav"
+						},
+						{
+							"ar": "خِسِر",
+							"en": "lost (things)",
+							"audio": "audio/tts/u7/u7-khisir.wav"
+						},
+						{
+							"ar": "زَعْلان",
+							"en": "sad, upset",
+							"audio": "audio/tts/u7/u7-za3lan.wav"
+						}
+					]
+				},
+				{
+					"type": "cloze",
+					"title": "Fill the gap",
+					"items": [
+						{
+							"ar": "لسا في ناس تحت ال____.",
+							"en": "There are still people under the rubble.",
+							"options": [
+								"ركام",
+								"طابور",
+								"حساب"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c3-1.wav"
+						},
+						{
+							"ar": "عشرين سنة وأنا ب____ بالبيت.",
+							"en": "I’ve been building the house for twenty years.",
+							"options": [
+								"عمر",
+								"نفي",
+								"نقي"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c3-2.wav"
+						},
+						{
+							"ar": "نص البيت ____.",
+							"en": "Half the house collapsed.",
+							"options": [
+								"انهدم",
+								"اتصل",
+								"انتشر"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c3-3.wav"
+						},
+						{
+							"ar": "البيت ____، بس إحنا بخير.",
+							"en": "The house is gone, but we’re all right.",
+							"options": [
+								"راح",
+								"رجع",
+								"بنى"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c3-4.wav"
+						},
+						{
+							"ar": "كل غرفة فيها ____.",
+							"en": "Every room has memories in it.",
+							"options": [
+								"ذكريات",
+								"تصاريح",
+								"مشاوير"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c3-5.wav"
+						},
+						{
+							"ar": "____ كل إشي بيوم واحد.",
+							"en": "We lost everything in one day.",
+							"options": [
+								"خسرنا",
+								"خفنا",
+								"نجينا"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c3-6.wav"
+						}
+					]
+				},
+				{
+					"type": "grammar",
+					"title": "Pattern",
+					"points": [
+						{
+							"ar": "دُمِّر المنزل / بيتي راح",
+							"explanation": "The bulletin and the owner describe one event. The bulletin: a passive verb, formal منزل for house, a number, nobody speaking: دُمِّرَ أَرْبَعونَ مَنْزِلاً. The owner: بيتي, my house, first person, a plain verb, and usually the years it took. When you hear أنا، إحنا، بيتي, you are in testimony.",
+							"examples": [
+								{
+									"ar": "دُمِّرَ أربعون منزلاً في غارات أمس.",
+									"en": "Forty homes were destroyed in yesterday’s strikes.",
+									"audio": "audio/tts/u7/g3-1-1.wav"
+								},
+								{
+									"ar": "بيتي راح. عشرين سنة شغل راحت.",
+									"en": "My house is gone. Twenty years of work, gone.",
+									"audio": "audio/tts/u7/g3-1-2.wav"
+								}
+							]
+						},
+						{
+							"ar": "بنسمع الصوت، بنركض عالدرج",
+							"explanation": "At the worst moment of a story, people often leave the past tense and tell it as if it were happening: كنا نايمين، وفجأة بنسمع صوت، بنركض عالدرج. English does this too (“so we hear this noise…”). It is not a mistake about time; it tells you that this is the moment the speaker still sees.",
+							"examples": [
+								{
+									"ar": "كنا نايمين، وفجأة بنسمع انفجار.",
+									"en": "We were asleep, and suddenly we hear an explosion.",
+									"audio": "audio/tts/u7/g3-2-1.wav"
+								},
+								{
+									"ar": "بنركض عالدرج، وبنلاقي الباب مسكر.",
+									"en": "We run to the stairs, and we find the door shut.",
+									"audio": "audio/tts/u7/g3-2-2.wav"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "cognates",
+					"title": "Hebrew bridges",
+					"items": [
+						{
+							"ar": "ذِكْرَيات",
+							"he": "זִכָּרוֹן",
+							"kind": "true",
+							"story": "Memory. Arabic ذ regularly answers Hebrew ז, as in ذهب and זהב, gold."
+						},
+						{
+							"ar": "بيت",
+							"he": "בַּיִת",
+							"kind": "true",
+							"story": "House, in both languages since before either was written."
+						}
+					]
+				}
+			],
+			"weight": "heavy"
+		},
+		{
+			"n": 4,
+			"title": "The dead and the wounded",
+			"titleAr": "شهيد وجريح",
+			"canDo": "I can understand how people speak about someone who was killed or wounded, and what is said to the family.",
+			"status": "ready",
+			"blocks": [
+				{
+					"type": "intro",
+					"body": "The heaviest lesson in the course so far. Its first word, شهيد, is what Palestinians call anyone killed in the war: a child, a nurse, a fighter. The bulletin counts شهداء وجرحى; people say الله يرحمه. A nurse tells one night. You can stop at any point and come back; your place is kept."
+				},
+				{
+					"type": "vocab",
+					"title": "New words",
+					"items": [
+						{
+							"id": "u7-shahid",
+							"ar": "شَهيد",
+							"arPlain": "شهيد",
+							"en": "martyr; someone killed in the war",
+							"he": "שהיד; הרוג במלחמה",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "ابنهم شهيد من الحرب الأولى.",
+								"en": "Their son was killed in the first war."
+							},
+							"audio": "audio/tts/u7/u7-shahid.wav",
+							"audioEx": "audio/tts/u7/u7-shahid-ex.wav",
+							"root": "ش ه د",
+							"note": "Plural شهدا, in news Arabic شهداء. The root is that of شاهد, witness.",
+							"cognate": {
+								"kind": "loan",
+								"he": "שָׁהִיד",
+								"note": "Hebrew borrowed the Arabic word, but in Hebrew it mostly means an attacker. In Palestinian speech it is anyone killed by the conflict."
+							}
+						},
+						{
+							"id": "u7-istashhad",
+							"ar": "اِسْتَشْهَد",
+							"arPlain": "استشهد",
+							"en": "was killed (became a شهيد)",
+							"he": "נהרג (נפל כשהיד)",
+							"pos": "verb",
+							"register": "shared",
+							"example": {
+								"ar": "استشهد أبوها بالغارة.",
+								"en": "Her father was killed in the air strike."
+							},
+							"audio": "audio/tts/u7/u7-istashhad.wav",
+							"audioEx": "audio/tts/u7/u7-istashhad-ex.wav",
+							"root": "ش ه د",
+							"note": "News Arabic uses the passive form, اُسْتُشْهِدَ."
+						},
+						{
+							"id": "u7-jarih",
+							"ar": "جَريح",
+							"arPlain": "جريح",
+							"en": "wounded person",
+							"he": "פצוע",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "نقلوا الجريح بسيارة خاصة.",
+								"en": "They took the wounded man in a private car."
+							},
+							"audio": "audio/tts/u7/u7-jarih.wav",
+							"audioEx": "audio/tts/u7/u7-jarih-ex.wav",
+							"root": "ج ر ح",
+							"note": "Plural جرحى. Everyday speech also says مصاب and انصاب, was hit."
+						},
+						{
+							"id": "u7-mustashfa",
+							"ar": "مُسْتَشْفى",
+							"arPlain": "مستشفى",
+							"en": "hospital",
+							"he": "בית חולים",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "المستشفى مليان، ما في سراير.",
+								"en": "The hospital is full, there are no beds."
+							},
+							"audio": "audio/tts/u7/u7-mustashfa.wav",
+							"audioEx": "audio/tts/u7/u7-mustashfa-ex.wav",
+							"root": "ش ف ي",
+							"note": "From شفى, to heal. Plural مستشفيات."
+						},
+						{
+							"id": "u7-damm",
+							"ar": "دَمّ",
+							"arPlain": "دم",
+							"en": "blood",
+							"he": "דם",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "بدهم حدا يتبرع بالدم.",
+								"en": "They need someone to donate blood."
+							},
+							"audio": "audio/tts/u7/u7-damm.wav",
+							"audioEx": "audio/tts/u7/u7-damm-ex.wav",
+							"cognate": {
+								"kind": "true",
+								"he": "דָּם",
+								"note": "The same word."
+							}
+						},
+						{
+							"id": "u7-faqad",
+							"ar": "فَقَد",
+							"arPlain": "فقد",
+							"en": "lost (a person)",
+							"he": "איבד (אדם)",
+							"pos": "verb",
+							"register": "shared",
+							"example": {
+								"ar": "فقدت أخوها الصغير.",
+								"en": "She lost her little brother."
+							},
+							"audio": "audio/tts/u7/u7-faqad.wav",
+							"audioEx": "audio/tts/u7/u7-faqad-ex.wav",
+							"root": "ف ق د",
+							"note": "The usual verb for losing someone to death. خسر can be used of people too, as in ما خسرنا بعض. مفقود is a missing person."
+						},
+						{
+							"id": "u7-allahyirhamo",
+							"ar": "الله يِرْحَمُه",
+							"arPlain": "الله يرحمه",
+							"en": "God have mercy on him",
+							"he": "יהי זכרו ברוך",
+							"pos": "phrase",
+							"register": "street",
+							"example": {
+								"ar": "أبوي، الله يرحمه، كان معلم.",
+								"en": "My father, God have mercy on him, was a teacher."
+							},
+							"audio": "audio/tts/u7/u7-allahyirhamo.wav",
+							"audioEx": "audio/tts/u7/u7-allahyirhamo-ex.wav",
+							"root": "ر ح م",
+							"note": "Said whenever someone dead is mentioned: يرحمها for her, يرحمهم for them. It also tells you the person has died.",
+							"cognate": {
+								"kind": "true",
+								"he": "רַחֲמִים",
+								"note": "r-ḥ-m, mercy, in both languages; the Jewish memorial prayer אל מלא רחמים has it in its first words."
+							}
+						},
+						{
+							"id": "u7-janaze",
+							"ar": "جَنازِة",
+							"arPlain": "جنازة",
+							"en": "funeral",
+							"he": "הלוויה",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "الجنازة بعد صلاة الظهر.",
+								"en": "The funeral is after the noon prayer."
+							},
+							"audio": "audio/tts/u7/u7-janaze.wav",
+							"audioEx": "audio/tts/u7/u7-janaze-ex.wav",
+							"root": "ج ن ز"
+						},
+						{
+							"id": "u7-3aza",
+							"ar": "عَزا",
+							"arPlain": "عزا",
+							"en": "condolence gathering, mourning",
+							"he": "ניחום אבלים",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "رحنا عالعزا مبارح.",
+								"en": "We went to pay condolences yesterday."
+							},
+							"audio": "audio/tts/u7/u7-3aza.wav",
+							"audioEx": "audio/tts/u7/u7-3aza-ex.wav",
+							"note": "Usually three days. News Arabic: عزاء. A house of mourning is بيت عزا."
+						},
+						{
+							"id": "u7-sabr",
+							"ar": "صَبِر",
+							"arPlain": "صبر",
+							"en": "patience, endurance",
+							"he": "סבלנות, אורך רוח",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "بدها صبر، شو نعمل؟",
+								"en": "It takes patience, what can we do?"
+							},
+							"audio": "audio/tts/u7/u7-sabr.wav",
+							"audioEx": "audio/tts/u7/u7-sabr-ex.wav",
+							"root": "ص ب ر",
+							"note": "More than waiting politely: holding on. The plant صبر, the prickly pear, has the same letters."
+						}
+					]
+				},
+				{
+					"type": "listen",
+					"title": "One night",
+					"titleAr": "ليلة وحدة بس",
+					"brief": "A nurse called Sami tells about one night in a Gaza hospital. He is invented; hospital staff have told many nights like it. Slow, short sentences.",
+					"preQuestions": [
+						"What does everyone who arrives ask about?",
+						"What does the girl say to him?",
+						"What does he know that she does not?"
+					],
+					"transcript": [
+						{
+							"speaker": "سامي",
+							"ar": "أنا ممرض بالمستشفى. بدي أحكيلكم عن ليلة وحدة بس.",
+							"en": "I’m a nurse at the hospital. I want to tell you about just one night."
+						},
+						{
+							"speaker": "سامي",
+							"ar": "الساعة عشرة بالليل بلشت سيارات الإسعاف توصل، وحدة ورا التانية.",
+							"en": "At ten at night the ambulances started arriving, one after another."
+						},
+						{
+							"speaker": "سامي",
+							"ar": "جريح عالأرض، وجريح عالدرج. ما ضل سرير فاضي.",
+							"en": "A wounded man on the floor, a wounded man on the stairs. There wasn’t an empty bed left."
+						},
+						{
+							"speaker": "سامي",
+							"ar": "كل واحد بيسأل عن أهله: شفت أخوي؟ شفت إمي؟",
+							"en": "Everyone asks about their family: have you seen my brother? Have you seen my mother?"
+						},
+						{
+							"speaker": "سامي",
+							"ar": "بنت صغيرة مسكت إيدي وقالت: ما تتركني.",
+							"en": "A little girl held my hand and said: don’t leave me."
+						},
+						{
+							"speaker": "سامي",
+							"ar": "عمرها سبع سنين. استشهد أبوها بنفس الغارة، وهي لسا ما بتعرف.",
+							"en": "She’s seven years old. Her father was killed in the same strike, and she doesn’t know yet."
+						},
+						{
+							"speaker": "سامي",
+							"ar": "ضليت معها للصبح. إجت خالتها وأخدتها.",
+							"en": "I stayed with her till morning. Her aunt came and took her."
+						},
+						{
+							"speaker": "سامي",
+							"ar": "كل يوم بقول لحالي: صبر. بكرا كمان في ناس بدها حدا يمسك إيدها.",
+							"en": "Every day I tell myself: patience. Tomorrow, too, there’ll be people who need someone to hold their hand."
+						}
+					],
+					"questions": [
+						{
+							"prompt": "What did everyone ask about?",
+							"options": [
+								"Their family",
+								"The doctor",
+								"The time",
+								"Water"
+							],
+							"answer": 0,
+							"why": "شفت أخوي؟ شفت إمي؟"
+						},
+						{
+							"prompt": "What did the girl say?",
+							"options": [
+								"Don’t leave me",
+								"I want to go home",
+								"Where am I?",
+								"I’m not afraid"
+							],
+							"answer": 0,
+							"why": "ما تتركني."
+						},
+						{
+							"prompt": "What does she not know yet?",
+							"options": [
+								"That her father was killed",
+								"That her house is gone",
+								"That the war is over",
+								"That her aunt is coming"
+							],
+							"answer": 0,
+							"why": "استشهد أبوها… وهي لسا ما بتعرف."
+						},
+						{
+							"prompt": "Who came for her in the morning?",
+							"options": [
+								"Her mother’s sister",
+								"Her father’s sister",
+								"Her mother",
+								"Her teacher"
+							],
+							"answer": 0,
+							"why": "خالتها, from خال."
+						},
+						{
+							"prompt": "Which sentence is in the present, though the night is over?",
+							"options": [
+								"كل واحد بيسأل عن أهله",
+								"بنت صغيرة مسكت إيدي",
+								"ضليت معها للصبح",
+								"إجت خالتها"
+							],
+							"answer": 0,
+							"why": "The testimony present from the last lesson."
+						}
+					],
+					"audio": "audio/tts/u7/listen4.wav",
+					"ttsVoice": "Algieba"
+				},
+				{
+					"type": "match",
+					"title": "Match",
+					"pairs": [
+						{
+							"ar": "شَهيد",
+							"en": "martyr, one killed",
+							"audio": "audio/tts/u7/u7-shahid.wav"
+						},
+						{
+							"ar": "جَريح",
+							"en": "wounded",
+							"audio": "audio/tts/u7/u7-jarih.wav"
+						},
+						{
+							"ar": "مُسْتَشْفى",
+							"en": "hospital",
+							"audio": "audio/tts/u7/u7-mustashfa.wav"
+						},
+						{
+							"ar": "دَمّ",
+							"en": "blood",
+							"audio": "audio/tts/u7/u7-damm.wav"
+						},
+						{
+							"ar": "فَقَد",
+							"en": "lost (a person)",
+							"audio": "audio/tts/u7/u7-faqad.wav"
+						},
+						{
+							"ar": "جَنازِة",
+							"en": "funeral",
+							"audio": "audio/tts/u7/u7-janaze.wav"
+						},
+						{
+							"ar": "عَزا",
+							"en": "condolences",
+							"audio": "audio/tts/u7/u7-3aza.wav"
+						},
+						{
+							"ar": "صَبِر",
+							"en": "patience, endurance",
+							"audio": "audio/tts/u7/u7-sabr.wav"
+						}
+					]
+				},
+				{
+					"type": "cloze",
+					"title": "Fill the gap",
+					"items": [
+						{
+							"ar": "ال____ مليان، ما في سراير.",
+							"en": "The hospital is full, there are no beds.",
+							"options": [
+								"مستشفى",
+								"كراج",
+								"مطعم"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c4-1.wav"
+						},
+						{
+							"ar": "أبوي، ____، كان معلم.",
+							"en": "My father, God have mercy on him, was a teacher.",
+							"options": [
+								"الله يرحمه",
+								"يسلمو إيديكي",
+								"صحتين"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c4-2.wav"
+						},
+						{
+							"ar": "____ أبوها بالغارة.",
+							"en": "Her father was killed in the air strike.",
+							"options": [
+								"استشهد",
+								"اتصل",
+								"عزم"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c4-3.wav"
+						},
+						{
+							"ar": "ال____ بعد صلاة الظهر.",
+							"en": "The funeral is after the noon prayer.",
+							"options": [
+								"جنازة",
+								"شنطة",
+								"دار"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c4-4.wav"
+						},
+						{
+							"ar": "بدهم حدا يتبرع بال____.",
+							"en": "They need someone to donate blood.",
+							"options": [
+								"دم",
+								"دين",
+								"سكر"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c4-5.wav"
+						},
+						{
+							"ar": "____ أخوها الصغير.",
+							"en": "She lost her little brother.",
+							"options": [
+								"فقدت",
+								"جددت",
+								"انهدمت"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c4-6.wav"
+						}
+					]
+				},
+				{
+					"type": "grammar",
+					"title": "Pattern",
+					"points": [
+						{
+							"ar": "الله يرحمه — الله يصبّركم — العوض بسلامتكم",
+							"explanation": "What is said, and to whom. About the dead: الله يرحمه, يرحمها, يرحمهم. To the family: الله يصبّركم, may God give you strength. To someone who lost a home but lived: الحمد لله عالسلامة, or العوض بسلامتك, your safety makes up for it. The first two have the shape الله + verb: a wish, not a report.",
+							"examples": [
+								{
+									"ar": "الله يرحمه ويصبّركم.",
+									"en": "God have mercy on him, and give you strength.",
+									"audio": "audio/tts/u7/g4-1-1.wav"
+								},
+								{
+									"ar": "راح البيت؟ العوض بسلامتكم.",
+									"en": "The house is gone? At least you’re safe.",
+									"audio": "audio/tts/u7/g4-1-2.wav"
+								}
+							]
+						},
+						{
+							"ar": "استشهد، انقتل، مات",
+							"explanation": "Three verbs, and the choice says something. مات is to die of anything. انقتل is to be killed. استشهد is the word Palestinians use, at home and in their media, for those killed by Israel. Other Arabic channels and translated news may write قُتل. The choice can reflect a point of view, or only a newsroom’s house style. Palestinians also say انقتل.",
+							"examples": [
+								{
+									"ar": "سيدي مات قبل الحرب.",
+									"en": "My grandfather died before the war.",
+									"audio": "audio/tts/u7/g4-2-1.wav"
+								},
+								{
+									"ar": "استشهد جارنا وهو بيجيب خبز.",
+									"en": "Our neighbour was killed while he was getting bread.",
+									"audio": "audio/tts/u7/g4-2-2.wav"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "cognates",
+					"title": "Hebrew bridges",
+					"items": [
+						{
+							"ar": "دَمّ",
+							"he": "דָּם",
+							"kind": "true",
+							"story": "Blood. One of the oldest shared words there is."
+						},
+						{
+							"ar": "الله يِرْحَمُه",
+							"he": "רַחֲמִים",
+							"kind": "true",
+							"story": "Mercy, r-ḥ-m. In both languages the root also gives the womb: رحم, רחם."
+						},
+						{
+							"ar": "شَهيد",
+							"he": "שָׁהִיד",
+							"kind": "loan",
+							"story": "The same word with two lives. In Hebrew news it is an attacker; in Palestinian Arabic it is anyone killed in the conflict, a baby included. Expect the wider sense whenever a Palestinian says it."
+						}
+					]
+				}
+			],
+			"weight": "heavy"
+		},
+		{
+			"n": 5,
+			"title": "We want to live",
+			"titleAr": "وبدنا نعيش",
+			"canDo": "I can follow a family talking about water, firewood and a phone with no signal, and catch the joke.",
+			"status": "ready",
+			"blocks": [
+				{
+					"type": "intro",
+					"body": "Most of a war is waiting for water, looking for something to burn and trying to get a signal. This lesson is a normal one: a mother, a son and a pot of lentils (عدس). Gazan forms are thick here (إيش، هان، فش), and the ق gets its own note."
+				},
+				{
+					"type": "vocab",
+					"title": "New words",
+					"items": [
+						{
+							"id": "u7-mayy",
+							"ar": "مَيّ",
+							"arPlain": "مي",
+							"en": "water",
+							"he": "מים",
+							"pos": "noun",
+							"register": "street",
+							"example": {
+								"ar": "المي بتيجي يوم وبتقطع يومين.",
+								"en": "The water comes one day and is cut for two."
+							},
+							"audio": "audio/tts/u7/u7-mayy.wav",
+							"audioEx": "audio/tts/u7/u7-mayy-ex.wav",
+							"note": "News Arabic: ماء, مياه. Some people say مَيّة.",
+							"cognate": {
+								"kind": "true",
+								"he": "מַיִם",
+								"note": "The same ancient word; Hebrew keeps only the plural."
+							}
+						},
+						{
+							"id": "u7-hatab",
+							"ar": "حَطَب",
+							"arPlain": "حطب",
+							"en": "firewood",
+							"he": "עצי הסקה",
+							"pos": "noun",
+							"register": "shared",
+							"example": {
+								"ar": "بنطبخ عالحطب، ما في غاز.",
+								"en": "We cook on firewood, there’s no gas."
+							},
+							"audio": "audio/tts/u7/u7-hatab.wav",
+							"audioEx": "audio/tts/u7/u7-hatab-ex.wav",
+							"root": "ح ط ب",
+							"cognate": {
+								"kind": "true",
+								"he": "חָטַב",
+								"note": "Hebrew has the verb, to cut wood, as in חוטב עצים; Arabic has the wood itself."
+							}
+						},
+						{
+							"id": "u7-shahan",
+							"ar": "شَحَن",
+							"arPlain": "شحن",
+							"en": "charged (a phone)",
+							"he": "הטעין",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "وين بقدر أشحن التلفون؟",
+								"en": "Where can I charge the phone?"
+							},
+							"audio": "audio/tts/u7/u7-shahan.wav",
+							"audioEx": "audio/tts/u7/u7-shahan-ex.wav",
+							"root": "ش ح ن",
+							"note": "مشحون: charged. The noun is شحن."
+						},
+						{
+							"id": "u7-irsal",
+							"ar": "إِرْسال",
+							"arPlain": "إرسال",
+							"en": "signal, reception",
+							"he": "קליטה",
+							"pos": "noun",
+							"register": "street",
+							"example": {
+								"ar": "اطلع عالسطح، بتلاقي إرسال.",
+								"en": "Go up on the roof, you’ll find a signal."
+							},
+							"audio": "audio/tts/u7/u7-irsal.wav",
+							"audioEx": "audio/tts/u7/u7-irsal-ex.wav",
+							"root": "ر س ل",
+							"note": "From sending, like رسالة, a message."
+						},
+						{
+							"id": "u7-tabakh",
+							"ar": "طَبَخ",
+							"arPlain": "طبخ",
+							"en": "cooked",
+							"he": "בישל",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "شو طبختوا اليوم؟",
+								"en": "What did you cook today?"
+							},
+							"audio": "audio/tts/u7/u7-tabakh.wav",
+							"audioEx": "audio/tts/u7/u7-tabakh-ex.wav",
+							"root": "ط ب خ",
+							"cognate": {
+								"kind": "true",
+								"he": "טַבָּח",
+								"note": "A Hebrew טבח is a cook. The same Hebrew root also means slaughter; the Arabic one is all kitchen."
+							}
+						},
+						{
+							"id": "u7-dihik",
+							"ar": "ضِحِك",
+							"arPlain": "ضحك",
+							"en": "laughed",
+							"he": "צחק",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "ضحكنا لحد ما بكينا.",
+								"en": "We laughed till we cried."
+							},
+							"audio": "audio/tts/u7/u7-dihik.wav",
+							"audioEx": "audio/tts/u7/u7-dihik-ex.wav",
+							"root": "ض ح ك",
+							"cognate": {
+								"kind": "true",
+								"he": "צָחַק",
+								"note": "Arabic ض answers Hebrew צ, as in أرض and ארץ. The last letters, ك and ק, are not a regular match, but the two are generally taken as one old word."
+							}
+						},
+						{
+							"id": "u7-nukte",
+							"ar": "نُكْتِة",
+							"arPlain": "نكتة",
+							"en": "joke",
+							"he": "בדיחה",
+							"pos": "noun",
+							"register": "street",
+							"example": {
+								"ar": "احكيلنا نكتة، زهقنا أخبار.",
+								"en": "Tell us a joke, we’re sick of news."
+							},
+							"audio": "audio/tts/u7/u7-nukte.wav",
+							"audioEx": "audio/tts/u7/u7-nukte-ex.wav",
+							"note": "Plural نكت."
+						},
+						{
+							"id": "u7-zihiq",
+							"ar": "زِهِق",
+							"arPlain": "زهق",
+							"en": "got fed up, was bored",
+							"he": "נמאס לו, השתעמם",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "زهقت من العدس.",
+								"en": "I’m fed up with lentils."
+							},
+							"audio": "audio/tts/u7/u7-zihiq.wav",
+							"audioEx": "audio/tts/u7/u7-zihiq-ex.wav",
+							"root": "ز ه ق",
+							"note": "With من, or straight on, as in the clip: زهقنا حروب."
+						},
+						{
+							"id": "u7-3ash",
+							"ar": "عاش",
+							"arPlain": "عاش",
+							"en": "lived",
+							"he": "חי",
+							"pos": "verb",
+							"register": "street",
+							"example": {
+								"ar": "بدنا نعيش زي الناس.",
+								"en": "We want to live like normal people."
+							},
+							"audio": "audio/tts/u7/u7-3ash.wav",
+							"audioEx": "audio/tts/u7/u7-3ash-ex.wav",
+							"root": "ع ي ش",
+							"note": "عيش is also bread in Egypt. عيشة is a way of living: عيشة صعبة."
+						},
+						{
+							"id": "u7-bandora",
+							"ar": "بَنْدورَة",
+							"arPlain": "بندورة",
+							"en": "tomatoes",
+							"he": "עגבניות",
+							"pos": "noun",
+							"register": "street",
+							"example": {
+								"ar": "كيلو البندورة بقديش؟",
+								"en": "How much is a kilo of tomatoes?"
+							},
+							"audio": "audio/tts/u7/u7-bandora.wav",
+							"audioEx": "audio/tts/u7/u7-bandora-ex.wav",
+							"note": "From Italian pomodoro. News Arabic, and Egypt, say طماطم."
+						}
+					]
+				},
+				{
+					"type": "dialogue",
+					"title": "Lentils again",
+					"titleAr": "كمان عدس",
+					"situation": "Umm Ahmad and her son in a flat in Gaza with no gas, no water today and a charged phone that cannot call anyone.",
+					"audio": "audio/tts/u7/d5.wav",
+					"ttsVoices": {
+						"أم أحمد": {
+							"label": "UmmAhmad",
+							"voice": "Sulafat"
+						},
+						"أحمد": {
+							"label": "Ahmad",
+							"voice": "Algieba"
+						}
+					},
+					"lines": [
+						{
+							"speaker": "أم أحمد",
+							"ar": "أحمد! وين المي؟ إلنا ساعة بنستنى.",
+							"en": "Ahmad! Where’s the water? We’ve been waiting an hour.",
+							"audio": "audio/tts/u7/d5-l01.wav"
+						},
+						{
+							"speaker": "أحمد",
+							"ar": "فش مي اليوم يمّا. بس جبت حطب.",
+							"en": "No water today, Mum. But I brought firewood.",
+							"audio": "audio/tts/u7/d5-l02.wav"
+						},
+						{
+							"speaker": "أم أحمد",
+							"ar": "منيح. ولّع النار، بدي أطبخ.",
+							"en": "Good. Light the fire, I want to cook.",
+							"audio": "audio/tts/u7/d5-l03.wav"
+						},
+						{
+							"speaker": "أحمد",
+							"ar": "إيش بدك تطبخي؟",
+							"en": "What are you going to cook?",
+							"audio": "audio/tts/u7/d5-l04.wav"
+						},
+						{
+							"speaker": "أم أحمد",
+							"ar": "مبارح عدس، واليوم عدس، وبكرا مفاجأة.",
+							"en": "Yesterday lentils, today lentils, and tomorrow a surprise.",
+							"audio": "audio/tts/u7/d5-l05.wav"
+						},
+						{
+							"speaker": "أحمد",
+							"ar": "عدس؟",
+							"en": "Lentils?",
+							"audio": "audio/tts/u7/d5-l06.wav"
+						},
+						{
+							"speaker": "أم أحمد",
+							"ar": "شايف كيف ابني ذكي!",
+							"en": "See how clever my son is!",
+							"audio": "audio/tts/u7/d5-l07.wav"
+						},
+						{
+							"speaker": "أحمد",
+							"ar": "والله زهقت من العدس. نفسي بصحن بندورة وخيار.",
+							"en": "I swear I’m fed up with lentils. I’m longing for a plate of tomatoes and cucumbers.",
+							"audio": "audio/tts/u7/d5-l08.wav"
+						},
+						{
+							"speaker": "أم أحمد",
+							"ar": "كيلو البندورة هلقيت بده قرض من البنك. شحنت التلفون؟",
+							"en": "A kilo of tomatoes now takes a loan from the bank. Did you charge the phone?",
+							"audio": "audio/tts/u7/d5-l09.wav"
+						},
+						{
+							"speaker": "أحمد",
+							"ar": "شحنته عند الجيران، بس هان فش إرسال.",
+							"en": "I charged it at the neighbours’, but there’s no signal here.",
+							"audio": "audio/tts/u7/d5-l10.wav"
+						},
+						{
+							"speaker": "أم أحمد",
+							"ar": "يعني معنا تلفون مشحون وما بنقدر نحكي. اضحك يا ابني، اضحك!",
+							"en": "So we have a charged phone and we can’t talk. Laugh, son, laugh!",
+							"audio": "audio/tts/u7/d5-l11.wav"
+						}
+					]
+				},
+				{
+					"type": "quiz",
+					"title": "Did you catch it?",
+					"questions": [
+						{
+							"prompt": "What did Ahmad bring?",
+							"options": [
+								"Firewood",
+								"Water",
+								"Tomatoes",
+								"Bread"
+							],
+							"answer": 0,
+							"why": "فش مي… بس جبت حطب."
+						},
+						{
+							"prompt": "What is tomorrow’s surprise?",
+							"options": [
+								"Lentils",
+								"Tomatoes",
+								"Chicken",
+								"A guest"
+							],
+							"answer": 0
+						},
+						{
+							"prompt": "What does Ahmad long for?",
+							"options": [
+								"Tomatoes and cucumbers",
+								"Meat",
+								"Knafeh",
+								"Coffee"
+							],
+							"answer": 0,
+							"why": "نفسي بـ + a thing: I’m longing for it."
+						},
+						{
+							"prompt": "بده قرض من البنك. What is she saying about tomatoes?",
+							"options": [
+								"They cost a fortune",
+								"The bank sells them",
+								"They are free",
+								"She owes the seller"
+							],
+							"answer": 0,
+							"why": "It “needs a loan from the bank”."
+						},
+						{
+							"prompt": "Why can’t they call anyone?",
+							"options": [
+								"There is no signal",
+								"The battery is flat",
+								"The phone is broken",
+								"They have no number"
+							],
+							"answer": 0,
+							"why": "هان فش إرسال."
+						}
+					]
+				},
+				{
+					"type": "match",
+					"title": "Match",
+					"pairs": [
+						{
+							"ar": "مَيّ",
+							"en": "water",
+							"audio": "audio/tts/u7/u7-mayy.wav"
+						},
+						{
+							"ar": "حَطَب",
+							"en": "firewood",
+							"audio": "audio/tts/u7/u7-hatab.wav"
+						},
+						{
+							"ar": "شَحَن",
+							"en": "charged",
+							"audio": "audio/tts/u7/u7-shahan.wav"
+						},
+						{
+							"ar": "إِرْسال",
+							"en": "signal",
+							"audio": "audio/tts/u7/u7-irsal.wav"
+						},
+						{
+							"ar": "طَبَخ",
+							"en": "cooked",
+							"audio": "audio/tts/u7/u7-tabakh.wav"
+						},
+						{
+							"ar": "نُكْتِة",
+							"en": "joke",
+							"audio": "audio/tts/u7/u7-nukte.wav"
+						},
+						{
+							"ar": "زِهِق",
+							"en": "got fed up",
+							"audio": "audio/tts/u7/u7-zihiq.wav"
+						},
+						{
+							"ar": "بَنْدورَة",
+							"en": "tomatoes",
+							"audio": "audio/tts/u7/u7-bandora.wav"
+						}
+					]
+				},
+				{
+					"type": "cloze",
+					"title": "Fill the gap",
+					"items": [
+						{
+							"ar": "بنطبخ عال____، ما في غاز.",
+							"en": "We cook on firewood, there’s no gas.",
+							"options": [
+								"حطب",
+								"سقف",
+								"حساب"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c5-1.wav"
+						},
+						{
+							"ar": "وين بقدر ____ التلفون؟",
+							"en": "Where can I charge the phone?",
+							"options": [
+								"أشحن",
+								"أطبخ",
+								"أزرع"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c5-2.wav"
+						},
+						{
+							"ar": "اطلع عالسطح، بتلاقي ____.",
+							"en": "Go up on the roof, you’ll find a signal.",
+							"options": [
+								"إرسال",
+								"عزا",
+								"درج"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c5-3.wav"
+						},
+						{
+							"ar": "____ من العدس.",
+							"en": "I’m fed up with lentils.",
+							"options": [
+								"زهقت",
+								"نجيت",
+								"شحنت"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c5-4.wav"
+						},
+						{
+							"ar": "احكيلنا ____، زهقنا أخبار.",
+							"en": "Tell us a joke, we’re sick of news.",
+							"options": [
+								"نكتة",
+								"بندورة",
+								"وكالة"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c5-5.wav"
+						},
+						{
+							"ar": "بدنا ____ زي الناس.",
+							"en": "We want to live like normal people.",
+							"options": [
+								"نعيش",
+								"نهدد",
+								"ننهدم"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c5-6.wav"
+						}
+					]
+				},
+				{
+					"type": "grammar",
+					"title": "Pattern",
+					"points": [
+						{
+							"ar": "قال، قلب، قهوة",
+							"explanation": "In the voices of this course ق is the catch in the throat you know from Ramallah and Jerusalem. In Gaza City the most common sound is a hard g, as in “go”: قال and قلب both open with it. Families who came from Jaffa in 1948, and many women, have the Ramallah sound, so one household can have both. Nothing changes in the spelling. In the clips, when a g turns up where you expected nothing, think ق.",
+							"examples": [
+								{
+									"ar": "قال لي قلبه بيوجعه.",
+									"en": "He told me his heart hurts.",
+									"audio": "audio/tts/u7/g5-1-1.wav"
+								},
+								{
+									"ar": "قوم اشرب قهوة قبل ما تروح.",
+									"en": "Come and have coffee before you go.",
+									"audio": "audio/tts/u7/g5-1-2.wav"
+								}
+							]
+						},
+						{
+							"ar": "بقدرش، بعرفش، معيش",
+							"explanation": "You negate with ما, or with ما…ش. In Gaza, and in many West Bank villages, the ش can do it alone: بقدرش, I can’t; بعرفش, I don’t know; معيش, I haven’t got any on me. The end of the word carries the “not”, so it is easy to miss. Captions miss it too.",
+							"examples": [
+								{
+									"ar": "بقدرش أنام من الصوت.",
+									"en": "I can’t sleep because of the noise.",
+									"audio": "audio/tts/u7/g5-2-1.wav"
+								},
+								{
+									"ar": "معيش مصاري، وبعرفش وين أروح.",
+									"en": "I have no money, and I don’t know where to go.",
+									"audio": "audio/tts/u7/g5-2-2.wav"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "cognates",
+					"title": "Hebrew bridges",
+					"items": [
+						{
+							"ar": "مَيّ",
+							"he": "מַיִם",
+							"kind": "true",
+							"story": "Water."
+						},
+						{
+							"ar": "ضِحِك",
+							"he": "צָחַק",
+							"kind": "true",
+							"story": "Laughed. Arabic ض and Hebrew צ again, the pair you met in أرض and ארץ, though the last letters do not match so neatly. It is also the name Isaac, יצחק."
+						},
+						{
+							"ar": "طَبَخ",
+							"he": "טַבָּח",
+							"kind": "true",
+							"story": "A cook is טבח in Hebrew and طبّاخ in Arabic, built the same way from the same root."
+						}
+					]
+				}
+			]
+		},
+		{
+			"n": 6,
+			"title": "Review & free listening",
+			"titleAr": "مراجعة واستماع حر",
+			"canDo": "I can follow eighty seconds of unscripted testimony from Gaza: what happened, where the speaker went, and what they mean to do now.",
+			"status": "ready",
+			"blocks": [
+				{
+					"type": "intro",
+					"body": "Fifty words, two ways of telling, and a few Gazan habits. After the review comes a woman in al-Bureij camp, filmed on the second day of the January 2025 ceasefire in what was left of her house. Nobody slowed down for you."
+				},
+				{
+					"type": "quiz",
+					"title": "Did you catch it?",
+					"questions": [
+						{
+							"prompt": "Play the word. What does it mean?",
+							"options": [
+								"bombing",
+								"rubble",
+								"funeral",
+								"firewood"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/u7-qasef.wav"
+						},
+						{
+							"prompt": "Play the word. What is it?",
+							"options": [
+								"a drone",
+								"a tower",
+								"an ambulance",
+								"a phone signal"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/u7-zannane.wav"
+						},
+						{
+							"prompt": "Play the word. What does it mean?",
+							"options": [
+								"evacuation",
+								"reconstruction",
+								"explosion",
+								"reception"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/u7-ikhla.wav"
+						},
+						{
+							"prompt": "Play the word. What does it mean?",
+							"options": [
+								"rubble",
+								"blood",
+								"stairs",
+								"papers"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/u7-rukam.wav"
+						},
+						{
+							"prompt": "Play the word. What does it mean?",
+							"options": [
+								"built, rebuilt",
+								"lost",
+								"threatened",
+								"charged"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/u7-3ammar.wav"
+						},
+						{
+							"prompt": "Play the word. What does it mean?",
+							"options": [
+								"lost a person",
+								"lost money",
+								"found",
+								"got fed up"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/u7-faqad.wav"
+						},
+						{
+							"prompt": "Play the word. What does it mean?",
+							"options": [
+								"patience, endurance",
+								"condolences",
+								"memories",
+								"destruction"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/u7-sabr.wav"
+						},
+						{
+							"prompt": "Play the word. What is it?",
+							"options": [
+								"a phone signal",
+								"an air strike",
+								"a hospital",
+								"a joke"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/u7-irsal.wav"
+						}
+					]
+				},
+				{
+					"type": "match",
+					"title": "Match",
+					"pairs": [
+						{
+							"ar": "صاروخ",
+							"en": "missile",
+							"audio": "audio/tts/u7/u7-sarukh.wav"
+						},
+						{
+							"ar": "خاف",
+							"en": "was afraid",
+							"audio": "audio/tts/u7/u7-khaf.wav"
+						},
+						{
+							"ar": "هَدَّد",
+							"en": "threatened",
+							"audio": "audio/tts/u7/u7-haddad.wav"
+						},
+						{
+							"ar": "بُرْج",
+							"en": "tower",
+							"audio": "audio/tts/u7/u7-burj.wav"
+						},
+						{
+							"ar": "سَقِف",
+							"en": "ceiling, roof",
+							"audio": "audio/tts/u7/u7-saqef.wav"
+						},
+						{
+							"ar": "راح",
+							"en": "went; is gone",
+							"audio": "audio/tts/u7/u7-rah.wav"
+						},
+						{
+							"ar": "مُسْتَشْفى",
+							"en": "hospital",
+							"audio": "audio/tts/u7/u7-mustashfa.wav"
+						},
+						{
+							"ar": "حَطَب",
+							"en": "firewood",
+							"audio": "audio/tts/u7/u7-hatab.wav"
+						}
+					]
+				},
+				{
+					"type": "cloze",
+					"title": "Fill the gap",
+					"items": [
+						{
+							"ar": "من الفجر القصف ما ____.",
+							"en": "The bombing hasn’t stopped since dawn.",
+							"options": [
+								"وقف",
+								"طبخ",
+								"نجي"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c6-1.wav"
+						},
+						{
+							"ar": "ما ____ ناخد إشي.",
+							"en": "We had no time to take anything.",
+							"options": [
+								"لحقنا",
+								"نجينا",
+								"ضحكنا"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c6-2.wav"
+						},
+						{
+							"ar": "بنى البيت ____ حجر.",
+							"en": "He built the house stone by stone.",
+							"options": [
+								"حجر",
+								"درج",
+								"برج"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c6-3.wav"
+						},
+						{
+							"ar": "في ناس راحت، الله ____.",
+							"en": "There are people who are gone, God have mercy on them.",
+							"options": [
+								"يرحمهم",
+								"يرحمه",
+								"يرحمك"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c6-4.wav"
+						},
+						{
+							"ar": "____ أنام من الصوت.",
+							"en": "I can’t sleep because of the noise.",
+							"options": [
+								"بقدرش",
+								"بضحك",
+								"بطبخ"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c6-5.wav"
+						},
+						{
+							"ar": "خسرنا البيت، بس ما خسرنا ____.",
+							"en": "We lost the house, but we didn’t lose each other.",
+							"options": [
+								"بعض",
+								"فوق",
+								"كمان"
+							],
+							"answer": 0,
+							"audio": "audio/tts/u7/c6-6.wav"
+						}
+					]
+				}
+			],
+			"weight": "heavy"
+		}
+	]
+}

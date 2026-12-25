@@ -1,4 +1,5 @@
-import type { Unit, VocabItem, CognateEntry } from '../types.ts';
+import type { Clip, Unit, VocabItem, CognateEntry } from '../types.ts';
+import clipList from './clips.json';
 import { units as unitList } from './trajectory.ts';
 import { progress } from '../progress.svelte.ts';
 
@@ -39,6 +40,11 @@ export function allWords(id: string): Word | undefined {
 
 export function lessonVocab(unit: Unit, n: number): VocabItem[] {
 	return unit.lessons.find((l) => l.n === n)?.blocks.flatMap((b) => (b.type === 'vocab' ? b.items : [])) ?? [];
+}
+
+/** Real recordings that close a lesson. */
+export function lessonClips(unit: string, n: number): Clip[] {
+	return (clipList as Clip[]).filter((c) => c.unit === unit && c.lesson === n);
 }
 
 export { unitList };

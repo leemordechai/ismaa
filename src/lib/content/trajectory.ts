@@ -29,13 +29,13 @@ export const arcs: ArcMeta[] = [
 		n: 2,
 		title: 'The News',
 		titleAr: 'الأخبار',
-		mission: 'Enter the news register: events, the West Bank, Jerusalem, demonstrations.'
+		mission: 'Enter the news register: events, the West Bank, the war in Gaza, Jerusalem, demonstrations.'
 	},
 	{
 		n: 3,
 		title: 'Gaza',
 		titleAr: 'غزة',
-		mission: 'War, displacement, hunger, ceasefire — testimony and reportage, heard directly.'
+		mission: 'Displacement, hunger, ceasefire — testimony and reportage, heard directly. It builds on Unit 7, The war.'
 	},
 	{
 		n: 4,
@@ -58,10 +58,10 @@ export const units: UnitMeta[] = [
 	{ id: 'unit-04', n: 4, arc: 1, title: 'Market & coffee', titleAr: 'السوق والقهوة', focus: 'Buying, haggling, hospitality scripts.', status: 'ready' },
 	{ id: 'unit-05', n: 5, arc: 2, title: 'Breaking news', titleAr: 'خبر عاجل', focus: 'News meta-language; the anchor-vs-street register split.', status: 'ready' },
 	{ id: 'unit-06', n: 6, arc: 2, title: 'The West Bank', titleAr: 'الضفة', focus: 'The occupation’s daily lexicon; geography as people reference it.', status: 'ready' },
-	{ id: 'unit-07', n: 7, arc: 2, title: 'Jerusalem', titleAr: 'القدس', focus: 'The city’s vocabulary: Al-Aqsa, Sheikh Jarrah, demolitions, IDs.', status: 'upcoming' },
-	{ id: 'unit-08', n: 8, arc: 2, title: 'Demonstration', titleAr: 'مظاهرة', focus: 'Protest language; understanding chanted speech.', status: 'upcoming' },
-	{ id: 'unit-09', n: 9, arc: 2, title: 'Numbers & dates', titleAr: 'أرقام وتواريخ', focus: 'Casualties, percentages, ٤٨ and ٦٧ — fast numbers by ear.', status: 'upcoming' },
-	{ id: 'unit-10', n: 10, arc: 3, title: 'The war', titleAr: 'الحرب', focus: 'Core war lexicon; testimony vs reportage.', status: 'upcoming' },
+	{ id: 'unit-07', n: 7, arc: 2, title: 'The war', titleAr: 'الحرب', focus: 'The words for the war, and how testimony differs from a bulletin. First of the Gaza units.', status: 'ready' },
+	{ id: 'unit-08', n: 8, arc: 2, title: 'Jerusalem', titleAr: 'القدس', focus: 'The city’s vocabulary: Al-Aqsa, Sheikh Jarrah, demolitions, IDs.', status: 'upcoming' },
+	{ id: 'unit-09', n: 9, arc: 2, title: 'Demonstration', titleAr: 'مظاهرة', focus: 'Protest language; understanding chanted speech.', status: 'upcoming' },
+	{ id: 'unit-10', n: 10, arc: 2, title: 'Numbers & dates', titleAr: 'أرقام وتواريخ', focus: 'Casualties, percentages, ٤٨ and ٦٧ — fast numbers by ear.', status: 'upcoming' },
 	{ id: 'unit-11', n: 11, arc: 3, title: 'Displacement', titleAr: 'النزوح', focus: 'Tents, evacuation orders, the vocabulary of waiting.', status: 'upcoming' },
 	{ id: 'unit-12', n: 12, arc: 3, title: 'Hunger & aid', titleAr: 'الجوع والمساعدات', focus: 'Famine, flour, crossings, aid queues — as spoken.', status: 'upcoming' },
 	{ id: 'unit-13', n: 13, arc: 3, title: 'Ceasefire', titleAr: 'وقف إطلاق النار', focus: 'Truce and deal discourse; hope and skepticism markers.', status: 'upcoming' },

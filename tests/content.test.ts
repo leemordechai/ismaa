@@ -63,3 +63,24 @@ test('every packed clip is a whole recording, cut where the index says', () => {
 	}
 	assert.ok(seen.size > 900);
 });
+
+test('a real clip gives the learner everything needed to work with it', () => {
+	const clips = JSON.parse(readFileSync(dir + 'clips.json', 'utf8')) as any[];
+	const lessons = new Set(units.flatMap((u) => u.lessons.map((l: any) => `${u.id} ${l.n}`)));
+	for (const c of clips) {
+		const at = `${c.unit} L${c.lesson} ${c.title}`;
+		assert.ok(lessons.has(`${c.unit} ${c.lesson}`), `${at}: no such lesson`);
+		// Short enough to replay several times, which is the point of a clip.
+		assert.ok(c.end - c.start >= 5 && c.end - c.start <= 90, `${at}: ${c.end - c.start} s`);
+		assert.match(c.youtubeId, /^[\w-]{11}$/, at);
+		assert.ok(['subtitles', 'captions'].includes(c.check), `${at}: says nothing about how its text was checked`);
+		assert.ok(c.words.length >= 2 && c.questions.length >= 1 && c.lines.length, at);
+		for (const w of c.words) assert.ok(w.ar && w.en && w.he, `${at}: ${w.ar}`);
+		for (const l of c.lines) assert.doesNotMatch(l.ar, /[a-z]/i, at);
+		for (const q of c.questions) {
+			assert.ok(q.options[q.answer], at);
+			assert.equal(new Set(q.options).size, q.options.length, at);
+		}
+	}
+	for (const u of units) assert.ok(clips.filter((c) => c.unit === u.id).length >= 3, `${u.id} needs three real clips`);
+});

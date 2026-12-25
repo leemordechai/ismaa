@@ -1,11 +1,12 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import type { Block } from '../lib/types.ts';
-	import { contentUnits, lessonVocab } from '../lib/content/index.ts';
+	import type { Block, Clip } from '../lib/types.ts';
+	import { contentUnits, lessonClips, lessonVocab } from '../lib/content/index.ts';
 	import { player, preload } from '../lib/audio.svelte.ts';
 	import { progress } from '../lib/progress.svelte.ts';
 	import { tutor } from '../lib/claude.svelte.ts';
 	import AskClaude from '../lib/components/AskClaude.svelte';
+	import ClipBlock from '../lib/components/ClipBlock.svelte';
 	import ClozeBlock from '../lib/components/ClozeBlock.svelte';
 	import CognatesBlock from '../lib/components/CognatesBlock.svelte';
 	import GrammarBlock from '../lib/components/GrammarBlock.svelte';
@@ -19,7 +20,11 @@
 	let { id, n }: { id: string; n: number } = $props();
 	const unit = untrack(() => contentUnits[id]);
 	const lesson = untrack(() => unit?.lessons.find((l) => l.n === n));
-	const steps = (lesson?.blocks.filter((b) => b.type !== 'intro') ?? []) as Exclude<Block, { type: 'intro' }>[];
+	type Step = Exclude<Block, { type: 'intro' }> | ({ type: 'clip' } & Clip);
+	const steps: Step[] = [
+		...((lesson?.blocks.filter((b) => b.type !== 'intro') ?? []) as Exclude<Block, { type: 'intro' }>[]),
+		...untrack(() => lessonClips(id, n)).map((c) => ({ type: 'clip' as const, ...c }))
+	];
 	const intro = lesson?.blocks.find((b) => b.type === 'intro');
 	const words = unit ? lessonVocab(unit, untrack(() => n)) : [];
 	const following = unit?.lessons.find((l) => l.n === untrack(() => n) + 1);
@@ -34,7 +39,8 @@
 		quiz: 'Check',
 		match: 'Match',
 		cloze: 'Fill the gap',
-		cognates: 'Hebrew bridges'
+		cognates: 'Hebrew bridges',
+		clip: 'Real voices'
 	};
 
 	// The place in the lesson survives closing the app; the last step is the wrap-up.
@@ -106,7 +112,7 @@
 	{#each steps as block, i}
 		<section hidden={i !== step} class="pt-6">
 			<h2 class="font-display text-[1.7rem] leading-tight">{label[block.type]}</h2>
-			{#if 'title' in block && block.title !== label[block.type] && (block.type === 'dialogue' || block.type === 'listen')}
+			{#if 'title' in block && block.title !== label[block.type] && (block.type === 'dialogue' || block.type === 'listen' || block.type === 'clip')}
 				<p class="mt-1 mb-4 flex flex-wrap items-baseline justify-between gap-x-4">
 					<span class="font-medium">{block.title}</span>
 					<span class="font-ar text-2xl" dir="rtl" lang="ar">{block.titleAr}</span>
@@ -136,7 +142,8 @@
 			{:else if block.type === 'quiz'}<QuizBlock questions={block.questions} onanswer={answer} />
 			{:else if block.type === 'match'}<MatchBlock pairs={block.pairs} />
 			{:else if block.type === 'cloze'}<ClozeBlock items={block.items} onanswer={answer} />
-			{:else if block.type === 'cognates'}<CognatesBlock items={block.items} />{/if}
+			{:else if block.type === 'cognates'}<CognatesBlock items={block.items} />
+			{:else if block.type === 'clip'}<ClipBlock clip={block} onanswer={answer} />{/if}
 		</section>
 	{/each}
 

@@ -27,9 +27,16 @@ node scripts/build-unit.mjs content-src/unit-NN.src.json
 #    Then refresh the taught inventory:
 node scripts/inventory.mjs        # regenerates content-src/TAUGHT.md (checked in)
 
-# 4. Audio. COSTS MONEY: the key's free tier ended (HTTP 402, December 2026). Get the owner's OK first.
-node scripts/pending-audio.mjs    # everything missing or stale -> scripts/pending-audio.json, with a character count
-node scripts/tts.mjs --jobs scripts/pending-audio.json --delay 6500   # WAV masters into static/; exits 1 if any job failed
+# 4. Audio, free, on the GPU desktop (RESOURCES.md, "Audio generation"). First write
+#    content-src/unit-NN.spoken.txt: every line fully vowelled the way it is PRONOUNCED. This is authoring
+#    work for the strong model; unvowelled text was misheard 36% of the time against 5% with vowels.
+W=<scratch folder>
+node scripts/local-tts/local-tts.mjs prepare $W   # jobs + reference voices; copy $W and the two .py files over
+#    on the desktop, in C:\university\ismaa-tts\work (set PYTHONUTF8=1, USE_HUB_KERNELS=0; check nvidia-smi first):
+#      ..\.venv\Scripts\python.exe generate.py jobs.json takes     (resumes where it stopped)
+#      ..\.venv\Scripts\python.exe score.py items.json scores.json
+#    copy takes/ and scores.json back, then:
+node scripts/local-tts/local-tts.mjs collect $W   # keeps the best take of each; read its list of weak clips
 npm run audio                     # encodes to .audio-cache, packs one MP3 per lesson into public/audio (needs ffmpeg)
 #    No recordings? The unit still ships: the build hides play buttons that have no sound.
 #    After re-recording a corrected line, take it out of scripts/stale-audio.json.
@@ -40,13 +47,24 @@ npm run audio                     # encodes to .audio-cache, packs one MP3 per l
 #    NO text/letters/numbers anywhere, no gloss/gradients/3D. Master: static/img/covers/unit-NN.png. Eyeball it, then
 ffmpeg -i static/img/covers/unit-NN.png -vf scale=1000:-1 public/img/covers/unit-NN.webp
 
-# 6. Check
+# 6. Real clips: at least three per unit in src/lib/content/clips.json, 10 to 80 seconds each (see "Real clips" below).
+
+# 7. Check
 npm test; npm run check; npm run build
 #    then load all 6 lessons in browse at 390 px: no console errors, nothing wider than the screen.
 
-# 7. Ship: commit ("Unit N: <theme>, <key contents>"), push to main only with the owner's OK (it deploys),
+# 8. Ship: commit ("Unit N: <theme>, <key contents>"), push to main only with the owner's OK (it deploys),
 #    and update the Artifact (README, "Updating the Artifact"). Update the README status.
 ```
+
+## Real clips
+
+`clips.json` puts a real voice at the end of a lesson: a few words first, the clip, questions, then the text. Rules:
+
+- Play from YouTube with `start` and `end`; never download the media. Captions may be read (`yt-dlp --skip-download --write-auto-subs --sub-langs ar-orig,en`). Use `ar-orig`, not `ar`: on some videos `ar` is a machine translation of the English.
+- `check` says what the text was compared with: `subtitles` (the makers' own English) or `captions` (automatic only). The learner sees it. Mark what you cannot make out as `(…)`; never fill it in.
+- Do not name a private speaker, and leave out children.
+- Automatic captions drop the ـش of negation and mangle place names. Check both against the English.
 
 ## Correcting text that is already live
 

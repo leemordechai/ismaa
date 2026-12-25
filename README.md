@@ -30,8 +30,8 @@ Updating the Artifact: publish `build/` again to slug `796cd544-4df1-4a08-80e5-b
 
 ## Status
 
-Units 1–6 (36 lessons, 300 words). Units 1–5 have generated voices and one real clip each; **Unit 6 has no recordings yet**: the Gemini key has run out of prepaid credit. `node scripts/pending-audio.mjs` lists what is missing.
+Units 1–7 (42 lessons, 350 words), all with generated voices: Units 1–5 from Gemini, Units 6–7 from an open dialect model. Every unit also has at least three short clips of real speech (`src/lib/content/clips.json`), with words first, questions, and a transcript to reveal. The transcripts come from the videos' captions and have not been checked by ear. `node scripts/pending-audio.mjs` lists any recording that is missing.
 
 In December 2026 Claude Opus 5.6 re-read every lesson and corrected 112 things. 17 more wait in `content-src/deferred-fixes.json`, most because the recording says the old text. No native speaker has reviewed the course.
 
-Next: Unit 6 recordings, a native reader, then Unit 7 القدس. `content-src/TAUGHT.md` is the generated list of everything taught.
+Next: a native reader, then Unit 8 القدس. The war (Unit 7) was moved ahead of Jerusalem. `content-src/TAUGHT.md` is the generated list of everything taught.

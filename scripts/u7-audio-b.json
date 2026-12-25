@@ -1,0 +1,688 @@
+[
+	{
+		"text": "الله يسلمك. رجعنا مبارح، بس ما لقينا دار.",
+		"out": "static/audio/tts/u7/d3-l02.wav",
+		"voice": "Charon",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "ما ضل إشي؟",
+		"out": "static/audio/tts/u7/d3-l03.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "ركام. السقف نازل عالأرض، والدرج راح.",
+		"out": "static/audio/tts/u7/d3-l04.wav",
+		"voice": "Charon",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "يا حرام. وإحنا نص بيتنا انهدم. ضلت غرفة والمطبخ.",
+		"out": "static/audio/tts/u7/d3-l05.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "عشرين سنة وأنا بعمر فيه، حجر حجر.",
+		"out": "static/audio/tts/u7/d3-l06.wav",
+		"voice": "Charon",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "والصور؟ لقيتوا إشي؟",
+		"out": "static/audio/tts/u7/d3-l07.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "ابني طلّع صورة العرس من تحت الحجار. زعلت وانبسطت بنفس الوقت.",
+		"out": "static/audio/tts/u7/d3-l08.wav",
+		"voice": "Charon",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "إن شاء الله بترجعوا تعمروه.",
+		"out": "static/audio/tts/u7/d3-l09.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بنعمر. خسرنا البيت، بس ما خسرنا بعض.",
+		"out": "static/audio/tts/u7/d3-l10.wav",
+		"voice": "Charon",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "لسا في ناس تحت الركام.",
+		"out": "static/audio/tts/u7/c3-1.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "عشرين سنة وأنا بعمر بالبيت.",
+		"out": "static/audio/tts/u7/c3-2.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "نص البيت انهدم.",
+		"out": "static/audio/tts/u7/c3-3.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "البيت راح، بس إحنا بخير.",
+		"out": "static/audio/tts/u7/c3-4.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "كل غرفة فيها ذكريات.",
+		"out": "static/audio/tts/u7/c3-5.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "خسرنا كل إشي بيوم واحد.",
+		"out": "static/audio/tts/u7/c3-6.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "دُمِّرَ أربعون منزلاً في غارات أمس.",
+		"out": "static/audio/tts/u7/g3-1-1.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بيتي راح. عشرين سنة شغل راحت.",
+		"out": "static/audio/tts/u7/g3-1-2.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "كنا نايمين، وفجأة بنسمع انفجار.",
+		"out": "static/audio/tts/u7/g3-2-1.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بنركض عالدرج، وبنلاقي الباب مسكر.",
+		"out": "static/audio/tts/u7/g3-2-2.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "شَهيد",
+		"out": "static/audio/tts/u7/u7-shahid.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "ابنهم شهيد من الحرب الأولى.",
+		"out": "static/audio/tts/u7/u7-shahid-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "اِسْتَشْهَد",
+		"out": "static/audio/tts/u7/u7-istashhad.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "استشهد أبوها بالغارة.",
+		"out": "static/audio/tts/u7/u7-istashhad-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "جَريح",
+		"out": "static/audio/tts/u7/u7-jarih.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "نقلوا الجريح بسيارة خاصة.",
+		"out": "static/audio/tts/u7/u7-jarih-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "مُسْتَشْفى",
+		"out": "static/audio/tts/u7/u7-mustashfa.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "المستشفى مليان، ما في سراير.",
+		"out": "static/audio/tts/u7/u7-mustashfa-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "دَمّ",
+		"out": "static/audio/tts/u7/u7-damm.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بدهم حدا يتبرع بالدم.",
+		"out": "static/audio/tts/u7/u7-damm-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "فَقَد",
+		"out": "static/audio/tts/u7/u7-faqad.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "فقدت أخوها الصغير.",
+		"out": "static/audio/tts/u7/u7-faqad-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "الله يِرْحَمُه",
+		"out": "static/audio/tts/u7/u7-allahyirhamo.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "أبوي، الله يرحمه، كان معلم.",
+		"out": "static/audio/tts/u7/u7-allahyirhamo-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "جَنازِة",
+		"out": "static/audio/tts/u7/u7-janaze.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "الجنازة بعد صلاة الظهر.",
+		"out": "static/audio/tts/u7/u7-janaze-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "عَزا",
+		"out": "static/audio/tts/u7/u7-3aza.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "رحنا عالعزا مبارح.",
+		"out": "static/audio/tts/u7/u7-3aza-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "صَبِر",
+		"out": "static/audio/tts/u7/u7-sabr.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بدها صبر، شو نعمل؟",
+		"out": "static/audio/tts/u7/u7-sabr-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "أنا ممرض بالمستشفى. بدي أحكيلكم عن ليلة وحدة بس. الساعة عشرة بالليل بلشت سيارات الإسعاف توصل، وحدة ورا التانية. جريح عالأرض، وجريح عالدرج. ما ضل سرير فاضي. كل واحد بيسأل عن أهله: شفت أخوي؟ شفت إمي؟ بنت صغيرة مسكت إيدي وقالت: ما تتركني. عمرها سبع سنين. استشهد أبوها بنفس الغارة، وهي لسا ما بتعرف. ضليت معها للصبح. إجت خالتها وأخدتها. كل يوم بقول لحالي: صبر. بكرا كمان في ناس بدها حدا يمسك إيدها.",
+		"out": "static/audio/tts/u7/listen4.wav",
+		"voice": "Algieba",
+		"style": "Read aloud the following monologue in authentic spoken Palestinian Levantine Arabic (اللهجة الفلسطينية المحكية) — NOT Modern Standard Arabic. A warm speaker from Ramallah telling a story to a neighbor. Speak noticeably slower than natural: calm, learner-friendly pace with small pauses between sentences, clear articulation, but keep the casual dialect pronunciation (إشي as 'ishi').",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "المستشفى مليان، ما في سراير.",
+		"out": "static/audio/tts/u7/c4-1.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "أبوي، الله يرحمه، كان معلم.",
+		"out": "static/audio/tts/u7/c4-2.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "استشهد أبوها بالغارة.",
+		"out": "static/audio/tts/u7/c4-3.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "الجنازة بعد صلاة الظهر.",
+		"out": "static/audio/tts/u7/c4-4.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بدهم حدا يتبرع بالدم.",
+		"out": "static/audio/tts/u7/c4-5.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "فقدت أخوها الصغير.",
+		"out": "static/audio/tts/u7/c4-6.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "الله يرحمه ويصبّركم.",
+		"out": "static/audio/tts/u7/g4-1-1.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "راح البيت؟ العوض بسلامتكم.",
+		"out": "static/audio/tts/u7/g4-1-2.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "سيدي مات قبل الحرب.",
+		"out": "static/audio/tts/u7/g4-2-1.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "استشهد جارنا وهو بيجيب خبز.",
+		"out": "static/audio/tts/u7/g4-2-2.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "مَيّ",
+		"out": "static/audio/tts/u7/u7-mayy.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "المي بتيجي يوم وبتقطع يومين.",
+		"out": "static/audio/tts/u7/u7-mayy-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "حَطَب",
+		"out": "static/audio/tts/u7/u7-hatab.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بنطبخ عالحطب، ما في غاز.",
+		"out": "static/audio/tts/u7/u7-hatab-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "شَحَن",
+		"out": "static/audio/tts/u7/u7-shahan.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "وين بقدر أشحن التلفون؟",
+		"out": "static/audio/tts/u7/u7-shahan-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "إِرْسال",
+		"out": "static/audio/tts/u7/u7-irsal.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "اطلع عالسطح، بتلاقي إرسال.",
+		"out": "static/audio/tts/u7/u7-irsal-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "طَبَخ",
+		"out": "static/audio/tts/u7/u7-tabakh.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "شو طبختوا اليوم؟",
+		"out": "static/audio/tts/u7/u7-tabakh-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "ضِحِك",
+		"out": "static/audio/tts/u7/u7-dihik.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "ضحكنا لحد ما بكينا.",
+		"out": "static/audio/tts/u7/u7-dihik-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "نُكْتِة",
+		"out": "static/audio/tts/u7/u7-nukte.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "احكيلنا نكتة، زهقنا أخبار.",
+		"out": "static/audio/tts/u7/u7-nukte-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "زِهِق",
+		"out": "static/audio/tts/u7/u7-zihiq.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "زهقت من العدس.",
+		"out": "static/audio/tts/u7/u7-zihiq-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "عاش",
+		"out": "static/audio/tts/u7/u7-3ash.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بدنا نعيش زي الناس.",
+		"out": "static/audio/tts/u7/u7-3ash-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بَنْدورَة",
+		"out": "static/audio/tts/u7/u7-bandora.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud only the following Arabic vocabulary word, exactly once, very slowly and clearly with a calm teaching pace, in spoken Palestinian Levantine pronunciation (NOT Modern Standard Arabic), warm tone:",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "كيلو البندورة بقديش؟",
+		"out": "static/audio/tts/u7/u7-bandora-ex.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "UmmAhmad: أحمد! وين المي؟ إلنا ساعة بنستنى.\nAhmad: فش مي اليوم يمّا. بس جبت حطب.\nUmmAhmad: منيح. ولّع النار، بدي أطبخ.\nAhmad: إيش بدك تطبخي؟\nUmmAhmad: مبارح عدس، واليوم عدس، وبكرا مفاجأة.\nAhmad: عدس؟\nUmmAhmad: شايف كيف ابني ذكي!\nAhmad: والله زهقت من العدس. نفسي بصحن بندورة وخيار.\nUmmAhmad: كيلو البندورة هلقيت بده قرض من البنك. شحنت التلفون؟\nAhmad: شحنته عند الجيران، بس هان فش إرسال.\nUmmAhmad: يعني معنا تلفون مشحون وما بنقدر نحكي. اضحك يا ابني، اضحك!",
+		"out": "static/audio/tts/u7/d5.wav",
+		"speakers": "UmmAhmad=Sulafat,Ahmad=Algieba",
+		"style": "TTS the following everyday conversation. Both speakers use authentic spoken Palestinian Levantine Arabic (اللهجة الفلسطينية المحكية) exactly as natives from Ramallah talk — NOT Modern Standard Arabic. Speak noticeably SLOWER than natural conversation: calm, learner-friendly pacing, clear articulation, brief pauses between turns — while keeping the casual dialect pronunciation. Pronounce شو صار as 'shu sar', إشي as 'ishi', هلّق as 'hallaq'.",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "أحمد! وين المي؟ إلنا ساعة بنستنى.",
+		"out": "static/audio/tts/u7/d5-l01.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "فش مي اليوم يمّا. بس جبت حطب.",
+		"out": "static/audio/tts/u7/d5-l02.wav",
+		"voice": "Algieba",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "منيح. ولّع النار، بدي أطبخ.",
+		"out": "static/audio/tts/u7/d5-l03.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "إيش بدك تطبخي؟",
+		"out": "static/audio/tts/u7/d5-l04.wav",
+		"voice": "Algieba",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "مبارح عدس، واليوم عدس، وبكرا مفاجأة.",
+		"out": "static/audio/tts/u7/d5-l05.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "عدس؟",
+		"out": "static/audio/tts/u7/d5-l06.wav",
+		"voice": "Algieba",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "شايف كيف ابني ذكي!",
+		"out": "static/audio/tts/u7/d5-l07.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "والله زهقت من العدس. نفسي بصحن بندورة وخيار.",
+		"out": "static/audio/tts/u7/d5-l08.wav",
+		"voice": "Algieba",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "كيلو البندورة هلقيت بده قرض من البنك. شحنت التلفون؟",
+		"out": "static/audio/tts/u7/d5-l09.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "شحنته عند الجيران، بس هان فش إرسال.",
+		"out": "static/audio/tts/u7/d5-l10.wav",
+		"voice": "Algieba",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "يعني معنا تلفون مشحون وما بنقدر نحكي. اضحك يا ابني، اضحك!",
+		"out": "static/audio/tts/u7/d5-l11.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud this single line of spoken Palestinian Levantine Arabic dialogue exactly once, slowly and clearly — calm learner-friendly pace, but staying casual and authentically dialectal (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بنطبخ عالحطب، ما في غاز.",
+		"out": "static/audio/tts/u7/c5-1.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "وين بقدر أشحن التلفون؟",
+		"out": "static/audio/tts/u7/c5-2.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "اطلع عالسطح، بتلاقي إرسال.",
+		"out": "static/audio/tts/u7/c5-3.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "زهقت من العدس.",
+		"out": "static/audio/tts/u7/c5-4.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "احكيلنا نكتة، زهقنا أخبار.",
+		"out": "static/audio/tts/u7/c5-5.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بدنا نعيش زي الناس.",
+		"out": "static/audio/tts/u7/c5-6.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "قال لي قلبه بيوجعه.",
+		"out": "static/audio/tts/u7/g5-1-1.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "قوم اشرب قهوة قبل ما تروح.",
+		"out": "static/audio/tts/u7/g5-1-2.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بقدرش أنام من الصوت.",
+		"out": "static/audio/tts/u7/g5-2-1.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "معيش مصاري، وبعرفش وين أروح.",
+		"out": "static/audio/tts/u7/g5-2-2.wav",
+		"voice": "Iapetus",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "من الفجر القصف ما وقف.",
+		"out": "static/audio/tts/u7/c6-1.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "ما لحقنا ناخد إشي.",
+		"out": "static/audio/tts/u7/c6-2.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بنى البيت حجر حجر.",
+		"out": "static/audio/tts/u7/c6-3.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "في ناس راحت، الله يرحمهم.",
+		"out": "static/audio/tts/u7/c6-4.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "بقدرش أنام من الصوت.",
+		"out": "static/audio/tts/u7/c6-5.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	},
+	{
+		"text": "خسرنا البيت، بس ما خسرنا بعض.",
+		"out": "static/audio/tts/u7/c6-6.wav",
+		"voice": "Sulafat",
+		"style": "Read aloud the following short Palestinian Levantine Arabic sentence exactly once, slowly and very clearly — a calm, learner-friendly pace with each word articulated, but natural authentic dialect pronunciation (NOT Modern Standard Arabic):",
+		"model": "gemini-3.1-flash-tts-preview"
+	}
+]

@@ -34,31 +34,33 @@ Pacing assumption: 15–20 min/day. A lesson spans 1–2 days (intro day + conso
 
 ---
 
-## Arc 2 — الأخبار · The News (Units 5–9)
+## Arc 2 — الأخبار · The News (Units 5–10)
 *Mission: enter the news register. Learn how Palestinians talk ABOUT events — and how broadcast Arabic frames them. Diglossia taught explicitly from Unit 5.*
 
 **Grammar thread:** كان + عم past narration; sequencing (لما، بعدين، قبل ما); relative إللي; verbal nouns (مصدر) as news currency (اعتقال، إطلاق، اقتحام); passive-voice forms for events (انقتل، انعتقل، تهدّم); reported speech (قال إنّه).
+
+*Unit 7 is the first Gaza unit, moved here from Arc 3 (December 2026): it is what the learner most needs, so it comes before Jerusalem.*
 
 | Unit | Title | Focus | Free-listening target |
 |---|---|---|---|
 | 5 | **خبر عاجل** · Breaking news | News meta-language: خبر، مصدر، عاجل، حسب; the anchor-vs-street register split, explicitly; following a headline read in MSA then discussed in dialect. | Headline block + street reactions |
 | 6 | **الضفة** · The West Bank | Occupation daily lexicon: احتلال، مستوطنة/مستوطن، اقتحام، اعتقال، حاجز، تصريح; geography of Areas A/B/C as people actually reference them. | News package on a settlement expansion |
-| 7 | **القدس** · Jerusalem | The city's vocabulary: البلدة القديمة، الأقصى، الشيخ جرّاح; house demolitions (هدم); residency/ID regime; Jerusalemite dialect notes. | Interview with a Jerusalemite resident |
-| 8 | **مظاهرة** · Demonstration | Protest language: مظاهرة، مسيرة، هتاف، شعار، قمع، غاز مسيل للدموع; understanding chanted/rhythmic speech; crowd audio strategies. | Protest footage + participant interviews |
-| 9 | **أرقام وتواريخ** · Numbers & dates | The numeric skeleton of news: casualties, percentages, dates, years (٤٨، ٦٧ as cultural shorthand); fast number comprehension drills by ear. | News summary dense with figures |
+| 7 | **الحرب** · The war | Core war lexicon: حرب، قصف، غارة، صاروخ، دمار، شهيد، جريح، نزوح; how testimony differs from reportage grammatically (first person, present-tense reliving). | Survivor testimony excerpt (labeled heavy) |
+| 8 | **القدس** · Jerusalem | The city's vocabulary: البلدة القديمة، الأقصى، الشيخ جرّاح; house demolitions (هدم); residency/ID regime; Jerusalemite dialect notes. | Interview with a Jerusalemite resident |
+| 9 | **مظاهرة** · Demonstration | Protest language: مظاهرة، مسيرة، هتاف، شعار، قمع، غاز مسيل للدموع; understanding chanted/rhythmic speech; crowd audio strategies. | Protest footage + participant interviews |
+| 10 | **أرقام وتواريخ** · Numbers & dates | The numeric skeleton of news: casualties, percentages, dates, years (٤٨، ٦٧ as cultural shorthand); fast number comprehension drills by ear. | News summary dense with figures |
 
 **Arc exit can-do:** watch a 2-minute Palestinian news package and state who did what to whom, where, when.
 
 ---
 
-## Arc 3 — غزة · Gaza (Units 10–13)
+## Arc 3 — غزة · Gaza (Units 11–13)
 *Mission: the register of the war — testimony, dispatches, humanitarian language. The professionally essential arc. Lessons are labeled for emotional weight; everyday-life material stays interleaved (Gaza is also a place where people cook, joke, and queue for bread — the units reflect that, which is itself the non-banal point).*
 
 **Grammar thread:** dictation introduced; unvowelized text becomes default; intensifiers and emotional discourse markers (والله العظيم، يا ريت، الحمد لله rituals under duress); Gazan dialect notes (ق realizations, vocabulary items that differ from West Bank koine).
 
 | Unit | Title | Focus | Free-listening target |
 |---|---|---|---|
-| 10 | **الحرب** · The war | Core war lexicon: حرب، قصف، غارة، صاروخ، دمار، شهيد، جريح، نزوح; how testimony differs from reportage grammatically (first person, present-tense reliving). | Survivor testimony excerpt (labeled heavy) |
 | 11 | **النزوح** · Displacement | خيمة، إخلاء، ملجأ، عيلة مشتّتة; movement orders; the vocabulary of waiting; Rafah/Khan Younis/Jabalia as pronounced by Gazans. | Displaced family interview |
 | 12 | **الجوع والمساعدات** · Hunger & aid | مجاعة، طحين، مساعدات، تكية، معبر، شاحنة; aid-distribution discourse; prices as spoken (a kilo of flour costs…). | Dispatch from an aid queue |
 | 13 | **وقف إطلاق النار** · Ceasefire | Negotiation discourse: وقف إطلاق النار، هدنة، صفقة، تبادل أسرى، انسحاب; hope/skepticism markers; journalists' sign-offs and dispatch structure. | Gazan journalist piece-to-camera |

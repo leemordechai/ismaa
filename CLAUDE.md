@@ -73,7 +73,7 @@ Listening-first learning app for one learner (A2 → B1). Read PLAN.md before no
 - `static/` = masters, never served; `public/` = what ships.
 - An element with `dir="rtl"` flips `ms-`/`me-`: use `ml-`/`mr-` on it. Artifact code must work with no Claude, no storage and no network.
 - **New units: read AUTHORING.md and follow it exactly** — author `content-src/unit-NN.src.json` (compact schema), compile with `node scripts/build-unit.mjs` (validates + emits unit JSON + split TTS manifests). Model split per AUTHORING.md: frontier model for authoring, cheaper model fine for the pipeline.
-- Audio: `tts.mjs` then `npm run audio` (AUTHORING.md step 4). The key is prepaid and empty since 2026-12: ask before generating. Images: free backends only.
+- Audio: open dialect model on the GPU desktop via `scripts/local-tts/`, then `npm run audio` (AUTHORING.md step 4). `tts.mjs` (Gemini) is paid and out of credit: ask first. Images: free backends only.
 - Correct live text only through `node scripts/apply-fixes.mjs`, never by hand in one of the two copies.
 
 ## Content rules (non-negotiable)

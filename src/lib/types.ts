@@ -66,6 +66,24 @@ export interface MatchPair {
 	audio?: string; // played when the Arabic side is tapped
 }
 
+/** A short stretch of a real video, played from YouTube. Kept in content/clips.json, shown at the end of its lesson. */
+export interface Clip {
+	unit: string;
+	lesson: number;
+	youtubeId: string;
+	start: number; // seconds
+	end: number;
+	source: string;
+	check: 'subtitles' | 'captions'; // what the transcript was compared with
+	title: string;
+	titleAr: string;
+	brief: string;
+	words: { ar: string; en: string; he: string }[];
+	lines: { ar: string; en: string }[];
+	questions: QuizQuestion[];
+	note?: string;
+}
+
 export type Block =
 	| { type: 'intro'; body: string }
 	| { type: 'vocab'; title: string; items: VocabItem[] }
